@@ -85,6 +85,8 @@
     display: block;
     height: 36px;
     width: auto;
+    object-fit: contain;
+    object-position: left center;
     transition: filter 0.15s ease;
 
     @media (max-width: $bp-lg - 1) {
