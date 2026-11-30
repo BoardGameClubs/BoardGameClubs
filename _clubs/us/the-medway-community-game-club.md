@@ -13,14 +13,10 @@ location:
 cost: "$5"
 image: ""
 website: ""
-meetup: "https://www.meetup.com/TabletopGamersAlliance/"
+meetup: ""
 facebook: "https://www.facebook.com/groups/882365962380129"
-discord: "https://discord.gg/qMKcmWVPN"
+discord: ""
 bgg: ""
-description: |
+description: >-
   The Medway Community Game Club is a monthly game group focused on bringing Medway-area board gamers together. Its goal is to provide a fun and positive connection between our hobby and local communities. Entry is $5 for three hours, applicable to cafe items.
-
-  Metrowest Dune also meets here monthly on a Saturday, 11am-5pm, $5 food vouchers. Dune (2019 Gale Force Nine Edition): join us for a game of classic Dune. Please arrive at 11:00 to start an epic game of variable length and be prepared for a deep 5 hours of fun, but if you manage to take Arrakis in 35 minutes we can have another go.
-
-  New to Arrakis? No problem at all, first-timers are very welcome. Sign up on Meetup (Tabletop Gamers Alliance) for space and check the Discord. The Meetup and Discord links here are for the Dune game.
 ---
