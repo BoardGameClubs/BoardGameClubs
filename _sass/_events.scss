@@ -285,8 +285,6 @@
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
-  background: rgba($color-type-events-bg, 0.12);
-  color: color.adjust($color-type-events-bg, $lightness: -8%);
 
   svg {
     width: 11px;

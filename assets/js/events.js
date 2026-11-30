@@ -138,12 +138,12 @@
     var tags = "";
     if (ev.format) {
       var fmtLabel = i18n["event_format_" + ev.format.toLowerCase().replace(/ /g, "_")] || ev.format;
-      tags += '<span class="tag tag-format">' + escapeHtml(fmtLabel) + "</span>";
+      tags += '<span class="tag">' + escapeHtml(fmtLabel) + "</span>";
     }
     (ev.type || []).forEach(function (t) {
-      tags += '<span class="tag tag-type tag-type-' + t.toLowerCase().replace(/ /g, "-") + '">' + escapeHtml(t) + "</span>";
+      tags += '<span class="tag">' + escapeHtml(t) + "</span>";
     });
-    if (ev.price) tags += '<span class="tag tag-cost">' + escapeHtml(ev.price) + "</span>";
+    if (ev.price) tags += '<span class="tag">' + escapeHtml(ev.price) + "</span>";
     if (ev.tickets) tags += '<span class="tag tag-tickets"><i data-lucide="ticket"></i>' + escapeHtml(i18n.tickets || "Tickets") + "</span>";
 
     var venue = ev.location && ev.location.name
