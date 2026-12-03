@@ -3,8 +3,8 @@ country: "AU"
 name: "The Gamer's Game Group Melbourne"
 type: ["Board Games"]
 days: ["Wednesday"]
-time: ""
-frequency: "Fortnightly"
+time: "6:00pm - 10:30pm"
+frequency: "Weekly"
 location:
   name: "Games Laboratory"
   address: "328 Little Lonsdale St, Melbourne VIC 3000"

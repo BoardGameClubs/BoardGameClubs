@@ -2,19 +2,19 @@
 country: "AU"
 name: "Hobart Games Society (HoGS)"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Saturday"]
+time: "5:00pm - 11:59pm"
 frequency: "Weekly"
 location:
-  name: "Hobart venue"
-  address: "Hobart TAS 7000"
-  lat: -42.8826055
-  lng: 147.3257196
+  name: "Tasmanian Bridge Association"
+  address: "5 Marine Esplanade, New Town Bay TAS 7008"
+  lat: -42.84816
+  lng: 147.31524
 cost: "Free"
-image: ""
+image: "https://hogs.org.au/themes/hogs2020/media/img/HoGS-Logo.png"
 website: "https://hogs.org.au/"
-meetup: ""
-facebook: ""
+meetup: "https://www.meetup.com/3e899bcb-1cb6-4057-b8a6-70deabadad84/"
+facebook: "https://www.facebook.com/groups/hobart.games.society"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4123"
 description: >-

@@ -1,17 +1,17 @@
 ---
 country: "AT"
 name: "Brettspielwölfe St. Pölten"
-days: ["Various"]
-time: ""
+days: ["Thursday", "Saturday"]
+time: "Game nights 18:00-23:00; game afternoons 16:00-23:00"
 frequency: "Fortnightly"
 location:
-  name: "Bootshaus der Naturfreunde"
-  address: "Harlander Straße, 3100 Sankt Pölten"
-  lat: 48.2054335
-  lng: 15.6183427
+  name: "Naturfreunde Bootshaus"
+  address: "Harlander Straße 28, 3100 St. Pölten"
+  lat: 48.1723307
+  lng: 15.6309903
 cost: "Free"
-image: ""
-website: ""
+image: "https://static.wixstatic.com/media/c9ea3a_8fd219f587484a99855f81cf231309e1~mv2.png"
+website: "https://www.brettspielwoelfe.com/"
 facebook: ""
 discord: ""
 bgg: ""

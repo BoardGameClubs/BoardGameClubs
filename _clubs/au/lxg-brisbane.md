@@ -2,18 +2,18 @@
 country: "AU"
 name: "The League of Extraordinary Gamers (LXG)"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Sunday"]
+time: "9:00am - 5:00pm"
+frequency: "Fortnightly"
 location:
   name: "Queensland Contract Bridge Club"
   address: "67 Ipswich Road, Woolloongabba QLD 4102"
   lat: -27.4899794
   lng: 153.0351172
 cost: "Free"
-image: ""
-website: "http://www.lxgbrisbane.com"
-meetup: ""
+image: "https://lxgbrisbane.com/wp-content/uploads/2016/06/LXGLogo.png"
+website: "https://lxgbrisbane.com/"
+meetup: "https://www.meetup.com/the-league-of-extraordinary-gamers-lxg/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3006"

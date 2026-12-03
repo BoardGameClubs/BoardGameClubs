@@ -2,7 +2,7 @@
 country: "AU"
 name: "Eurogames at the Royal Standard"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Wednesday"]
 time: ""
 frequency: "Fortnightly"
 location:
@@ -11,7 +11,7 @@ location:
   lat: -37.807831
   lng: 144.9542788
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/4/1/2/0/600_454096672.jpeg"
 website: ""
 meetup: "https://www.meetup.com/Boardgames-group-party-and-strategy-games/"
 facebook: ""

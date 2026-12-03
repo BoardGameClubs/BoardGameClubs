@@ -2,20 +2,21 @@
 country: "AT"
 name: "RBTK Sportverein"
 type: ["Board Games", "RPG", "Wargames", "TCG"]
-days: ["Sunday"]
+days: ["Wednesday", "Friday", "Sunday"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Maria Lanzendorf"
-  address: "Hauptstraße 12, 2326 Maria Lanzendorf"
-  lat: 48.1018834
-  lng: 16.4212374
+  name: "Kulturhaus & Restaurant MaLa"
+  address: "Paul Hasenöhrl-Platz 2, 2326 Maria Lanzendorf"
+  lat: 48.1001923
+  lng: 16.4225838
 cost: "Free"
-image: ""
-website: ""
+image: "https://static.wixstatic.com/media/671513_196c10d234934e79a049ddd407963ba6~mv2.jpg"
+website: "https://www.rbtkspielverein.at/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  We founded the Rollenspiel-, Brett-, Tabletop- und Kartenspielverein (RBTK) in 2022, based in Maria Lanzendorf, Austria. Our activities aim to promote and facilitate the playing of role-playing games, board games, tabletop games, and card games. In some game categories, we also organize competitions. In particular, we focus on realizing and supporting projects and events in the field of role-playing, board games, tabletop games, and card games, introducing young people and adults to these games and providing them with opportunities for social interaction. The majority of our members are role-players, followed by board game players. Every Sunday, we play a different role-playing system, which we rotate weekly. During the week, we hold board game sessions. Card players and tabletop gamers meet on various other days. Everyone is warmly welcome to join us.
+  Der gemeinnützige RBTK-Spielverein setzt sich leidenschaftlich für die Förderung und Ausübung von
+  analogen und gemeinsamen Spielen von Rollen-, Brett-, Tabletop- und Kartenspielen ein.
 ---

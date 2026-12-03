@@ -6,7 +6,7 @@ time: "7:00pm"
 frequency: "Twice monthly"
 location:
   name: "Pauluskirche"
-  address: "Sebastianplatz 4, 1190 Wien"
+  address: "Sebastianplatz 4, 1030 Wien"
   lat: 48.1999644
   lng: 16.3892829
 cost: "Free"

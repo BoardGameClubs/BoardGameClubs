@@ -3,7 +3,7 @@ country: "AU"
 name: "Austrian Beer and Board Games"
 type: ["Board Games"]
 days: ["Saturday"]
-time: ""
+time: "12:00pm"
 frequency: "Weekly"
 location:
   name: "Austrian Schnitzelhaus"

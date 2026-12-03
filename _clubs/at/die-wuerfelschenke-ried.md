@@ -1,17 +1,17 @@
 ---
 country: "AT"
 name: "Die Würfelschenke"
-days: ["Various"]
-time: ""
+days: ["Saturday"]
+time: "18:00"
 frequency: "Monthly"
 location:
-  name: "Ried im Innkreis"
-  address: "Rainerstraße 5, 4971 Ried im Innkreis"
+  name: "Die Giesserei - Haus der Nachhaltigkeit"
+  address: "Rainerstraße 5, 4910 Ried im Innkreis"
   lat: 48.2078048
   lng: 13.4869264
 cost: "Free"
 image: ""
-website: ""
+website: "https://linktr.ee/wuerfelschaenke"
 facebook: ""
 discord: ""
 bgg: ""
