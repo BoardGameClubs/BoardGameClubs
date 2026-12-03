@@ -11,8 +11,8 @@ location:
   lng: 4.4672507
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/spellenclub.het.bordspel"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/spellenclub.het.bordspel"
 discord: ""
 bgg: ""
 description: >-

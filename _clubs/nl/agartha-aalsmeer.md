@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "Agartha Aalsmeer"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Sunday"]
+time: "12:00 - 17:30"
+frequency: "Monthly"
 location:
   name: "Aalsmeer"
   address: "Legmeerdijk 169a, 1432 KA, Aalsmeer"
@@ -16,5 +16,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Agartha Aalsmeer is a board game club in Aalsmeer, the Netherlands.
+  Spellencentrum Agartha in Aalsmeer: everyone is welcome to come and play, with a cupboard of around
+  100 games to try out, plus events with game designers and publishers. Open every second Sunday of
+  the month, 12:00-17:30, free entry and free parking.
 ---

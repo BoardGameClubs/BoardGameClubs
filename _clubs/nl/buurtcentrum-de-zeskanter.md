@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "Buurtcentrum De Zeskanter"
-days: ["Various"]
-time: ""
+days: ["Wednesday"]
+time: "19:30 - 23:00"
 frequency: "Weekly"
 location:
   name: "Zaandam"
@@ -11,10 +11,13 @@ location:
   lng: 4.8034823
 cost: "Free"
 image: ""
-website: ""
+website: "https://dezeskanter.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Buurtcentrum De Zeskanter is a board game club in Zaandam, the Netherlands.
+  Speel je graag bordspellen? Woensdagavond vanaf 19.30 uur ben je welkom in de Zeskanter. Van korte
+  (kaart)spellen tot zwaardere strategische games die een aantal uur kunnen duren, alles komt voorbij
+  en kan worden gespeeld. Deelnemers nemen zelf spellen mee en er zijn vaak meerdere tafels waar je
+  kunt aanschuiven.
 ---

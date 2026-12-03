@@ -1,7 +1,7 @@
 ---
 country: "NL"
 name: "Blauw Zwolle"
-days: ["Various"]
+days: ["Tuesday"]
 time: ""
 frequency: "Weekly"
 location:
@@ -12,9 +12,11 @@ location:
 cost: "Free"
 image: ""
 website: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/spellenverenigingblauw/"
 discord: ""
 bgg: ""
 description: >-
-  Blauw Zwolle is a board game club in Zwolle, the Netherlands.
+  Blauw! is een spellenvereniging die zich bezighoudt met het beoefenen en bevorderen van het spelen
+  van bord- en kaartspellen. Elke dinsdag houden we een openbare spellenavond waarbij iedereen welkom
+  is en naar hartenlust een spel kan spelen.
 ---

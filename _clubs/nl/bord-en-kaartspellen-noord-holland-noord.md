@@ -11,8 +11,8 @@ location:
   lng: 4.7446419
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/groups/338832274711859"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/groups/338832274711859"
 discord: ""
 bgg: ""
 description: >-

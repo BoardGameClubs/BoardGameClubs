@@ -17,6 +17,7 @@ meetup: ""
 facebook: ""
 discord: ""
 bgg: ""
+instagram: "https://www.instagram.com/boardgamers_aan_de_zaan/"
 description: >-
   Everyone is welcome to join. We play a variety of games (party games, coop,
   multiplayer, old classics, new Kickstarters and everything in between).

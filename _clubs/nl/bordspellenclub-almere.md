@@ -9,12 +9,14 @@ location:
   address: "Caleidocoopschool Walt Disneyplantsoen 72, 1325 SX, Almere"
   lat: 52.3592668
   lng: 5.2389215
-cost: "Free"
+cost: "€0.50 per visit"
 image: ""
-website: "https://www.facebook.com/Spelleneiland/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/Spelleneiland/"
 discord: ""
 bgg: ""
 description: >-
-  Bordspellenclub Almere is a board game club in Almere, the Netherlands.
+  Bordspellenclub Almere, in de Caleidoscoopschool in Filmwijk. Iedereen is welkom. Neem wel zelf een
+  drankje, hapje mee en eventueel de spellen die je wilt spelen. Als je een spel nog niet kent, leggen
+  we het uit! Kosten zijn 50 cent per keer.
 ---
