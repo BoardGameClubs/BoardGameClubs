@@ -1,8 +1,8 @@
 ---
 country: "BE"
 name: "Witte Ridder Leopoldsburg"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "20:00-23:30"
 frequency: "Weekly"
 location:
   name: "Leopoldsburg"
@@ -10,11 +10,13 @@ location:
   lat: 51.118086
   lng: 5.2558615
 cost: "Free"
-image: ""
+image: "https://de-witte-ridder.be/wp-content/uploads/2026/02/cropped-WitteRidderLogoKleurHR.png"
 website: "http://www.de-witte-ridder.be/"
-facebook: ""
+facebook: "https://www.facebook.com/DeWitteRidderLBG/"
 discord: ""
 bgg: ""
 description: >-
-  Witte Ridder Leopoldsburg is a board game club in Leopoldsburg, Belgium.
+  Elke vrijdagavond vanaf 20u komen onze clubleden in zaal Orbis te Leopoldsburg samen om een battle
+  of een gezelschapsspel te spelen of om een gezellige babbel te slaan met een frisse pint of
+  frisdrank.
 ---
