@@ -2,7 +2,7 @@
 country: "DE"
 name: "SPIEL MIT - Mainz-Ebersheim"
 days: ["Friday"]
-time: ""
+time: "19:30"
 frequency: "Fortnightly"
 location:
   name: "Protestant community centre Mainz-Ebersheim"
@@ -12,7 +12,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-facebook: ""
+facebook: "https://www.facebook.com/SPIELMITebersheim"
 discord: ""
 bgg: ""
 description: >-

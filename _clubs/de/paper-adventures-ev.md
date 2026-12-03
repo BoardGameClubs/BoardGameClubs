@@ -11,7 +11,7 @@ location:
   lng: 8.0238511
 cost: "Free"
 image: ""
-website: ""
+website: "https://paperadventures.de/"
 facebook: ""
 discord: ""
 bgg: ""

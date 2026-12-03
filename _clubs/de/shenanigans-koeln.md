@@ -10,8 +10,8 @@ location:
   lat: 50.9336062
   lng: 6.955666
 cost: "Free"
-image: ""
-website: ""
+image: "https://shenanigans-koeln.de/wp-content/uploads/2026/01/cropped-Header_Logo_neu-scaled-1.jpg"
+website: "https://shenanigans-koeln.de/"
 facebook: ""
 discord: ""
 bgg: ""

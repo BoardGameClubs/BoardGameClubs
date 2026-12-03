@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Offener Spieletreff der VHS Bremen"
-days: ["Various"]
-time: ""
+days: ["Wednesday"]
+time: "18:30 - 22:15"
 frequency: "Fortnightly"
 location:
   name: "VHS Bremen"
@@ -11,7 +11,7 @@ location:
   lng: 8.7966309
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.vhs-bremen.de/stark-denken-klar-handeln/kurs/261M15-357?knrdel=261M15-357"
 facebook: ""
 discord: ""
 bgg: ""

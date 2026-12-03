@@ -10,7 +10,7 @@ location:
   lat: 52.4270687
   lng: 9.4309145
 cost: ""
-image: ""
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWCNpmsYiIvSwS81-r9KwaZbhGtq78tsnolSJyf06zFx3fuuV3yNe47pxshM5pH-yvdDMTxxZb69zYU1Zc0KhAJrTG5wycgo7Co_6a4fFBCyUSLrwUBNQDB7hapGM0Fp00QSXyghaVfoc/s400/Endfassung_LogoSpieletreff_mitText.jpg"
 website: "http://spielgemeinde.blogspot.com/p/uber-uns.html"
 facebook: ""
 discord: ""

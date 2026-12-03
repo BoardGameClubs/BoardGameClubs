@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Spiel mit! Spieletreff Schornbach"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "18:00"
 frequency: "Monthly"
 location:
   name: "Schornbach"
@@ -11,7 +11,7 @@ location:
   lng: 9.5103727
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.schornbach.de/gruppen-kreise/spiel-mit-der-spieletreff-schornbach"
 facebook: ""
 discord: ""
 bgg: ""
