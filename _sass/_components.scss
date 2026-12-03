@@ -21,26 +21,6 @@
     }
   }
 
-  // Soft fade below the filter bar when sidebar is scrolled
-  &::after {
-    content: "";
-    position: absolute;
-    left: -1.25rem;
-    right: -1.25rem;
-    top: 100%;
-    height: 10px;
-    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.06), transparent);
-    opacity: 0;
-    transition: opacity 0.2s ease;
-    pointer-events: none;
-  }
-
-  .sidebar--scrolled & {
-    &::after {
-      opacity: 1;
-    }
-  }
-
   // The sticky background needs to extend to the sidebar edges so cards
   // disappearing behind it don't peek out. Use a pseudo-element behind the
   // panel rather than padding on the sticky element itself.

@@ -684,14 +684,6 @@
 
   window.GameClubApp = { localiseClubUrl: localiseClubUrl };
 
-  function initSidebarScroll() {
-    var sidebar = document.getElementById("sidebar");
-    if (!sidebar) return;
-    sidebar.addEventListener("scroll", function () {
-      sidebar.classList.toggle("sidebar--scrolled", sidebar.scrollTop > 0);
-    });
-  }
-
   function initSidebarToggle() {
     var btn = document.getElementById("sidebar-toggle");
     var layout = document.querySelector(".home-layout");
@@ -720,7 +712,6 @@
 
   function start() {
     init();
-    initSidebarScroll();
     initSidebarToggle();
   }
 

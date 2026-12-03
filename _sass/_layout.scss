@@ -44,7 +44,8 @@
   color: $color-text;
   padding: 0.85rem 1.25rem;
   position: relative;
-  z-index: 1010;
+  // Above the mobile sheet (.sidebar, 1020) so the nav and its menus open over it.
+  z-index: 1030;
   border-bottom: 1px solid $color-border;
 
   &:not(.site-header--home) {
@@ -738,7 +739,6 @@
     left: 0;
     right: 0;
     z-index: 1020;
-    border-radius: 8px 8px 0 0;
     box-shadow: 0 -6px 32px rgba(0, 0, 0, 0.12);
     height: calc(100vh - 70px);
     transition: transform 0.3s ease;
@@ -829,7 +829,6 @@
     top: 0;
     z-index: 11;
     background: $color-surface;
-    border-radius: 8px 8px 0 0;
 
     &:active {
       cursor: grabbing;
