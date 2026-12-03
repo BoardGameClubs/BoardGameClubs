@@ -3,14 +3,14 @@ country: "AU"
 name: "Victorian Historical Boardgaming Collective"
 type: ["Board Games"]
 days: ["Sunday"]
-time: "10:00am"
+time: "10:00am - 5:00pm"
 frequency: "Monthly"
 location:
-  name: "Game Laboratory"
-  address: "328 Little Lonsdale St, Melbourne VIC 3000"
-  lat: -37.8117203
-  lng: 144.959953
-cost: "Free"
+  name: "Hawthorn Library"
+  address: "584 Glenferrie Rd, Hawthorn VIC 3122"
+  lat: -37.82498
+  lng: 145.0351
+cost: "Room hire split between attendees"
 image: ""
 website: ""
 meetup: ""

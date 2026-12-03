@@ -2,9 +2,9 @@
 country: "AU"
 name: "Ticket to Ryde"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Monthly"
+days: ["Wednesday"]
+time: "6:30pm"
+frequency: "Weekly"
 location:
   name: "West Ryde Hotel"
   address: "1021 Victoria Road, West Ryde NSW 2114"
@@ -13,7 +13,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: ""
+meetup: "https://www.meetup.com/game-lovers/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3197"

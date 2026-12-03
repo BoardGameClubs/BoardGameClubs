@@ -3,16 +3,16 @@ country: "AU"
 name: "Northern Suburbs Eurogamers (NSEG)"
 type: ["Board Games"]
 days: ["Sunday"]
-time: "3:00pm - 11:00pm"
+time: "12:00pm - 9:00pm"
 frequency: "Fortnightly"
 location:
-  name: "Bar Nancy"
-  address: "61 High Street, Northcote VIC 3070"
-  lat: -37.7807266
-  lng: 144.996626
-cost: "Free"
+  name: "Croxton Park Hotel"
+  address: "607 High St, Thornbury VIC 3071"
+  lat: -37.76255
+  lng: 144.99968
+cost: "$3 suggested donation for non-members"
 image: ""
-website: ""
+website: "https://meeples.org.au/events/nseg/"
 meetup: ""
 facebook: ""
 discord: ""

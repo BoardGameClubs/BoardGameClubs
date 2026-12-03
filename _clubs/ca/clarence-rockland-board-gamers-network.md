@@ -2,19 +2,19 @@
 country: "CA"
 name: "Clarence-Rockland Board Gamers Network"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "6:00-9:00pm"
 frequency: "Weekly"
 location:
-  name: "Rockland Branch, Clarence-Rockland Public Library"
-  address: "Rockland, Ontario"
-  lat: 45.54535
-  lng: -75.2866619
+  name: "Rockland Branch library"
+  address: "1525 Du Parc Avenue, Rockland, ON"
+  lat: 45.5499713
+  lng: -75.2859792
 cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/CRBGN/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4457"
 description: >-

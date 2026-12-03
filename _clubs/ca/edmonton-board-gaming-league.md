@@ -6,15 +6,16 @@ days: ["Various"]
 time: ""
 frequency: "Fortnightly"
 location:
-  name: "Edmonton"
+  name: "Mission: Fun & Games, St. Albert"
   address: "Edmonton, Alberta"
   lat: 53.5461663
   lng: -113.4937355
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.ebgl.org/images/ebgl_header.jpg"
+website: "https://www.ebgl.org/"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/Edmonton-Board-Gaming-League-1166405873424318/"
+instagram: "https://www.instagram.com/edmonton_board_gaming_league/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4406"
 description: >-

@@ -3,10 +3,10 @@ country: "AU"
 name: "Monday Knights Kalgoorlie"
 type: ["Board Games"]
 days: ["Monday"]
-time: ""
+time: "6:00pm"
 frequency: "Weekly"
 location:
-  name: "Monday Knights venue"
+  name: "Kalgoorlie Country Club"
   address: "108 Egan Street, Kalgoorlie WA 6430"
   lat: -30.7471411
   lng: 121.4742878

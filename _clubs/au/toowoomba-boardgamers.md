@@ -10,7 +10,7 @@ location:
   address: "Clairmont Street, Toowoomba QLD 4350"
   lat: -27.5555473
   lng: 151.93674
-cost: "Free"
+cost: "$3"
 image: ""
 website: ""
 meetup: "https://www.meetup.com/Toowoomba-Boardgamers/"

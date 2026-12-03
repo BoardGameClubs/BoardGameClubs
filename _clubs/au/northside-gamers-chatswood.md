@@ -3,13 +3,13 @@ country: "AU"
 name: "Northside Gamers"
 type: ["Board Games"]
 days: ["Tuesday"]
-time: ""
-frequency: "Fortnightly"
+time: "6:30pm"
+frequency: "Weekly"
 location:
-  name: "The Gordon Club"
-  address: "Chatswood NSW"
-  lat: -33.797869
-  lng: 151.182303
+  name: "Chatswood RSL"
+  address: "446 Victoria Ave, Chatswood NSW 2067"
+  lat: -33.79759
+  lng: 151.18014
 cost: "Free"
 image: ""
 website: ""

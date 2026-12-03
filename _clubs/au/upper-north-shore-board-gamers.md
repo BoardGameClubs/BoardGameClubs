@@ -2,19 +2,19 @@
 country: "AU"
 name: "Upper North Shore Board Gamers"
 type: ["Board Games"]
-days: ["Thursday"]
-time: "7:00pm - 10:00pm"
+days: ["Friday"]
+time: "6:00pm - 2:00am"
 frequency: "Weekly"
 location:
-  name: "Gametraders Live"
-  address: "189 Peats Ferry Road, Hornsby NSW 2077"
+  name: "Hornsby RSL"
+  address: "Hornsby RSL, Hornsby NSW 2077"
   lat: -33.7024803
   lng: 151.0969895
 cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/UpperNorthShoreBoardGamers"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2303"
 description: >-

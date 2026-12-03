@@ -12,11 +12,12 @@ location:
   lng: -104.6188944
 cost: "$15/year"
 image: ""
-website: ""
+website: "https://www.reginagamers.com/"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/316"
 description: >-
-  The Flatland Gamers are a non-profit club dedicated to supporting the gaming community in Regina, SK. Weekly board gaming, monthly Games Days and an annual convention are just some of the events run by the club. Formed in 2003 by a group of dedicated gamers, they still work hard to make sure the local community has a regular place to play and to meet new people. Club membership is $15 per year.
+  Saskatchewan's longest running board game organization, formed in 2003, with monthly FRAG Games Days
+  (last Saturday of the month) and a yearly FRAGCON.
 ---

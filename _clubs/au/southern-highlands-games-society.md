@@ -3,14 +3,14 @@ country: "AU"
 name: "Southern Highlands Games Society"
 type: ["Board Games"]
 days: ["Sunday"]
-time: ""
+time: "9:00am - 5:30pm"
 frequency: "Fortnightly"
 location:
-  name: "Mittagong venue"
+  name: "Scout Hall"
   address: "7 Louisa Street, Mittagong NSW 2575"
   lat: -34.4469474
   lng: 150.4536311
-cost: "Free"
+cost: "$10/day, first day free"
 image: ""
 website: ""
 meetup: ""

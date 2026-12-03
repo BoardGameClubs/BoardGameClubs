@@ -2,9 +2,9 @@
 country: "AU"
 name: "Murdoch Gaming Society"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Saturday", "Sunday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly"
 location:
   name: "Murdoch University"
   address: "Murdoch WA 6150"

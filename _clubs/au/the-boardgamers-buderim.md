@@ -11,12 +11,12 @@ location:
   lat: -26.6845929
   lng: 153.0550097
 cost: "Free"
-image: ""
+image: "https://theboardgamers.org/wp-content/ata-images/boardgamers_logo_403x149.png"
 website: "http://theboardgamers.org"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/698"
 description: >-
-  A board game group meeting every second Sunday from 1pm to 5pm to play a wide range of board and card games. Meet in the QCWA Room at the Buderim War Memorial Hall on the corner of Main Street and Church Street in Buderim. Enter via the Main Street door (look for the Chess Club sign), up the stairs and through the door on the right.
+  A board game club on the Sunshine Coast, Queensland, Australia
 ---
