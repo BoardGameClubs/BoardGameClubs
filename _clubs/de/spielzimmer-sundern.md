@@ -11,7 +11,7 @@ location:
   lat: 51.3263696
   lng: 8.0042289
 cost: "Free"
-image: ""
+image: "https://sunderns-wohnzimmer.de/api/public/media/1ca9bc50-38b9-44cb-a3e6-64dfaf018603.png"
 website: "https://sunderns-wohnzimmer.de/serien/spieletreff-im-wohnzimmer/"
 meetup: ""
 facebook: ""

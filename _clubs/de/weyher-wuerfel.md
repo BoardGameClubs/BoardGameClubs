@@ -2,17 +2,17 @@
 country: "DE"
 name: "Weyher Würfel"
 days: ["Wednesday"]
-time: "18:30 - 22:00 Uhr"
-frequency: "Weekly"
+time: "Wednesdays in even calendar weeks 16:30-22:00"
+frequency: "Fortnightly (even weeks)"
 location:
-  name: "Weyhe"
-  address: "28844 Weyhe"
+  name: "VHS Weyhe-Leeste"
+  address: "Henry-Wetjen-Platz 4a"
   lat: 52.98633719999999
   lng: 8.8420829
 cost: ""
 image: ""
 website: "https://www.facebook.com/weyher.wurfel/?locale=de_DE"
-facebook: ""
+facebook: "https://www.facebook.com/weyher.wurfel/"
 discord: ""
 bgg: ""
 description: >-

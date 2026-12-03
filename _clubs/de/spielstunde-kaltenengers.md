@@ -3,7 +3,7 @@ country: "DE"
 name: "Spielstunde (Kaltenengers)"
 days: ["Wednesday"]
 time: ""
-frequency: "Weekly"
+frequency: "Twice monthly (2nd & 4th Wednesday)"
 location:
   name: "Rheindörfer Platz 4"
   address: "Rheindörfer Platz 4, 56220 St"

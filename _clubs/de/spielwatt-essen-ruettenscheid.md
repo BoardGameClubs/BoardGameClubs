@@ -3,16 +3,16 @@ country: "DE"
 name: "Spielwatt (Essen-Rüttenscheid)"
 days: ["Monday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly (2nd & 4th Monday)"
 location:
   name: "Beginenhof in Essen Rüttenscheid, Goethestr"
   address: "Beginenhof in Essen Rüttenscheid, Goethestr"
   lat: 51.439701
   lng: 7.002937299999999
-cost: ""
+cost: "EUR 2 energy contribution"
 image: ""
 website: "https://de-de.facebook.com/machwatt/"
-facebook: ""
+facebook: "https://de-de.facebook.com/machwatt/"
 discord: ""
 bgg: ""
 description: >-

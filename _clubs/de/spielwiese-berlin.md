@@ -2,7 +2,7 @@
 country: "DE"
 name: "Die Spielwiese"
 type: ["Board Games"]
-days: ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+days: ["Monday"]
 time: "15:00 - 23:00"
 frequency: "Weekly"
 location:
@@ -10,9 +10,9 @@ location:
   address: "Kopernikusstraße 24, 10245 Berlin"
   lat: 52.5102
   lng: 13.4581
-cost: "€4 pro Person"
+cost: "EUR 4 first hour + EUR 2 per additional hour; Monday game night EUR 5"
 image: ""
-website: "https://spielwiese-berlin.de/"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

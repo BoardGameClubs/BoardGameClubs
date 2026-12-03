@@ -1,17 +1,17 @@
 ---
 country: "DE"
 name: "Wülfrather Brettspieltreff"
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "from 20:00"
 frequency: "Twice monthly"
 location:
-  name: "Evangelische Kulturkirche Wülfrath"
-  address: "Tiegenhöfer Straße, 42489 Wülfrath"
+  name: "Ev. Gemeindehaus am Puett"
+  address: "Am Puett 7, 42489 Wuelfrath"
   lat: 51.2842681
   lng: 7.04782
 cost: "Free"
 image: ""
-website: ""
+website: "https://wuelfrather-brettspieltreff.de/"
 facebook: ""
 discord: ""
 bgg: ""

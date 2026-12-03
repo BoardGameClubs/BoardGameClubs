@@ -1,17 +1,17 @@
 ---
 country: "DE"
 name: "Spielwiese e.V. Bielefeld"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "20:00-23:45"
 frequency: "Weekly"
 location:
-  name: "Bielefeld"
-  address: "Lüneburger Straße 5, 33719 Bielefeld"
+  name: "Wohncafe Oldentrup"
+  address: "Lueneburger Str. 80, 33719 Bielefeld"
   lat: 52.0130882
   lng: 8.6057993
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.spielwiese-bielefeld.de/"
 facebook: ""
 discord: ""
 bgg: ""

@@ -1,9 +1,9 @@
 ---
 country: "DE"
 name: "Würfel, Brett & Karten"
-days: ["Various"]
-time: ""
-frequency: "Monthly"
+days: ["Tuesday"]
+time: "19:00"
+frequency: "Twice monthly (1st & 3rd Tuesday)"
 location:
   name: "Alte Apotheke (Familienzentrum Grenzach)"
   address: "Markgrafenstraße 1, 79639 Grenzach-Wyhlen"
@@ -11,7 +11,7 @@ location:
   lng: 7.661555
 cost: "Free"
 image: ""
-website: ""
+website: "https://sites.google.com/view/wuerfelbrettundkarten/homepage"
 facebook: ""
 discord: ""
 bgg: ""
