@@ -2,17 +2,17 @@
 country: "CH"
 name: "BGB"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:00-22:00"
+frequency: "Fortnightly"
 location:
-  name: "Bachlettenstrasse 12"
-  address: "Bachlettenstrasse 12, 4051 Basel"
+  name: "QuBa Quartierzentrum"
+  address: "QuBa Quartierzentrum, Bachlettenstrasse 12, 4054 Basel"
   lat: 47.5501863
   lng: 7.580344
-cost: "Free"
-image: ""
-website: "http://boardgame-basel.webnode.com/"
+cost: "CHF 10/month membership (members may borrow from the games library)"
+image: "https://2c6f85d0fc.cbaul-cdnwnd.com/531998144915fc59694422da22fd55f6/200000027-36ada3794a/BGBlogo_w.jpg?ph=2c6f85d0fc"
+website: "https://www.boardgamebasel.ch/"
 meetup: ""
 facebook: ""
 discord: ""

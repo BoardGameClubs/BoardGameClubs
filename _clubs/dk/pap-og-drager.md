@@ -2,21 +2,23 @@
 country: "DK"
 name: "Pap & Drager"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Monday", "Thursday", "Sunday"]
+time: "18:30-22:30"
 frequency: "Weekly"
 location:
-  name: "Fredericia"
-  address: "7000 Fredericia"
-  lat: 55.5689298
-  lng: 9.749517
+  name: "Kulturkasernen"
+  address: "Kulturkasernen, Øster Voldgade 18k, 1. sal, 7000 Fredericia"
+  lat: 55.566406
+  lng: 9.766058
 cost: "Free"
-image: ""
+image: "https://papogdrager.dk/wp-content/uploads/2023/11/cropped-qoBfaWp.png"
 website: "https://papogdrager.dk/"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4278"
 description: >-
-  Pap og Drager er en non-profit forening for alle som er interesseret i brætspil, strategi-kortspil, rollespil, figurspil og lignende, som kan spilles rundt om et bord. Formålet er at facilitere et mødested for alle, som ønsker en sjov og hyggelig aften med spil. Vi ønsker at skabe et fællesskab, hvor der deles interesser og information, og hvor der udvikles nye personlige relationer. Vores mission er at gøre bræt-, figur-, rolle- og strategikortspil til en nemt tilgængelig, fornøjelig og sjov oplevelse for alle.
+  Vi er en frivilligt drevet non-profit brætspilsforening placeret i hjertet af Fredericia, som fokuserer på alt
+  det smukke ved brætspil, figurspil, pen'n'paper rollespil og kortspil. Vi er en meget åben klub med plads til
+  alle, hvor vi har fokus på at alle skal føle sig velkommen.
 ---

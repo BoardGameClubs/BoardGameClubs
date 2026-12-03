@@ -11,7 +11,7 @@ location:
   lat: 46.9479739
   lng: 7.4474468
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/a/5/c/7/600_466242439.jpeg"
 website: ""
 meetup: "https://www.meetup.com/Die-Berner-Spielgruppe/"
 facebook: ""

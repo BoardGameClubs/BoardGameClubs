@@ -7,12 +7,12 @@ time: ""
 frequency: "Weekly"
 location:
   name: "AMS"
-  address: "Calle Martínez Izquierdo, Madrid"
+  address: "Calle Martínez Izquierdo 3, 28028 Madrid"
   lat: 40.4346864
   lng: -3.6671774
 cost: "Free"
 image: ""
-website: "https://www.freewebs.com/amswargames/"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

@@ -3,16 +3,16 @@ country: "CH"
 name: "Guinness 'n' Games"
 type: ["Board Games"]
 days: ["Wednesday"]
-time: "Evening"
+time: "19:00"
 frequency: "Weekly"
 location:
-  name: "Shanahan's Irish Pub"
-  address: "Neuhausen am Rheinfall, Schaffhausen"
-  lat: 47.6837423
-  lng: 8.6126098
+  name: "Kammgarn Beiz"
+  address: "Kammgarn Beiz, Baumgartenstrasse 19, 8200 Schaffhausen"
+  lat: 47.69448
+  lng: 8.63623
 cost: "Free"
 image: ""
-website: "https://sites.google.com/site/guinnessngames/"
+website: "https://guinnessngames.jimdofree.com/"
 meetup: ""
 facebook: ""
 discord: ""

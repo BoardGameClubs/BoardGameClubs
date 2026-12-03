@@ -2,19 +2,19 @@
 country: "CA"
 name: "Norfolk Game Group"
 type: ["Board Games"]
-days: ["Thursday"]
+days: ["Tuesday", "Thursday"]
 time: "6:00pm - 10:00pm"
 frequency: "Weekly"
 location:
-  name: "Simcoe Branch, Norfolk County Public Library"
+  name: "Simcoe Branch library (Thu) / Joy Bakery Cafe (Tue)"
   address: "46 Colborne St S, Simcoe, Ontario"
   lat: 42.8357316
   lng: -80.30688700000002
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.norfolkgamegroup.ca/img/logo.png"
+website: "https://www.norfolkgamegroup.ca/"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/share/g/18JUAFmiji/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4468"
 description: >-

@@ -18,5 +18,6 @@ facebook: "https://www.facebook.com/groups/347060993035/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2379"
 description: >-
-  Brætspilgruppe i Holstebro. Vi har samlet vores katalog under profilen "Bihol" på BoardGameGeek.
+  Brætspilgruppe i Holstebro. Vi er en uformel gruppe, der primært spiller privat, med en aktiv Facebook-side
+  'Brætspil i Holstebro og omegn'.
 ---

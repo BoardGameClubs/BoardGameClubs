@@ -2,16 +2,16 @@
 country: "CA"
 name: "Toronto Heavy BoardGamers"
 type: ["Board Games", "Wargames"]
-days: ["Various"]
-time: ""
+days: ["Saturday", "Sunday"]
+time: "11am-6pm both days"
 frequency: "Weekly"
 location:
-  name: "GTA (Downtown, Mid-Town, East)"
-  address: "Toronto, Ontario"
+  name: "The Guild House (Sat) / Face to Face Games (Sun)"
+  address: "579 St Clair Ave W / 1398 Danforth Ave, Toronto"
   lat: 43.6548253
   lng: -79.388447
-cost: "Free"
-image: ""
+cost: "$10 venue fee Saturdays; free Sundays"
+image: "https://secure.meetupstatic.com/photos/event/6/0/4/9/600_501984649.jpeg"
 website: ""
 meetup: "https://www.meetup.com/toronto-heavy-boardgamers/"
 facebook: ""

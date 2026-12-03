@@ -12,7 +12,7 @@ location:
   lng: 10.521006
 cost: "Free"
 image: ""
-website: "http://www.nemmehjemmesider.dk/side/eltojo/index.asp"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

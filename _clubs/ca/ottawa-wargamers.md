@@ -2,15 +2,15 @@
 country: "CA"
 name: "Ottawa Wargamers d'Ottawa"
 type: ["Wargames"]
-days: ["Various"]
+days: ["Saturday"]
 time: ""
-frequency: "Monthly"
+frequency: "Twice monthly"
 location:
-  name: "170 Booth St / University of Ottawa"
-  address: "Ottawa, Ontario"
-  lat: 45.4200572
-  lng: -75.7003397
-cost: "Free"
+  name: "Ottawa Main Branch Library, Room B125 (rotating venues)"
+  address: "120 Metcalfe St, Ottawa"
+  lat: 45.4203615
+  lng: -75.6955701
+cost: "$30/year membership (first admission free)"
 image: ""
 website: ""
 meetup: ""
