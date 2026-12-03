@@ -2,21 +2,22 @@
 country: "ES"
 name: "Clandestino"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "18:30-21:30"
 frequency: "Weekly"
 location:
-  name: "Casa de las Asociaciones de Alcobendas"
+  name: "Casa de las Asociaciones, Sala 12"
   address: "Calle Cáceres 18, 28100 Alcobendas"
   lat: 40.5386438
   lng: -3.6320754
 cost: "Free"
-image: ""
-website: ""
-meetup: ""
+image: "https://clandestinoasc.wordpress.com/wp-content/uploads/2024/02/cropped-logo-bueno.png"
+website: "https://clandestinoasc.wordpress.com/"
+meetup: "https://www.meetup.com/clandestino/"
 facebook: ""
+instagram: "https://www.instagram.com/clandestino_asc/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/924"
 description: >-
-  Asociación con vocación de convertirse en referencia del ocio alternativo en el municipio de Alcobendas. Formamos parte del Consejo de la Juventud de Alcobendas y participamos activamente en él. Nos gustan todo tipo de juegos de mesa, juegos de rol, wargames, Magic, videojuegos y más.
+  Somos una Asociación Juvenil de Alcobendas, Madrid, dedicada al ocio alternativo. Contamos con más de 30 juegos de mesa distintos para pasar una buena tarde con gente agradable y disfrutar de un ocio juvenil sano, diverso, inclusivo y responsable.
 ---

@@ -11,7 +11,7 @@ location:
   lat: 40.4094663
   lng: -3.6531336
 cost: "Free"
-image: ""
+image: "https://cofradiadragon.com/wp-content/uploads/logo_XX.png"
 website: "https://cofradiadragon.com/"
 meetup: ""
 facebook: ""

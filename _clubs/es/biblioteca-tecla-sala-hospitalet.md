@@ -11,8 +11,8 @@ location:
   lat: 41.3669817
   lng: 2.1158375
 cost: "Free"
-image: ""
-website: "http://ludotecla.wordpress.com"
+image: "https://ludotecla.wordpress.com/wp-content/uploads/2011/07/logo_ts.jpg"
+website: "https://ludotecla.wordpress.com/"
 meetup: ""
 facebook: ""
 discord: ""

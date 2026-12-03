@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: "http://asjm.es"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/ASJM.Sevilla"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1480"
 description: >-

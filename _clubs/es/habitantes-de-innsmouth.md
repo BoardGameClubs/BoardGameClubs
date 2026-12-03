@@ -15,6 +15,7 @@ image: ""
 website: "https://www.insmouth.com/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/603781322993695/"
+instagram: "https://www.instagram.com/habitantesdeinnsmouth/"
 discord: ""
 bgg: ""
 description: >-

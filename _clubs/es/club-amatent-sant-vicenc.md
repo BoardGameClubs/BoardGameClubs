@@ -12,7 +12,7 @@ location:
   lng: 2.0114482
 cost: "Free"
 image: ""
-website: "http://amatent.blogspot.com.es/"
+website: "https://amatent.blogspot.com/"
 meetup: ""
 facebook: ""
 discord: ""

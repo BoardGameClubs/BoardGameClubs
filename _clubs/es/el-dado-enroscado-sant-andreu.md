@@ -11,8 +11,8 @@ location:
   lat: 41.4482462
   lng: 1.9694731
 cost: "Free"
-image: ""
-website: "http://eldadoenroscado.es/"
+image: "https://eldadoenroscado.es/static/img/owl%20logo.jpg"
+website: "https://eldadoenroscado.es/es/"
 meetup: ""
 facebook: ""
 discord: ""
