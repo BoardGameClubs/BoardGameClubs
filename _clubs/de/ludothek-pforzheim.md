@@ -7,8 +7,8 @@ frequency: "Weekly"
 location:
   name: "Pforzheim"
   address: "Blumenstraße 16, 75172 Pforzheim"
-  lat: 48.88593849999999
-  lng: 8.7208104
+  lat: 48.8904219
+  lng: 8.7010672
 cost: ""
 image: ""
 website: ""

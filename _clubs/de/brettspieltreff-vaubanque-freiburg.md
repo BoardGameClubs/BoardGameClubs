@@ -10,7 +10,7 @@ location:
   lat: 47.9685863
   lng: 7.8519788
 cost: ""
-image: "https://spieletreff-freiburg.de/Wordpress/wp-content/uploads/2011/11/banner.jpg"
+image: "brettspieltreff-vaubanque-freiburg.jpg"
 website: "http://www.spieletreff-freiburg.de/Wordpress/?page_id=28"
 facebook: ""
 discord: ""

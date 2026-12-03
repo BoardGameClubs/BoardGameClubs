@@ -11,7 +11,7 @@ location:
   lat: 32.7554883
   lng: -97.3307658
 cost: "Free"
-image: "https://sites.google.com/sitesv-images-rt/APXyLQdmfweGFlsgkzTbfVn3CTENxMkch2Lv3JPVtm4zzW7mVY_aKwsACp33pGmUhh88HKLVsLkoOtDpe_dyPrb_fX80ioMIwxsG_9rc-CsoXkSK-qnA_0PaXMc9dVW6IIDMbulPYh9trqU8g1QPqGH4RTh_MHye6VqNFUgaoHHcXxjf5x6WX-VjJWKNRQTXMDFFhoZH3ZdHT2g5tlm2Yz77P9s3F6IbiACrrr45fk67DtI=w1280"
+image: ""
 website: "http://www.dfwnerdnight.org"
 meetup: ""
 facebook: ""

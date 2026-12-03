@@ -11,7 +11,7 @@ location:
   lat: 50.1070341
   lng: 8.6893984
 cost: "3,75€"
-image: "https://secure.meetupstatic.com/photos/event/7/4/b/7/600_490529879.jpeg"
+image: "frankfurt-boardgames-meetup.jpg"
 website: ""
 meetup: "https://www.meetup.com/frankfurt-boardgames"
 facebook: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.4792861
   lng: 7.321353399999999
 cost: ""
-image: "https://hippodice.de/wp-content/uploads/2025/04/Gruppenfoto-Hippodice-2024-cropped_cr.jpg"
+image: "hippodice-spieleclub-e-v-bochum.jpg"
 website: "http://www.hippodice.de/"
 facebook: "https://www.facebook.com/HippodiceSpieleclub"
 discord: ""

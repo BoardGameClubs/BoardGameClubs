@@ -6,10 +6,10 @@ days: ["Saturday"]
 time: "1:00pm"
 frequency: "Fortnightly"
 location:
-  name: "Columbia Mall food court, Grand Forks"
-  address: "Grand Forks, North Dakota 58201"
-  lat: 47.9252568
-  lng: -97.0328547
+  name: "Columbia Mall food court"
+  address: "2800 S Columbia Rd, Grand Forks, ND 58201"
+  lat: 47.8931466
+  lng: -97.0714754
 cost: "Free"
 image: ""
 website: ""

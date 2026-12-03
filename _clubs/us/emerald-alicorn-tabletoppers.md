@@ -6,10 +6,10 @@ days: ["Various"]
 time: ""
 frequency: "Fortnightly"
 location:
-  name: "Adventures Underground, Richland"
-  address: "Kennewick, Washington"
-  lat: 46.2086683
-  lng: -119.119948
+  name: "Adventures Underground"
+  address: "1391 George Washington Way, Richland, WA 99354"
+  lat: 46.2893194
+  lng: -119.275575
 cost: "Free"
 image: ""
 website: ""

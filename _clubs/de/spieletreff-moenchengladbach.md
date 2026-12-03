@@ -5,10 +5,10 @@ days: ["Various"]
 time: "19:00 - 23:00 Uhr"
 frequency: "Fortnightly"
 location:
-  name: "Gaststaette Wagner"
-  address: "Berger Dorfstrasse 45, 41189 Moenchengladbach-Wickrathberg"
-  lat: 51.1668326
-  lng: 6.449492299999999
+  name: "Gaststätte Wagner"
+  address: "Berger Dorfstraße 45, 41189 Mönchengladbach"
+  lat: 51.1125627
+  lng: 6.4155767
 cost: ""
 image: ""
 website: "https://www.spieletreff-mg.de/"

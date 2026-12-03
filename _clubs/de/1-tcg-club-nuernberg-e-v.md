@@ -10,7 +10,7 @@ location:
   lat: 49.4550067
   lng: 11.0795156
 cost: ""
-image: "https://i0.wp.com/tcg-club-nuernberg.de/wp-content/uploads/2026/01/Tcg-Nuernberg-Logo.png"
+image: "1-tcg-club-nuernberg-e-v.png"
 website: "https://tcg-club-nuernberg.de/"
 facebook: ""
 discord: "https://discord.gg/XmVejy2Bwn"

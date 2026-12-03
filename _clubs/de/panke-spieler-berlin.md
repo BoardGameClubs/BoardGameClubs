@@ -10,7 +10,7 @@ location:
   lat: 52.5700365
   lng: 13.3995756
 cost: "EUR 1 contribution"
-image: "https://image.jimcdn.com/app/cms/image/transf/dimension=4096x4096:format=jpg/path/s4f60786f2a43f9cf/image/i9d48f2a96d1fc7b2/version/1757912264/image.jpg"
+image: "panke-spieler-berlin.jpg"
 website: "https://panke-spieler.jimdofree.com/"
 facebook: ""
 discord: ""

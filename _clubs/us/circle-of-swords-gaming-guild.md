@@ -11,7 +11,7 @@ location:
   lat: 40.8611755
   lng: -79.89533279999999
 cost: "Free"
-image: "https://circleofswords.com/wp-content/uploads/2023/05/COStwittericon.jpg"
+image: "circle-of-swords-gaming-guild.jpg"
 website: "https://www.circleofswords.com"
 meetup: ""
 facebook: ""

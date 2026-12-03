@@ -10,7 +10,7 @@ location:
   lat: 52.5598542
   lng: 9.1251711
 cost: ""
-image: "https://landesberger-brettspielclub.de/wp-content/uploads/2026/01/NeuesLogoundbanner.jpeg"
+image: "landesberger-brettspielclub.jpg"
 website: "https://landesberger-brettspielclub.de/#page-content"
 facebook: ""
 discord: ""

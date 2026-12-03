@@ -10,7 +10,7 @@ location:
   lat: 51.7348556
   lng: 8.7263637
 cost: "Free"
-image: "https://paderborner-spielefreunde.de/assets/logo.png"
+image: "paderborner-spielefreunde.png"
 website: "https://paderborner-spielefreunde.de/"
 facebook: ""
 discord: ""

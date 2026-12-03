@@ -10,7 +10,7 @@ location:
   lat: 50.5839688
   lng: 6.262533
 cost: "Free"
-image: "https://mobile-brand.de/files/mobile/images/angebote/offene%20angebote/Foto%20Brander%20Brettspielabend%20klein.jpg"
+image: "brander-brettspielabend.jpg"
 website: "https://mobile-brand.de/angebot-offene-angebote/brander-brettspielabend.html"
 facebook: ""
 discord: ""

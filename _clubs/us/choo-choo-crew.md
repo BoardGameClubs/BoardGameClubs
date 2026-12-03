@@ -11,7 +11,7 @@ location:
   lat: 43.0270306
   lng: -71.1753586
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/6/c/3/highres_537061731.jpeg"
+image: "choo-choo-crew.jpg"
 website: ""
 meetup: "https://www.meetup.com/new-hampshire-choo-choo-crew-board-games/"
 facebook: ""

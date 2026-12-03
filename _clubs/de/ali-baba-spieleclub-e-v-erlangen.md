@@ -10,7 +10,7 @@ location:
   lat: 49.5867483
   lng: 11.0158505
 cost: ""
-image: "https://www.ali-baba-spieleclub.de/wp-content/uploads/2020/02/wappen-erlangen-300x225.jpg"
+image: "ali-baba-spieleclub-e-v-erlangen.jpg"
 website: "https://www.ali-baba-spieleclub.de/erlangen/"
 facebook: ""
 discord: ""

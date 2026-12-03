@@ -7,7 +7,7 @@ time: ""
 frequency: "Monthly"
 location:
   name: "Madness Games & Comics"
-  address: "Frisco Public Library, McCallum Meeting Room, Frisco, Texas 75070"
+  address: "3000 Custer Rd #310, Plano, TX 75075"
   lat: 33.0384815
   lng: -96.7323614
 cost: "Free"

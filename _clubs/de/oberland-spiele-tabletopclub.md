@@ -10,7 +10,7 @@ location:
   lat: 47.869869
   lng: 11.475872
 cost: "Free"
-image: "https://stc-oberland.de/wp-content/uploads/2024/04/Logo100x100.png"
+image: "oberland-spiele-tabletopclub.png"
 website: "https://stc-oberland.de/"
 facebook: ""
 discord: ""

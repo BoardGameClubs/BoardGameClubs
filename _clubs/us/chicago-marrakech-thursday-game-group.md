@@ -8,7 +8,7 @@ frequency: "Weekly"
 location:
   name: "Quest Networks"
   address: "7301 N Sheridan Rd, Chicago, IL 60626"
-  lat: 42.01429359999999
+  lat: 42.0142936
   lng: -87.6635325
 cost: "Free"
 image: ""

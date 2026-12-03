@@ -10,7 +10,7 @@ location:
   lat: 50.99772189999999
   lng: 11.0137723
 cost: ""
-image: "https://www.uni-erfurt.de/fileadmin/_processed_/9/6/csm_Gaming1_c467a88263.webp"
+image: "hochschulgruppe-gaming-erfurt.jpg"
 website: "https://www.uni-erfurt.de/studium/rund-ums-studium/campusleben-blog/hochschulgruppen-zeit-zum-zocken-mit-der-hsg-gaming"
 facebook: "https://www.facebook.com/hochschulgruppegaming"
 discord: ""

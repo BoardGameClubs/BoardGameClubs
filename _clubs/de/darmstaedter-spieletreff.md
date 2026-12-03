@@ -10,7 +10,7 @@ location:
   lat: 49.8695282
   lng: 8.6506852
 cost: ""
-image: "https://www.spielekreis-darmstadt.de/blogs/wp-content/uploads/2026/02/SPKDADI_LOGO_ROT_TRANSPARENT_QUER-1024x432.png"
+image: ""
 website: "http://www.spielekreis-darmstadt.de/spieletreffs/darmstadter-spieletreff/"
 facebook: ""
 discord: ""

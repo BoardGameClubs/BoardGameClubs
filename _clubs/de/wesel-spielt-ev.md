@@ -6,11 +6,11 @@ time: "18:00-22:00"
 frequency: "Monthly"
 location:
   name: "Weseler Kanu-Club"
-  address: "Am Yachthafen 3"
-  lat: 51.6802862
-  lng: 6.5529368
+  address: "Am Yachthafen 3, 46487 Wesel"
+  lat: 51.6631421
+  lng: 6.5879444
 cost: "Free"
-image: "https://weselspielt.de/wp-content/uploads/2024/02/cropped-wESEL-normal1000-1.jpg"
+image: "wesel-spielt-ev.jpg"
 website: "https://weselspielt.de/"
 facebook: ""
 discord: ""

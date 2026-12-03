@@ -10,7 +10,7 @@ location:
   lat: 49.8537341
   lng: 8.656811
 cost: ""
-image: "https://www.spielekreis-darmstadt.de/blogs/wp-content/uploads/2021/12/bessungen_spiele_250.jpg"
+image: "bessunger-spielefreunde-darmstadt.jpg"
 website: "http://www.spielekreis-darmstadt.de/spieletreffs/bessunger-spielefreunde/"
 facebook: ""
 discord: ""

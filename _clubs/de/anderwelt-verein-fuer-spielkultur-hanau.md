@@ -10,7 +10,7 @@ location:
   lat: 50.1268222
   lng: 8.9216451
 cost: ""
-image: "http://anderwelt.net/img/anderwelt_schriftzug.gif"
+image: "anderwelt-verein-fuer-spielkultur-hanau.png"
 website: "http://anderwelt.net/index2.htm"
 facebook: ""
 discord: ""

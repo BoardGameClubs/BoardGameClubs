@@ -11,7 +11,7 @@ location:
   lat: 36.0948221
   lng: -80.2434028
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/6/9/5/5/highres_486626965.jpeg"
+image: "camel-city-gamers-of-winston-salem-nc.png"
 website: ""
 meetup: "http://www.meetup.com/Camel-City-Gamers/"
 facebook: ""

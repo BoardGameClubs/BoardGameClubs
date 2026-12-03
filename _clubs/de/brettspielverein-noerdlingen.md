@@ -10,7 +10,7 @@ location:
   lat: 48.8443614
   lng: 10.4796977
 cost: ""
-image: "https://spiele-noe.de/gallery/Header2_breit-ts1720168681.png?ts=1789920151"
+image: "brettspielverein-noerdlingen.png"
 website: "https://spiele-noe.de/"
 facebook: ""
 discord: ""

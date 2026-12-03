@@ -11,7 +11,7 @@ location:
   lat: 38.62742799999999
   lng: -90.1982439
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/9/e/c/c/600_447760652.jpeg"
+image: "the-st-louis-boardgames-meetup-group.jpg"
 website: ""
 meetup: "http://meetup.com/St-Louis-Board-Games/"
 facebook: ""

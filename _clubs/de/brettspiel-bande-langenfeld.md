@@ -10,7 +10,7 @@ location:
   lat: 51.1316082
   lng: 6.988739499999999
 cost: ""
-image: "http://brettspiel-bande.de/wp-content/uploads/2022/12/BrettspielBande-final-1.png"
+image: "brettspiel-bande-langenfeld.png"
 website: "http://brettspiel-bande.de/"
 facebook: "https://www.facebook.com/brettspiel.bande.1/"
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 54.07396800000001
   lng: 9.984576299999999
 cost: ""
-image: "https://rkspiele.de/wordpress/wp-content/uploads/2023/11/IMG_1575.jpeg"
+image: "gilde-der-spieler-e-v-neumuenster.jpg"
 website: "https://rkspiele.de/gilde-der-spieler-e-v/"
 facebook: "https://www.facebook.com/pages/Gilde-NMS/203017739803388"
 discord: ""

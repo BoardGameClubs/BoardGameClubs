@@ -10,7 +10,7 @@ location:
   lat: 52.0903623
   lng: 9.3516655
 cost: ""
-image: "https://lasertag-hameln.de/wp-content/uploads/Hameln-Spielt-01-e1519673374201-768x433.jpeg"
+image: "hameln-spielt.jpg"
 website: "https://lasertag-hameln.de/hameln-spielt/"
 facebook: ""
 discord: ""

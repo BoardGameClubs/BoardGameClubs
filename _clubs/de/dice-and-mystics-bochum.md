@@ -10,7 +10,7 @@ location:
   lat: 51.4284308
   lng: 7.1544452
 cost: ""
-image: "https://www.diceandmystics.de/wordpress/wp-content/uploads/2017/02/cropped-dambanner-e1487153070441.png"
+image: ""
 website: "http://www.diceandmystics.de/de/"
 facebook: ""
 discord: ""

@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "The Local"
   address: "1333 Park Street, Alameda, California 94501"
-  lat: 37.7798721
-  lng: -122.2821855
+  lat: 37.7634128
+  lng: -122.2438855
 cost: "Free"
 image: ""
 website: ""

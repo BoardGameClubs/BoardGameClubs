@@ -11,7 +11,7 @@ location:
   lat: 33.6585087
   lng: -117.8036815
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/a/1/8/5/highres_536321349.jpeg"
+image: "board-of-games-irvine.jpg"
 website: ""
 meetup: "https://www.meetup.com/board-games-orange-county-ca/"
 facebook: ""

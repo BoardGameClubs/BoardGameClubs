@@ -11,7 +11,7 @@ location:
   lat: 41.88325
   lng: -87.6323879
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/9/6/e/a/highres_484058634.jpeg"
+image: "beers-board-games-chicago.jpg"
 website: ""
 meetup: "https://www.meetup.com/Beer-Board-Games-Chicago/"
 facebook: ""

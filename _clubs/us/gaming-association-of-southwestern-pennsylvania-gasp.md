@@ -6,10 +6,10 @@ days: ["Saturday"]
 time: "10:00am - 10:00pm"
 frequency: "Monthly"
 location:
-  name: "Baldwin Community United Methodist Church, Pittsburgh"
-  address: "Pittsburgh, Pennsylvania"
-  lat: 40.4386612
-  lng: -79.99723519999999
+  name: "Baldwin Community United Methodist Church"
+  address: "5001 Baptist Rd, Pittsburgh, PA 15236"
+  lat: 40.3574108
+  lng: -80.0001074
 cost: "$10 (free for first-time attendees; $15 families)"
 image: ""
 website: "https://www.GASPgamer.com"

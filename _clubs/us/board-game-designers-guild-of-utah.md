@@ -11,7 +11,7 @@ location:
   lat: 40.7605601
   lng: -111.8881397
 cost: "Free"
-image: "https://www.bgdg.games/wp-content/uploads/2019/10/cropped-BGDG_Icon_resized-1-270x270.png"
+image: "board-game-designers-guild-of-utah.png"
 website: "http://www.bgdg.games"
 meetup: ""
 facebook: ""

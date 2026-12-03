@@ -10,7 +10,7 @@ location:
   lat: 47.93725269999999
   lng: 8.7313393
 cost: "Free"
-image: "https://refugium-immendingen.de/wp-content/uploads/2021/03/cropped-cropped-Logo-Kopfschaltung-mit-Hintergrund.jpg"
+image: "refugium-immendingen.jpg"
 website: "https://refugium-immendingen.de/"
 facebook: "https://www.facebook.com/refugiumimmendingen"
 discord: ""

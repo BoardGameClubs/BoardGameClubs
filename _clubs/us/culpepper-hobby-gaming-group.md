@@ -11,7 +11,7 @@ location:
   lat: 38.4830394
   lng: -77.9766357
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/9/2/3/3/clean_470977427.webp"
+image: "culpepper-hobby-gaming-group.jpg"
 website: ""
 meetup: "http://www.meetup.com/Culpeper-Hobby-Board-Gaming-Meetup/"
 facebook: ""

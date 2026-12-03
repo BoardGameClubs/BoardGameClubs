@@ -6,9 +6,9 @@ time: "16:00 - 20:00"
 frequency: "Monthly"
 location:
   name: "Nebelthau-Gymnasium"
-  address: "Charlotte-Wolff-Allee 12"
-  lat: 53.1739032
-  lng: 8.6829711
+  address: "Charlotte-Wolff-Allee 12, 28717 Bremen"
+  lat: 53.1737996
+  lng: 8.6790688
 cost: "Free"
 image: ""
 website: "https://www.nebelthau-gymnasium.de/"

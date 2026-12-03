@@ -6,11 +6,11 @@ time: "17:00 - 20:00 Uhr"
 frequency: "Weekly"
 location:
   name: "Unter den Eichen 62a"
-  address: "40625 Duesseldorf"
-  lat: 51.2153849
-  lng: 6.7975715
+  address: "Unter den Eichen 62a, 40625 Düsseldorf"
+  lat: 51.2336373
+  lng: 6.8548854
 cost: ""
-image: "https://image.jimcdn.com/app/cms/image/transf/dimension=547x10000:format=png/path/sf031f11aeaa74125/image/i799edcf6592cd591/version/1575207908/image.png"
+image: "spielerei-duesseldorf.png"
 website: "https://www.spielerei-duesseldorf.de/"
 facebook: ""
 discord: ""

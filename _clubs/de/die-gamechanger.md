@@ -10,7 +10,7 @@ location:
   lat: 51.158469
   lng: 7.002686
 cost: "Free"
-image: "https://gamechanger-spieletreff.de/wp-content/uploads/2021/10/Gamechanger_Brettspieletreff.png"
+image: "die-gamechanger.png"
 website: "https://gamechanger-spieletreff.de/"
 facebook: ""
 discord: ""

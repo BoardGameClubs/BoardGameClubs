@@ -11,7 +11,7 @@ location:
   lat: 40.5457306
   lng: -74.33088889999999
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/2/5/2/0/highres_439869504.jpeg"
+image: "boardgames-nj.jpg"
 website: ""
 meetup: "http://www.meetup.com/BoardgamesNJ/"
 facebook: ""

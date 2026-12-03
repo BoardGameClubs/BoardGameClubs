@@ -5,12 +5,12 @@ days: ["Thursday"]
 time: "Thu 19:00-23:00"
 frequency: "Monthly"
 location:
-  name: "Altes Kantonsgefaengnis / Seniorentreff"
-  address: "Jahnstrasse 4, Mutterstadt"
-  lat: 49.4423959
-  lng: 8.3619419
+  name: "Altes Kantonsgefängnis / Seniorentreff"
+  address: "Jahnstraße 4, 67112 Mutterstadt"
+  lat: 49.4427583
+  lng: 8.357025
 cost: "Free"
-image: "https://vorderpfalz-spielt.de/wp-content/uploads/2023/11/Elwetritsch-transparenter-Hintergrund-Zuschnitt-830x1024.png"
+image: "vorderpfalz-spielt.png"
 website: "https://vorderpfalz-spielt.de/"
 facebook: ""
 discord: ""

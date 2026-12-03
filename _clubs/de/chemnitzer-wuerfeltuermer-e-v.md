@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Inspire"
   address: "Brühl 49, 09111 Chemnitz"
-  lat: 50.8365233
-  lng: 12.9239317
+  lat: 50.8423175
+  lng: 12.9243953
 cost: ""
-image: "https://wuerfeltuermer.de/wordpress/wp-content/uploads/2016/04/Schriftzug-1.jpg"
+image: "chemnitzer-wuerfeltuermer-e-v.jpg"
 website: "https://wuerfeltuermer.de/"
 facebook: "https://facebook.com/Chemnitzer-W%C3%BCrfelt%C3%BCrmer-119938678388252"
 discord: ""

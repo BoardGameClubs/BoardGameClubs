@@ -7,10 +7,10 @@ frequency: "Weekly"
 location:
   name: "KASCH"
   address: "Bergstraße 2, 28832 Achim"
-  lat: 53.0230093
-  lng: 9.0726476
+  lat: 53.0112722
+  lng: 9.0386
 cost: ""
-image: "https://achimer-bc.de/wp-content/uploads/2019/11/logo_abc_neu-298x300.png"
+image: "achimer-brettspiele-club-e-v.png"
 website: "https://www.facebook.com/Achimer-Brettspiele-Club-eV-147185515489248/"
 facebook: "https://www.facebook.com/Achimer-Brettspiele-Club-eV-147185515489248/"
 discord: ""

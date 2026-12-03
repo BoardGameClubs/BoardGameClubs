@@ -10,7 +10,7 @@ location:
   lat: 51.6798375
   lng: 6.9289735
 cost: ""
-image: "https://www.dorsten-spielt.de/wp-content/uploads/2019/03/cropped-Kopfbild-2.jpg"
+image: "dorsten-spielt.jpg"
 website: "http://www.dorsten-spielt.de/"
 facebook: ""
 discord: ""

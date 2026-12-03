@@ -7,9 +7,9 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Porter Square, Cambridge"
-  address: "Watertown, Massachusetts 02472"
-  lat: 42.3709299
-  lng: -71.1828321
+  address: "Porter Square, Cambridge, MA 02140"
+  lat: 42.3913695
+  lng: -71.1232582
 cost: "Free"
 image: ""
 website: ""

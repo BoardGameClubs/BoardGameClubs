@@ -6,10 +6,10 @@ days: ["Saturday"]
 time: "7:00pm"
 frequency: "Fortnightly"
 location:
-  name: "Jenny & Matt's house, Lansdale, PA"
-  address: "Hatfield, Pennsylvania"
-  lat: 40.27982739999999
-  lng: -75.2993417
+  name: "Private home, Lansdale"
+  address: "Lansdale, Pennsylvania"
+  lat: 40.2414952
+  lng: -75.2837862
 cost: "$1"
 image: ""
 website: ""

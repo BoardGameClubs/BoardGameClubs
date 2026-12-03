@@ -10,7 +10,7 @@ location:
   lat: 47.99941279999999
   lng: 7.792186600000001
 cost: ""
-image: "https://spieletreff-freiburg.de/Wordpress/wp-content/uploads/2011/11/banner.jpg"
+image: "brettspieltreff-rieselfeld-freiburg.jpg"
 website: "http://www.spieletreff-freiburg.de/Wordpress/?page_id=895"
 facebook: ""
 discord: ""

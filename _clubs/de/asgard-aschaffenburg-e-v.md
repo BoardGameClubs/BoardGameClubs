@@ -10,7 +10,7 @@ location:
   lat: 49.9951707
   lng: 9.115508
 cost: ""
-image: "https://asgard-ab.com/wp-content/uploads/2016/04/cropped-cropped-cropped-FB_Billboard_Asgard_2016.-1-1.jpg"
+image: "asgard-aschaffenburg-e-v.jpg"
 website: "http://asgard-ab.com/"
 facebook: "https://www.facebook.com/asgard.ab/"
 discord: "https://discord.com/invite/bAfa5uNpWt"

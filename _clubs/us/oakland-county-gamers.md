@@ -7,9 +7,9 @@ time: "12:00pm - 10:00pm"
 frequency: "Monthly"
 location:
   name: "VFW Wixom"
-  address: "2652 Hillcrest, Wixom, MI"
-  lat: 42.5037858
-  lng: -83.5349877
+  address: "2652 Hillcrest, Wixom, MI 48393"
+  lat: 42.5533011
+  lng: -83.5256019
 cost: "Free"
 image: ""
 website: ""

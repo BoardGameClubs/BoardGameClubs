@@ -11,7 +11,7 @@ location:
   lat: 48.5719955
   lng: 13.4547994
 cost: "Free"
-image: "https://passauer-wuerfelwoelfe.de/img/banner_wuerfelwoelfe_hp.jpg"
+image: "passauer-wuerfelwoelfe.jpg"
 website: "https://passauer-wuerfelwoelfe.de/"
 meetup: ""
 facebook: ""

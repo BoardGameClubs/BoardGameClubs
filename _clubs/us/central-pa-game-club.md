@@ -8,8 +8,8 @@ frequency: "Fortnightly"
 location:
   name: "Colonial Park United Church of Christ"
   address: "5000 Devonshire Rd, Harrisburg, PA 17109"
-  lat: 40.2731911
-  lng: -76.8867008
+  lat: 40.3077423
+  lng: -76.807463
 cost: "Free"
 image: ""
 website: "http://centralpagameclub.com/"

@@ -10,7 +10,7 @@ location:
   lat: 50.8534421
   lng: 12.7291789
 cost: ""
-image: "https://www.ali-baba-spieleclub.de/wp-content/uploads/2019/01/wappen-chemnitz-300x225.jpg"
+image: "ali-baba-spieleclub-e-v-chemnitz.jpg"
 website: "https://www.ali-baba-spieleclub.de/chemnitz/"
 facebook: ""
 discord: ""

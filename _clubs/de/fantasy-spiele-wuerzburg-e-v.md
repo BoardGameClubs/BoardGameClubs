@@ -10,7 +10,7 @@ location:
   lat: 49.7969495
   lng: 9.9350009
 cost: ""
-image: "https://fswue.de/wp-content/themes/fswue/assets/img/og-default.jpg?v=2"
+image: "fantasy-spiele-wuerzburg-e-v.jpg"
 website: "https://fswue.de/"
 facebook: "https://www.facebook.com/FSWue"
 discord: ""

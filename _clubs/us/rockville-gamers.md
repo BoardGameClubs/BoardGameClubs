@@ -11,7 +11,7 @@ location:
   lat: 39.0569983
   lng: -77.1256588
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/5/9/3/2/600_533182834.jpeg"
+image: "rockville-gamers.jpg"
 website: ""
 meetup: "https://www.meetup.com/rockville-gamers-we-have-cake/"
 facebook: ""

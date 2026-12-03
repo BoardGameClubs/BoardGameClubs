@@ -10,7 +10,7 @@ location:
   lat: 51.5081979
   lng: 7.441617300000001
 cost: ""
-image: "https://spieleunion.de/content/images/size/w1200/2026/11/Brettspiele-vor-der-SpieleUnion-Dortmund-2.png"
+image: "brettspielunion-dortmund.jpg"
 website: "https://brettspielunion-dortmund.de/"
 facebook: ""
 discord: ""

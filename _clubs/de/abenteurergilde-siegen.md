@@ -10,7 +10,7 @@ location:
   lat: 50.8758109
   lng: 8.0224876
 cost: "€2 per event"
-image: "https://abenteuer-gilde-siegen.de/wp-content/uploads/2026/10/AGS_Logo_klein-1.png"
+image: "abenteurergilde-siegen.png"
 website: "https://abenteuer-gilde-siegen.de/"
 facebook: ""
 discord: "https://discord.gg/shPgD6pm9A"

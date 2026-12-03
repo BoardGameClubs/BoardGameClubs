@@ -10,7 +10,7 @@ location:
   lat: 48.8066616
   lng: 9.529632
 cost: ""
-image: "http://www.brettspieltreff-schorndorf.de/assets/logo.jpg"
+image: "brettspieletreff-lorch-schorndorf.jpg"
 website: "http://www.brettspieltreff-schorndorf.de/"
 facebook: ""
 discord: ""

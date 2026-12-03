@@ -7,9 +7,9 @@ time: "9:00am - 5:00pm"
 frequency: "Fortnightly"
 location:
   name: "Franconia District Governmental Center"
-  address: "7130 Silver Lake Blvd, Rm 117-120, Alexandria, VA"
-  lat: 38.762556
-  lng: -77.1552928
+  address: "7130 Silver Lake Blvd, Rm 117-120, Alexandria, VA 22315"
+  lat: 38.7628404
+  lng: -77.1555972
 cost: "Free"
 image: ""
 website: "https://groups.io/g/kgb/topics"

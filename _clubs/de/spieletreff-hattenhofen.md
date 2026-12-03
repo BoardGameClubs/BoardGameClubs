@@ -10,7 +10,7 @@ location:
   lat: 48.66565550000001
   lng: 9.574897
 cost: ""
-image: "https://impro.usercontent.one/appid/oneComWsb/domain/spieletreff-hattenhofen.de/media/spieletreff-hattenhofen.de/onewebmedia/FB.jpg?etag=%225a512-66af83ba%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=285%2B325&extract=0%2B6%2B285%2B319&quality=85"
+image: ""
 website: "https://spieletreff-hattenhofen.de/"
 facebook: ""
 discord: ""

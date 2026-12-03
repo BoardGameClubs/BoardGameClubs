@@ -10,7 +10,7 @@ location:
   lat: 52.26139550000001
   lng: 10.5025372
 cost: ""
-image: "https://wuerfelgleis.de/wp-content/uploads/2024/08/6.png"
+image: "spieletreff-wuerfelgleis-braunschweig.png"
 website: "https://wuerfelgleis.de/"
 facebook: ""
 discord: ""

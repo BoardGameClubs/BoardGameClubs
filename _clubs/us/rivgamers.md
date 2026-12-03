@@ -11,7 +11,7 @@ location:
   lat: 42.6405912
   lng: -84.5152545
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/4/e/e/a/600_467600202.jpeg"
+image: "rivgamers.jpg"
 website: ""
 meetup: "https://www.meetup.com/holt-card-games-meetup/"
 facebook: ""

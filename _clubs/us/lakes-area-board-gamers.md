@@ -7,9 +7,9 @@ time: ""
 frequency: "Monthly"
 location:
   name: "Game State"
-  address: "Game State, 414 Grand Ave, Spencer, IA 51301"
-  lat: 43.1456986
-  lng: -95.1450794
+  address: "414 Grand Ave, Spencer, IA 51301"
+  lat: 43.1419325
+  lng: -95.1442249
 cost: "Free"
 image: ""
 website: ""

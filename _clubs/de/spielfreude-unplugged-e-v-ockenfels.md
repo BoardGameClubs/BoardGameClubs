@@ -10,7 +10,7 @@ location:
   lat: 50.5759863
   lng: 7.2752421
 cost: ""
-image: "https://www.spielfreude-unplugged.de/wp-content/uploads/2022/12/12717376_562936757198079_8975424822772582000_n.jpg"
+image: "spielfreude-unplugged-e-v-ockenfels.jpg"
 website: "http://www.spielfreude-unplugged.de/"
 facebook: ""
 discord: ""

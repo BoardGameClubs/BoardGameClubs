@@ -10,7 +10,7 @@ location:
   lat: 48.5283076
   lng: 9.3484812
 cost: ""
-image: "https://www.fritzelsspielerei.de/wp-content/uploads/2018/03/cropped-Logo-FritZels-Spielerei.png"
+image: "fritzel-s-spielerei-dettingen.png"
 website: "http://www.fritzelsspielerei.de/"
 facebook: "https://www.facebook.com/FritZelsSpielerei"
 discord: ""

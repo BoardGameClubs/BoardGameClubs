@@ -10,7 +10,7 @@ location:
   lat: 50.83461
   lng: 12.9398047
 cost: "Free"
-image: "https://www.kaffeesatz-chemnitz.de/logo-128-70.png"
+image: "kaffeesatz-ev.png"
 website: "https://www.kaffeesatz-chemnitz.de/"
 facebook: ""
 discord: "https://discord.com/invite/gereBJT"

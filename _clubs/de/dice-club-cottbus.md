@@ -10,7 +10,7 @@ location:
   lat: 51.7561285
   lng: 14.3092474
 cost: ""
-image: "https://www.diceclubcottbus.de/media/start/spieleabend-2.jpg"
+image: "dice-club-cottbus.jpg"
 website: "https://www.diceclubcottbus.de/"
 facebook: ""
 discord: "https://discord.gg/hgunTjE4vw"

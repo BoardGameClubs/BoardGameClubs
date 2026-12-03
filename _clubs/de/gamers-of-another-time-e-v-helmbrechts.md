@@ -10,7 +10,7 @@ location:
   lat: 50.2342951
   lng: 11.7290702
 cost: ""
-image: "https://www.goat-ev.de/wp-content/uploads/2025/05/photo_2025-05-06_09-12-48-1024x768.jpg"
+image: "gamers-of-another-time-e-v-helmbrechts.jpg"
 website: "https://www.goat-ev.de/vereinsleben/"
 facebook: "https://www.facebook.com/pages/Gamers-of-another-Time/481493608563377"
 discord: ""

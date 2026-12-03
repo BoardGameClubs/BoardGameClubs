@@ -10,7 +10,7 @@ location:
   lat: 52.2518125
   lng: 10.4859395
 cost: "Free"
-image: "https://www.brotundspielebs.de/wp-content/uploads/2025/11/Logo_Facebook-742x1024.jpg"
+image: "brot-und-spiele-braunschweig.jpg"
 website: "https://www.brotundspielebs.de/"
 facebook: ""
 discord: "https://discord.gg/3Vg4BwpkgR"

@@ -11,7 +11,7 @@ location:
   lat: 41.0762077
   lng: -73.85874609999999
 cost: "Free"
-image: "https://www.westchestergaming.org/wp-content/themes/wgg-2016/assets/img/wgg.png"
+image: "westchester-gaming-group.png"
 website: "https://www.westchestergaming.org"
 meetup: "https://www.meetup.com/westchester-gaming-group/"
 facebook: "https://www.facebook.com/westchestergaming"

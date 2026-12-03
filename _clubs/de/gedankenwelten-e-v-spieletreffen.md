@@ -10,7 +10,7 @@ location:
   lat: 49.32535370000001
   lng: 7.3448047
 cost: ""
-image: "https://www.gedankenwelten-ev.de/img/topbanner.gif"
+image: "gedankenwelten-e-v-spieletreffen.png"
 website: "http://www.gedankenwelten-ev.de/home.html"
 facebook: ""
 discord: ""

@@ -11,7 +11,7 @@ location:
   lat: 42.7109535
   lng: -73.204017
 cost: "Free"
-image: "https://www.berkshiregamers.org/wp-content/uploads/2021/12/cropped-cropped-BGLogoNew250-1-1.png"
+image: "berkshire-county-tabletop-gamers.png"
 website: "http://www.berkshiregamers.org"
 meetup: ""
 facebook: ""

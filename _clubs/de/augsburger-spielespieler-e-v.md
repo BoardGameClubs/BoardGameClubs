@@ -10,7 +10,7 @@ location:
   lat: 48.3796752
   lng: 10.8528247
 cost: ""
-image: "https://spielespieler.de/wp-content/uploads/banner_994_168.gif"
+image: "augsburger-spielespieler-e-v.png"
 website: "https://spielespieler.de/"
 facebook: "https://www.facebook.com/Spielespieler/"
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 53.86820849999999
   lng: 10.7312381
 cost: "Free"
-image: "https://www.ludo-liubice.de/wp-content/uploads/2026/10/cropped-Ludo-luibice-Banner-oben_2026-10-05.png"
+image: "ludo-liubice-ev.png"
 website: "https://www.ludo-liubice.de/"
 facebook: ""
 discord: ""

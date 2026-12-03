@@ -6,10 +6,10 @@ days: ["Sunday"]
 time: "1:00pm - 7:00pm"
 frequency: "Weekly"
 location:
-  name: "Eclipse Cards and Games, North Richland Hills"
-  address: "Dallas/Fort Worth Metroplex, Texas"
-  lat: 32.7766642
-  lng: -96.79698789999999
+  name: "Eclipse Cards and Games"
+  address: "North Richland Hills, Texas"
+  lat: 32.8342952
+  lng: -97.2289029
 cost: "Free"
 image: ""
 website: ""

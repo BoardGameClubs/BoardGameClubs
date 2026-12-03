@@ -10,7 +10,7 @@ location:
   lat: 48.1962376
   lng: 8.4676022
 cost: ""
-image: "https://www.spielevater.de/wp-content/uploads/2020/01/OG_Image_Logo.jpg"
+image: "spieleabende-mit-dem-spielevater-eschbronn.jpg"
 website: "https://www.spielevater.de/veranstaltungen/spieleabende/"
 facebook: ""
 discord: ""

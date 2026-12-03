@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Stadtbücherei Wolfenbüttel"
   address: "Bahnhof 1, 38300 Wolfenbüttel"
-  lat: 52.1492943
-  lng: 10.5617114
+  lat: 52.1594517
+  lng: 10.5322915
 cost: ""
-image: "https://brettspielfreunde-wf.de/wp-content/uploads/2025/08/Header3_4F.png"
+image: "brettspielfreunde-wf-wolfenbuettel.png"
 website: "https://www.brettspielfreunde-wf.de/"
 facebook: "https://www.facebook.com/BrettspielfreundeWF"
 discord: ""

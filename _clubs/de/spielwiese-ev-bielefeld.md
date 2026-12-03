@@ -5,10 +5,10 @@ days: ["Friday"]
 time: "20:00-23:45"
 frequency: "Weekly"
 location:
-  name: "Wohncafe Oldentrup"
-  address: "Lueneburger Str. 80, 33719 Bielefeld"
-  lat: 52.0130882
-  lng: 8.6057993
+  name: "Wohncafé Oldentrup"
+  address: "Lüneburger Straße 80, 33719 Bielefeld"
+  lat: 52.0155624
+  lng: 8.6101088
 cost: "Free"
 image: ""
 website: "https://www.spielwiese-bielefeld.de/"

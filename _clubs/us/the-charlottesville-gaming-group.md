@@ -11,7 +11,7 @@ location:
   lat: 38.0301826
   lng: -78.4769353
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/e/4/3/6/600_500398422.jpeg"
+image: "the-charlottesville-gaming-group.jpg"
 website: ""
 meetup: "http://www.meetup.com/Charlottesville-Gaming-Group/"
 facebook: ""

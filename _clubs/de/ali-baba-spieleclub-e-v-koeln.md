@@ -10,7 +10,7 @@ location:
   lat: 50.96850689999999
   lng: 6.9489915
 cost: ""
-image: "https://www.ali-baba-spieleclub.de/wp-content/uploads/2019/01/wappen-koeln-300x225.jpg"
+image: "ali-baba-spieleclub-e-v-koeln.jpg"
 website: "https://www.ali-baba-spieleclub.de/koeln/"
 facebook: ""
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.0139761
   lng: 7.079237399999999
 cost: ""
-image: "https://spielbaustelle.de/wp-content/uploads/Logos_Icons/Spielbaustelle-Logo_und_Text_Header_Webseite.png"
+image: "die-spielebaustelle-e-v-bergisch-gladbach.png"
 website: "https://www.spielbaustelle.de/"
 facebook: ""
 discord: ""

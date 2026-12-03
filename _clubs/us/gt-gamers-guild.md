@@ -6,10 +6,10 @@ days: ["Sunday"]
 time: "3:00pm"
 frequency: "Weekly"
 location:
-  name: "Student Center, Georgia Tech"
-  address: "Atlanta, Georgia"
-  lat: 33.7501275
-  lng: -84.3885209
+  name: "John Lewis Student Center, Georgia Tech"
+  address: "351 Ferst Dr NW, Atlanta, GA 30332"
+  lat: 33.7740362
+  lng: -84.3990168
 cost: "Free"
 image: ""
 website: "http://jacketpages.gatech.edu/organizations/view/28103"

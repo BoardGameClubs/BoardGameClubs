@@ -10,7 +10,7 @@ location:
   lat: 49.8243483
   lng: 8.651518
 cost: ""
-image: "https://www.spielekreis-darmstadt.de/blogs/wp-content/uploads/2026/02/SPKDADI_LOGO_ROT_TRANSPARENT_QUER-1024x432.png"
+image: ""
 website: "https://www.spielekreis-darmstadt.de/spieletreffs/eberstaedter-spielerunde/"
 facebook: ""
 discord: ""

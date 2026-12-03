@@ -10,7 +10,7 @@ location:
   lat: 47.99631549999999
   lng: 7.8107621
 cost: ""
-image: "https://spieletreff-freiburg.de/Wordpress/wp-content/uploads/2011/11/banner.jpg"
+image: "brettspieltreff-weingarten-freiburg.jpg"
 website: "http://www.spieletreff-freiburg.de/Wordpress/?page_id=32"
 facebook: ""
 discord: ""

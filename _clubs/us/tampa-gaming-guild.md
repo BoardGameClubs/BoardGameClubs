@@ -11,7 +11,7 @@ location:
   lat: 28.0465155
   lng: -82.46062309999999
 cost: "Free"
-image: "https://tampagamingguild.com/assets/images/header-colored-logo.png"
+image: "tampa-gaming-guild.png"
 website: "https://tampagamingguild.com"
 meetup: ""
 facebook: ""

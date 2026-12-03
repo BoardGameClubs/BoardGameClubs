@@ -6,10 +6,10 @@ days: ["Tuesday"]
 time: "5:00pm - 9:00pm"
 frequency: "Weekly"
 location:
-  name: "Park Meadows Mall food court, south Denver"
-  address: "Greater Denver Area, Colorado"
-  lat: 39.7392358
-  lng: -104.990251
+  name: "Park Meadows Mall food court"
+  address: "8401 Park Meadows Center Dr, Lone Tree, CO 80124"
+  lat: 39.562641
+  lng: -104.876604
 cost: "Free"
 image: ""
 website: ""

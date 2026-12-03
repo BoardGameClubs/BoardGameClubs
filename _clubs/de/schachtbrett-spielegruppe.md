@@ -10,7 +10,7 @@ location:
   lat: 51.49611290000001
   lng: 6.5290328
 cost: "Free"
-image: "https://schachtbrett.de/wp-content/uploads/go-x/u/dbea8e0f-d5da-4124-b8cd-7bb57fb176ed/image-1200x1600.png"
+image: "schachtbrett-spielegruppe.png"
 website: "https://www.schachtbrett.de/"
 facebook: ""
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.22354869999999
   lng: 6.665172399999999
 cost: ""
-image: "https://spielonauten-neuss.de/bilder/startseite/meeples-startseite.jpg"
+image: "spielonauten-neuss.jpg"
 website: ""
 facebook: ""
 discord: ""

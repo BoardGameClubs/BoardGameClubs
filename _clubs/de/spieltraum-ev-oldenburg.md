@@ -7,8 +7,8 @@ frequency: "Weekly"
 location:
   name: "Haus der Jugend"
   address: "Esskamp 126, 26127 Oldenburg"
-  lat: 53.15269439999999
-  lng: 8.210557999999999
+  lat: 53.1702802
+  lng: 8.211951
 cost: "Free"
 image: ""
 website: "https://www.spieltraum-oldenburg.de/"

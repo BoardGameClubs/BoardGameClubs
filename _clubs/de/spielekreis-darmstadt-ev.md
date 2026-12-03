@@ -5,10 +5,10 @@ days: ["Various"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Luisenplatz 4"
-  address: "1. OG, Darmstadt"
-  lat: 49.8653623
-  lng: 8.5958003
+  name: "Luisenplatz 4 (1. OG)"
+  address: "Luisenplatz 4, 64283 Darmstadt"
+  lat: 49.872882
+  lng: 8.6511043
 cost: "Free"
 image: ""
 website: "https://www.spielekreis-darmstadt.de/"

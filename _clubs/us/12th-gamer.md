@@ -11,7 +11,7 @@ location:
   lat: 30.6210482
   lng: -96.3255016
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/7/e/5/9/highres_490412345.jpeg"
+image: "12th-gamer.png"
 website: ""
 meetup: "http://www.meetup.com/the12thgamer/"
 facebook: ""

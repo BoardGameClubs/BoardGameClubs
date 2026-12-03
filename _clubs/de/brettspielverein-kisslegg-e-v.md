@@ -5,10 +5,10 @@ days: ["Tuesday"]
 time: "19:30 - 23:00"
 frequency: "Weekly"
 location:
-  name: "Evangelisches Gemeindehaus, Kißlegg"
-  address: "88353 Kißlegg"
-  lat: 47.7925042
-  lng: 9.894487000000002
+  name: "Evangelisches Gemeindehaus"
+  address: "Bahnhofstraße 6, 88353 Kißlegg"
+  lat: 47.79295
+  lng: 9.88156
 cost: ""
 image: ""
 website: "https://www.ludite-kisslegg.de/"

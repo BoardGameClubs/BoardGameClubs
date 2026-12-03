@@ -11,7 +11,7 @@ location:
   lat: 41.719978
   lng: -87.7479528
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/e/1/3/3/highres_435837651.jpeg"
+image: "4-onions.jpg"
 website: ""
 meetup: "https://www.meetup.com/4-Onions-Gaming-Group/"
 facebook: ""

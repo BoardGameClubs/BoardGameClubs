@@ -11,7 +11,7 @@ location:
   lat: 31.3112936
   lng: -92.4451371
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/1/5/b/5/highres_453305557.jpeg"
+image: "cenla-tabletop-gamers.jpg"
 website: ""
 meetup: "http://www.meetup.com/Cenla-Tabletop-Gamers-Guild/"
 facebook: ""

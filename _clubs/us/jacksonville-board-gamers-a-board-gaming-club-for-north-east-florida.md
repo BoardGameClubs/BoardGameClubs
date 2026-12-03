@@ -11,7 +11,7 @@ location:
   lat: 30.3297566
   lng: -81.6591529
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/7/5/a/e/clean_526290126.webp"
+image: "jacksonville-board-gamers-a-board-gaming-club-for-north-east-florida.jpg"
 website: ""
 meetup: "https://www.meetup.com/jacksonville-boardgame-group/"
 facebook: ""

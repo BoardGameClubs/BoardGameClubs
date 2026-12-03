@@ -10,7 +10,7 @@ location:
   lat: 48.0951473
   lng: 9.7901525
 cost: ""
-image: "https://rollenspielverein-biberach.de/wp-content/themes/palaver/images/palaver.png"
+image: "rollenspielverein-palaver-e-v-sektion-brettspiele-biberach-a-d-riss.png"
 website: "http://rollenspielverein-biberach.de/"
 facebook: ""
 discord: ""

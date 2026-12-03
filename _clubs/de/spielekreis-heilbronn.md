@@ -7,8 +7,8 @@ frequency: "Twice monthly"
 location:
   name: "Gemeindesaal Martin-Luther-Kirche"
   address: "Beethovenstr. 17, 74074 Heilbronn"
-  lat: 49.1423079
-  lng: 9.2148545
+  lat: 49.1275282
+  lng: 9.2158625
 cost: ""
 image: ""
 website: "http://www.heilbronnspielt.de/"

@@ -10,7 +10,7 @@ location:
   lat: 50.4907592
   lng: 8.3980711
 cost: ""
-image: "https://ghs-kosim.de/wp-content/uploads/2019/07/cropped-logo_test_very_small.png"
+image: "gesellschaft-fuer-historische-simulationen-e-v-ghs-e-v.png"
 website: "http://www.ghs-kosim.de"
 facebook: ""
 discord: ""

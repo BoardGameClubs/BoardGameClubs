@@ -11,7 +11,7 @@ location:
   lat: 47.6739881
   lng: -122.121512
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/b/4/5/e/highres_507646174.jpeg"
+image: "cheers-boardgamers-of-wa.jpg"
 website: ""
 meetup: "http://www.meetup.com/Cheers-Boardgames/"
 facebook: ""

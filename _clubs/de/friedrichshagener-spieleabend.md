@@ -10,7 +10,7 @@ location:
   lat: 52.461374
   lng: 13.6406056
 cost: ""
-image: "https://www.friedrichshagener-spieleabend.de/assets/logo-DychOJPX.png"
+image: ""
 website: "http://www.friedrichshagener-spieleabend.de/"
 facebook: ""
 discord: ""

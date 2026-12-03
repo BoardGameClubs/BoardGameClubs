@@ -6,10 +6,10 @@ days: ["Friday"]
 time: "5:30pm - 10:45pm"
 frequency: "Weekly"
 location:
-  name: "Barro's Pizza, Chandler"
-  address: "Phoenix, Arizona"
-  lat: 34.0489281
-  lng: -111.0937311
+  name: "Barro's Pizza"
+  address: "Chandler, Arizona"
+  lat: 33.3061605
+  lng: -111.8412502
 cost: "Free"
 image: ""
 website: ""

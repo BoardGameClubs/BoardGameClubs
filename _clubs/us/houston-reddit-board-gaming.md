@@ -6,10 +6,10 @@ days: ["Wednesday"]
 time: "5:30pm"
 frequency: "Weekly"
 location:
-  name: "Lankford's, Bellaire"
-  address: "Houston, Texas"
-  lat: 29.7600771
-  lng: -95.37011079999999
+  name: "Lankford's"
+  address: "5208 Bissonnet St, Bellaire, TX 77401"
+  lat: 29.7063343
+  lng: -95.4710026
 cost: "Free"
 image: ""
 website: "https://www.reddit.com/r/houstontabletop/"

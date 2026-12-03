@@ -11,7 +11,7 @@ location:
   lat: 36.0948221
   lng: -80.2434028
 cost: "Free"
-image: "https://linktr.ee/og/image/cardboardstash.jpg"
+image: "cardboard-stash-game-club.jpg"
 website: "https://www.linktr.ee/cardboardstash"
 meetup: ""
 facebook: ""

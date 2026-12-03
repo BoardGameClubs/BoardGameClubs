@@ -11,7 +11,7 @@ location:
   lat: 42.111459
   lng: -72.7656883
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/c/1/7/2/600_537349522.jpeg"
+image: "western-ma-card-and-board-game-club.jpg"
 website: ""
 meetup: "https://www.meetup.com/westfield-ma-card-and-board-game-club/"
 facebook: ""

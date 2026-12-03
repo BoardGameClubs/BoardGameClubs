@@ -10,7 +10,7 @@ location:
   lat: 51.4762613
   lng: 6.885038100000001
 cost: ""
-image: "https://headblast.net/images/style-2/pageLogo-b5efc4a1.png"
+image: "headblast-oberhausen-e-v.png"
 website: "https://headblast.net"
 facebook: ""
 discord: "https://discord.gg/8sBDket6WU"

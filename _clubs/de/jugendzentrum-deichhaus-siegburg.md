@@ -6,9 +6,9 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Jugendzentrum Deichhaus"
-  address: "Frankfurter Straße 90"
-  lat: 50.7898591
-  lng: 7.2133344
+  address: "Frankfurter Straße 90, 53721 Siegburg"
+  lat: 50.7891627
+  lng: 7.2160095
 cost: "Free"
 image: ""
 website: "https://siegburg.de/strukturierte-daten/cityportal/firmen-unternehmen/juze-deichhaus/"

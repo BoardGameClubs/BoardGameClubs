@@ -10,7 +10,7 @@ location:
   lat: 50.2591557
   lng: 8.797184999999999
 cost: "Free"
-image: "https://www.mueze-karben.de/wp-content/uploads/2023/11/Mueze_Schriftzug.png"
+image: "muettergeneratenzentrum-karben.png"
 website: "https://www.mueze-karben.de/spieleabend-im-muezetreff/"
 facebook: ""
 discord: ""

@@ -5,10 +5,10 @@ days: ["Thursday"]
 time: "from 20:00"
 frequency: "Twice monthly"
 location:
-  name: "Ev. Gemeindehaus am Puett"
-  address: "Am Puett 7, 42489 Wuelfrath"
-  lat: 51.2842681
-  lng: 7.04782
+  name: "Ev. Gemeindehaus am Pütt"
+  address: "Am Pütt 7, 42489 Wülfrath"
+  lat: 51.2833779
+  lng: 7.0324451
 cost: "Free"
 image: ""
 website: "https://wuelfrather-brettspieltreff.de/"

@@ -10,7 +10,7 @@ location:
   lat: 54.4680523
   lng: 9.8389546
 cost: ""
-image: "https://stadtbuecherei-eckernfoerde.de/wp-content/uploads/2024/12/Pixel-und-Poeppel-Logo-e1793957056502.jpg"
+image: "pixel-und-poeppel-eckernfoerde.jpg"
 website: "https://stadtbuecherei-eckernfoerde.de/pixelundpoeppel/"
 facebook: ""
 discord: ""

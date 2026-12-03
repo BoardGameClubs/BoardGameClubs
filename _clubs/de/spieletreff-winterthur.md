@@ -10,7 +10,7 @@ location:
   lat: 51.165691
   lng: 10.451526
 cost: "min. CHF 5 contribution"
-image: "https://spieletreffwinterthur.ch/wp-content/uploads/2026/01/wir-zwei-276x300.png"
+image: "spieletreff-winterthur.png"
 website: "https://spieletreffwinterthur.com/"
 facebook: ""
 discord: ""

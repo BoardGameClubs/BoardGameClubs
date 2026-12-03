@@ -6,10 +6,10 @@ days: ["Tuesday"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "d20 Tavern, Denton"
-  address: "Denton, Texas"
-  lat: 33.2165858
-  lng: -97.13241049999999
+  name: "d20 Tavern"
+  address: "112 W Oak St, Denton, TX 76201"
+  lat: 33.2157206
+  lng: -97.1331419
 cost: "Free"
 image: ""
 website: ""

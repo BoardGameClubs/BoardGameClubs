@@ -7,8 +7,8 @@ frequency: "1-2x monthly"
 location:
   name: "Gemeindehaus"
   address: "Berliner Ring 19, 27356 Rotenburg"
-  lat: 53.1073832
-  lng: 9.3958485
+  lat: 53.1143247
+  lng: 9.4224081
 cost: "€3.50"
 image: ""
 website: "https://kir-row.de/wir-spielen/"

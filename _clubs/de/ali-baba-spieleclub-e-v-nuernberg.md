@@ -10,7 +10,7 @@ location:
   lat: 49.4550067
   lng: 11.0795156
 cost: ""
-image: "https://www.ali-baba-spieleclub.de/wp-content/uploads/2019/01/wappen-nuernberg-300x225.jpg"
+image: "ali-baba-spieleclub-e-v-nuernberg.jpg"
 website: "https://www.ali-baba-spieleclub.de/nuernberg/"
 facebook: ""
 discord: ""

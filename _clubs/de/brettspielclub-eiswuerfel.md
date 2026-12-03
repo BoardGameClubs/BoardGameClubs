@@ -10,7 +10,7 @@ location:
   lat: 51.3189669
   lng: 6.6155431
 cost: "Free"
-image: "https://www.bc-eiswuerfel.de/fileadmin/Resources/public/images/eiswuerfel_logo.png"
+image: "brettspielclub-eiswuerfel.png"
 website: "https://www.bc-eiswuerfel.de/"
 facebook: ""
 discord: ""

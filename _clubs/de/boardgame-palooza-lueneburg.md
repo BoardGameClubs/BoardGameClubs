@@ -10,7 +10,7 @@ location:
   lat: 53.2130077
   lng: 10.3924227
 cost: ""
-image: "http://boardgamepalooza.de/assets/img/new_logo.webp"
+image: "boardgame-palooza-lueneburg.png"
 website: "http://boardgamepalooza.de/"
 facebook: ""
 discord: ""

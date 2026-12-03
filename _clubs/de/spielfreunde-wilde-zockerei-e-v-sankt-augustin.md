@@ -10,7 +10,7 @@ location:
   lat: 50.8108613
   lng: 7.1410655
 cost: ""
-image: "https://wilde-zockerei.de/wp-content/uploads/LogoWZLazyPumpkin_100x100.jpg"
+image: "spielfreunde-wilde-zockerei-e-v-sankt-augustin.jpg"
 website: "https://wilde-zockerei.de/"
 facebook: ""
 discord: ""

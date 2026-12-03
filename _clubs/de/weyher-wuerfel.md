@@ -6,9 +6,9 @@ time: "Wednesdays in even calendar weeks 16:30-22:00"
 frequency: "Fortnightly (even weeks)"
 location:
   name: "VHS Weyhe-Leeste"
-  address: "Henry-Wetjen-Platz 4a"
-  lat: 52.98633719999999
-  lng: 8.8420829
+  address: "Henry-Wetjen-Platz 4a, 28844 Weyhe"
+  lat: 52.9879847
+  lng: 8.8166217
 cost: ""
 image: ""
 website: "https://www.facebook.com/weyher.wurfel/?locale=de_DE"

@@ -11,7 +11,7 @@ location:
   lat: 46.28042000000001
   lng: -119.2751996
 cost: "Free"
-image: "https://tricityareagaming.org/wp-content/uploads/2018/04/TAG_LOGO.png"
+image: "tri-city-area-gaming.png"
 website: "http://tricityareagaming.org/"
 meetup: "https://www.meetup.com/Tri-City-Area-Gaming/"
 facebook: "https://www.facebook.com/Tricityareagaming"

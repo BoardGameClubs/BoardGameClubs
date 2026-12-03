@@ -11,7 +11,7 @@ location:
   lat: 38.8114364
   lng: -89.95315699999999
 cost: "Free"
-image: "http://www.atomicsquash.com/wp-content/uploads/2015/03/SquashLogo.jpg"
+image: "atomic-squash.jpg"
 website: "https://www.atomicsquash.com"
 meetup: ""
 facebook: ""

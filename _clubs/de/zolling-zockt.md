@@ -7,8 +7,8 @@ frequency: "Fortnightly (1st & 3rd Friday)"
 location:
   name: "JUZ"
   address: "Moosburger Str. 10, 85406 Zolling"
-  lat: 48.4511844
-  lng: 11.7691599
+  lat: 48.4512513
+  lng: 11.7720575
 cost: ""
 image: ""
 website: ""

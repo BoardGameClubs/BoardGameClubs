@@ -6,9 +6,9 @@ time: "19:00-22:00"
 frequency: "Weekly"
 location:
   name: "freiraum"
-  address: "Oeder Weg 6, 60318 Frankfurt"
-  lat: 50.1228198
-  lng: 8.6996349
+  address: "Oeder Weg 6, 60318 Frankfurt am Main"
+  lat: 50.1187233
+  lng: 8.6799753
 cost: "Free"
 image: ""
 website: "https://www.spielkultur-frankfurt.de"

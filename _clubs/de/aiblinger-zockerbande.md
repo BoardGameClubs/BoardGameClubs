@@ -10,7 +10,7 @@ location:
   lat: 47.8638545
   lng: 12.0096883
 cost: "Free"
-image: "https://aiblinger-zockerbande.de/assets/images/logo-az-15-95x95.jpg"
+image: "aiblinger-zockerbande.jpg"
 website: "https://aiblinger-zockerbande.de/"
 facebook: "https://www.facebook.com/AiblingerZockerbande"
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 50.0045679
   lng: 11.6037542
 cost: ""
-image: "https://bsv-bindlach.de/wp-content/uploads/2025/05/cropped-bsv_logo_hell-e1746476180386.png"
+image: ""
 website: "http://bsv-bindlach.de/"
 facebook: ""
 discord: ""

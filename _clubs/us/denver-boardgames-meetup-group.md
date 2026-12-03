@@ -6,10 +6,10 @@ days: ["Thursday"]
 time: "5:30pm"
 frequency: "Weekly"
 location:
-  name: "Strange Craft Beer Company, Denver"
-  address: "Epic Puzzles and Games, 3958 West 3500 South, West Valley City, UT 84120"
-  lat: 40.6978629
-  lng: -111.9856663
+  name: "Strange Craft Beer Company"
+  address: "1330 Zuni St, Denver, CO 80204"
+  lat: 39.7372395
+  lng: -105.0148938
 cost: "Free"
 image: ""
 website: ""

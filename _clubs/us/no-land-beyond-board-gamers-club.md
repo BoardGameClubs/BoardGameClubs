@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "No Land Beyond"
   address: "108 W North Ave, Baltimore, MD 21201"
-  lat: 39.3138666
-  lng: -76.6178323
+  lat: 39.311596
+  lng: -76.6183962
 cost: "$5 cover per person"
 image: ""
 website: "https://www.nolandbaltimore.com/"

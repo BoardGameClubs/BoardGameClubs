@@ -10,7 +10,7 @@ location:
   lat: 51.4204344
   lng: 7.278765699999998
 cost: "Free"
-image: "https://the-nerdchurch.de/wp-content/uploads/2020/12/cropped-logo5.png"
+image: "nerdchurch-witten.png"
 website: "https://the-nerdchurch.de/projekt/spieleabende-witten-herbede/"
 facebook: ""
 discord: ""

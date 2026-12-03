@@ -11,7 +11,7 @@ location:
   lat: 41.9409995
   lng: -71.2825876
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/7/9/b/0/600_525031152.jpeg"
+image: "the-tabletop-revolution.jpg"
 website: ""
 meetup: "https://www.meetup.com/thetabletoprevolution/"
 facebook: ""

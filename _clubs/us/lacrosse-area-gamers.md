@@ -7,9 +7,9 @@ time: "6:30pm - 10:00pm"
 frequency: "Weekly"
 location:
   name: "Cornerstone Community Church"
-  address: "130 5th Ave North, La Crosse, WI"
-  lat: 43.8137751
-  lng: -91.25190169999999
+  address: "130 5th Ave N, La Crosse, WI 54601"
+  lat: 43.8126232
+  lng: -91.2491345
 cost: "Free"
 image: ""
 website: ""

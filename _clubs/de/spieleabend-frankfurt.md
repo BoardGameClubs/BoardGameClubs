@@ -11,7 +11,7 @@ location:
   lat: 50.118906
   lng: 8.6482342
 cost: "€8"
-image: "https://playce.rocks/wp-content/uploads/2019/11/logo_playce_4c_RGB-transparent.png"
+image: "spieleabend-frankfurt.png"
 website: "https://playce.rocks/"
 facebook: "https://www.facebook.com/playceFFM"
 discord: ""

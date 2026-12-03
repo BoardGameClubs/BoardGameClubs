@@ -10,7 +10,7 @@ location:
   lat: 47.9581621
   lng: 7.8949218
 cost: ""
-image: "https://spieletreff-freiburg.de/Wordpress/wp-content/uploads/2011/11/banner.jpg"
+image: "brettspieltreff-spieleautorentreffen-littenweiler-freiburg.jpg"
 website: "http://www.spieletreff-freiburg.de/Wordpress/?page_id=1595"
 facebook: ""
 discord: ""

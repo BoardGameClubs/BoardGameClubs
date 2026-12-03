@@ -10,7 +10,7 @@ location:
   lat: 51.7113515
   lng: 8.7542577
 cost: ""
-image: "https://www.rollenspiel-paderborn.de/files/Bilder/Essenzielles/Logo.png"
+image: "die-rollenspielgilde-e-v-paderborn.png"
 website: "https://www.rollenspiel-paderborn.de/home.html"
 facebook: ""
 discord: ""

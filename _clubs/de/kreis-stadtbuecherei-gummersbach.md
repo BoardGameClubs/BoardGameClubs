@@ -5,10 +5,10 @@ days: ["Various"]
 time: ""
 frequency: "Monthly"
 location:
-  name: "Kreis- und Stadtbücherei Gummersbach"
-  address: "Kaiserstraße 35 (Neue Bibliothek Gummersbach, EKZ Bergischer Hof)"
-  lat: 51.0303929
-  lng: 7.569280699999998
+  name: "Neue Bibliothek Gummersbach (EKZ Bergischer Hof)"
+  address: "Kaiserstraße 35, 51643 Gummersbach"
+  lat: 51.0271958
+  lng: 7.5645183
 cost: "Free"
 image: ""
 website: "https://www.bibliothekgummersbach.de/veranstaltungen/"

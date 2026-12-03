@@ -5,10 +5,10 @@ days: ["Saturday"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Beethovenstrasse 17b"
-  address: "07548 Gera"
-  lat: 50.8715682
-  lng: 12.0768517
+  name: "Beethovenstraße 17b"
+  address: "Beethovenstraße 17b, 07548 Gera"
+  lat: 50.870585
+  lng: 12.0696629
 cost: "Free"
 image: ""
 website: "https://www.spieletreff-gera.de/"
