@@ -16,69 +16,13 @@
 }
 
 .events-country {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  margin: 0 0 0.75rem;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  background: rgba($color-type-events-bg, 0.12);
-  color: color.adjust($color-type-events-bg, $lightness: -8%);
-  font-size: 0.8rem;
-  font-weight: 600;
+  color: $color-accent;
+  white-space: nowrap;
 }
 
 .events-intro {
   color: $color-primary-light;
   margin: 0;
-}
-
-.events-cta {
-  display: flex;
-
-  &[hidden] {
-    display: none;
-  }
-
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.5rem 0.75rem;
-  margin-bottom: 1.5rem;
-  padding: 0.7rem 0.95rem;
-  border-radius: $border-radius;
-  background: rgba($color-accent, 0.05);
-  border: 1px solid rgba($color-accent, 0.18);
-  font-size: 0.88rem;
-}
-
-.events-cta-icon {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  color: $color-accent;
-}
-
-.events-cta-text {
-  color: $color-primary-light;
-  flex: 1;
-  min-width: 12rem;
-}
-
-.events-add-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  font-weight: 600;
-  color: $color-accent;
-  text-decoration: none;
-  white-space: nowrap;
-  transition: color 0.15s ease;
-
-  &:hover {
-    color: $color-accent-light;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
 }
 
 .events-loading {
@@ -87,39 +31,365 @@
   padding: 2rem 0;
 }
 
-.events-month-nav-label {
+// ─── Month grid calendar ───
+
+.events-cal {
+  margin-bottom: 1.75rem;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.cal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.events-cal .cal-title,
+.events-cal .cal-panel-title {
+  margin: 0;
+}
+
+.cal-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: $color-primary;
+}
+
+.cal-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.cal-today,
+.cal-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  background: $color-surface;
+  color: $color-primary;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+
+  &:disabled {
+    color: $color-text-light;
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  @media (min-width: $bp-lg) {
+    &:not(:disabled):hover {
+      border-color: $color-accent;
+      color: $color-accent;
+    }
+  }
+}
+
+.cal-today {
+  padding: 0 0.75rem;
+}
+
+.cal-arrow {
+  width: 32px;
+  padding: 0;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.cal-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  padding-bottom: 0.35rem;
   font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: $color-text-light;
-  margin-bottom: 0.4rem;
+  text-align: center;
+}
+
+.cal-wd-short {
+  display: none;
+}
+
+.cal-grid {
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  overflow: hidden;
+}
+
+// Lane rows (the middle three) must match CAL_LANES in events.js.
+.cal-week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-rows: 1.9rem repeat(3, 1.4rem) 1.25rem;
+  row-gap: 2px;
+
+  & + & {
+    border-top: 1px solid $color-border;
+  }
+}
+
+.cal-day {
+  grid-row: 1 / -1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: $color-surface;
+  font: inherit;
+
+  &:not(:nth-child(1)) {
+    box-shadow: inset 1px 0 0 $color-border;
+  }
+
+  &.cal-day-out {
+    background: #fafafa;
+  }
+
+  &.cal-day-past {
+    background: #fafafa;
+  }
+
+  &.cal-day-selected {
+    background: rgba($color-accent, 0.08);
+  }
+}
+
+button.cal-day {
+  cursor: pointer;
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: -2px;
+  }
+
+  @media (min-width: $bp-lg) {
+    &:hover {
+      background: rgba($color-accent, 0.05);
+    }
+  }
+}
+
+.cal-num,
+.cal-more,
+.cal-bar {
+  position: relative;
+  z-index: 1;
+}
+
+.cal-num,
+.cal-more {
+  pointer-events: none;
+}
+
+.cal-num {
+  grid-row: 1;
+  justify-self: start;
+  align-self: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  margin-left: 0.3rem;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: $color-primary;
+
+  &.cal-num-out {
+    color: $color-text-light;
+  }
+
+  &.cal-num-today {
+    background: $color-accent;
+    color: #fff;
+  }
+}
+
+.cal-bar {
+  display: block;
+  min-width: 0;
+  margin: 0 3px;
+  padding: 0 0.4rem;
+  border-radius: $border-radius-sm;
+  background: rgba($color-accent, 0.14);
+  color: color.adjust($color-accent, $lightness: -14%);
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.4rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+
+  &.cal-bar-cont-l {
+    margin-left: 0;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+
+  &.cal-bar-cont-r {
+    margin-right: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  &.cal-bar-past {
+    background: #ececee;
+    color: $color-text-light;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-accent;
+    outline-offset: 1px;
+  }
+
+  @media (min-width: $bp-lg) {
+    &:hover {
+      background: $color-accent;
+      color: #fff;
+      text-decoration: none;
+    }
+  }
+}
+
+.cal-more {
+  grid-row: -2;
+  align-self: center;
+  padding: 0 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: $color-primary-light;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.cal-more-short {
+  display: none;
+}
+
+// Phones: bars shrink to thin strips that still show spans; tapping the day
+// opens the panel listing its events.
+@media (max-width: $bp-md - 1px) {
+  .cal-wd-long,
+  .cal-more-long {
+    display: none;
+  }
+
+  .cal-wd-short,
+  .cal-more-short {
+    display: inline;
+  }
+
+  .cal-week {
+    grid-template-rows: 2rem repeat(3, 4px) 1rem;
+    row-gap: 2px;
+  }
+
+  .cal-num {
+    justify-self: center;
+    margin-left: 0;
+    font-size: 0.78rem;
+  }
+
+  .cal-bar {
+    padding: 0;
+    margin: 0 2px;
+    font-size: 0;
+    line-height: 4px;
+    pointer-events: none;
+    background: rgba($color-accent, 0.6);
+
+    &.cal-bar-past {
+      background: #d4d4d8;
+    }
+  }
+
+  .cal-more {
+    justify-self: center;
+    padding: 0;
+    font-size: 0.62rem;
+  }
+}
+
+.cal-panel {
+  margin-top: 0.9rem;
+  animation: fadeSlideIn 0.25s ease both;
+}
+
+.cal-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.6rem;
+}
+
+.cal-panel-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: $color-primary;
 }
 
 .events-month-nav {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.4rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
+  padding: 0.85rem 1rem 1rem;
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  background: #fafafa;
 
   a {
-    padding: 0.25rem 0.75rem;
-    border-radius: 999px;
-    background: $color-tag;
-    color: $color-primary-light;
+    display: inline-flex;
+    align-items: center;
+    height: 30px;
+    padding: 0 0.7rem;
+    border: 1px solid $color-border;
+    border-radius: $border-radius;
+    background: $color-surface;
+    color: $color-primary;
     font-size: 0.8rem;
     font-weight: 600;
     text-decoration: none;
-    transition: background 0.15s ease, color 0.15s ease;
+    transition: border-color 0.15s ease, color 0.15s ease;
 
     @media (min-width: $bp-lg) {
       &:hover {
-        background: rgba($color-accent, 0.12);
+        border-color: $color-accent;
         color: $color-accent;
         text-decoration: none;
       }
     }
   }
+}
+
+.events-month-nav-label {
+  flex-basis: 100%;
+  margin-bottom: 0.1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: $color-primary;
 }
 
 .events-month {
@@ -152,25 +422,29 @@
 .event-card {
   position: relative;
   display: flex;
-  flex-wrap: wrap;
-  align-content: flex-start;
   align-items: center;
-  gap: 0.6rem 1rem;
-  padding: 0 0.9rem 0.9rem;
+  gap: 0.85rem;
+  padding: 0.75rem 2.2rem 0.75rem 0.75rem;
   background: $color-surface;
   border: 1px solid $color-border;
   border-radius: $border-radius;
   color: $color-text;
   text-decoration: none;
-  transition: border-color 0.2s ease;
+  transition: background 0.2s ease, border-color 0.2s ease;
 
   @media (min-width: $bp-lg) {
     &:hover {
       text-decoration: none;
-      border-color: $color-accent;
+      background: rgba($color-accent, 0.04);
+      border-color: rgba($color-accent, 0.35);
 
-      .event-card-name {
+      .event-card-name,
+      .event-card-chevron {
         color: $color-accent;
+      }
+
+      .event-card-chevron {
+        opacity: 1;
       }
     }
   }
@@ -185,12 +459,8 @@
   }
 
   .club-card-meta {
-    display: flex;
-    flex-direction: column;
-    gap: 0.1rem;
     font-size: 0.78rem;
     color: $color-text-light;
-    min-width: 0;
     margin-top: 0.15rem;
 
     svg {
@@ -201,8 +471,7 @@
     }
   }
 
-  .club-venue,
-  .club-days {
+  .club-venue {
     display: flex;
     align-items: center;
     gap: 0.3rem;
@@ -223,15 +492,18 @@
   }
 }
 
+// Same footprint as the club list's 60px logo tile.
 .event-card-date {
+  flex-shrink: 0;
   display: flex;
-  align-items: baseline;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  width: calc(100% + 1.8rem);
-  margin: 0 -0.9rem;
-  padding: 0.55rem 0.75rem;
-  border-radius: calc(#{$border-radius} - 1px) calc(#{$border-radius} - 1px) 0 0;
+  gap: 0.3rem;
+  min-width: 60px;
+  height: 60px;
+  padding: 0 0.4rem;
+  border-radius: $border-radius-sm;
   background: rgba($color-accent, 0.1);
   color: color.adjust($color-accent, $lightness: -10%);
   line-height: 1;
@@ -239,34 +511,21 @@
 }
 
 .event-card-day {
-  font-size: 1.35rem;
-  font-weight: 600;
+  font-size: 1.3rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
+
+  .event-card-date-multi & {
+    font-size: 1.05rem;
+  }
 }
 
 .event-card-month {
-  font-size: 0.68rem;
-  font-weight: 500;
+  font-size: 0.66rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.event-card-icon {
-  flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: $border-radius-sm;
-  border: 1px solid $color-border;
-  overflow: hidden;
-  background: $color-surface;
-
-  img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
-  }
+  letter-spacing: 0.06em;
 }
 
 .event-card-content {
@@ -276,9 +535,22 @@
 
 .event-card-name {
   font-weight: 600;
-  font-size: 1rem;
-  color: $color-primary;
+  font-size: 0.95rem;
+  line-height: 1.35;
+  color: $color-text;
   transition: color 0.2s ease;
+}
+
+.event-card-chevron {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  color: $color-text-light;
+  opacity: 0.45;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
 .tag-tickets {

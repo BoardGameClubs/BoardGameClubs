@@ -127,14 +127,6 @@
       }
     }
 
-    var image = "";
-    if (ev.image) {
-      var imgSrc = ev.image.indexOf("://") !== -1
-        ? escapeHtml(ev.image)
-        : baseurl + "/assets/images/events/" + encodeURIComponent(ev.image);
-      image = '<div class="event-card-icon"><img src="' + imgSrc + '" alt="" loading="lazy"></div>';
-    }
-
     var tags = "";
     if (ev.format) {
       var fmtLabel = i18n["event_format_" + ev.format.toLowerCase().replace(/ /g, "_")] || ev.format;
@@ -149,7 +141,6 @@
     var venue = ev.location && ev.location.name
       ? '<div class="club-venue"><i data-lucide="map-pin"></i><span>' + escapeHtml(ev.location.name) + "</span></div>"
       : "";
-    var dates = '<div class="club-days"><i data-lucide="calendar"></i><span>' + escapeHtml(formatDateRange(ev.start_date, ev.end_date, false)) + "</span></div>";
 
     return (
       '<a class="event-card' + (past ? " event-card-past" : "") + '" href="' + escapeHtml(localiseUrl(ev.url)) + '">' +
@@ -157,12 +148,12 @@
           '<span class="event-card-day">' + escapeHtml(day) + "</span>" +
           '<span class="event-card-month">' + escapeHtml(mon) + "</span>" +
         "</div>" +
-        image +
         '<div class="event-card-content">' +
           '<div class="event-card-name">' + escapeHtml(ev.name) + "</div>" +
-          '<div class="club-card-meta">' + venue + dates + "</div>" +
+          (venue ? '<div class="club-card-meta">' + venue + "</div>" : "") +
           (tags ? '<div class="club-tags">' + tags + "</div>" : "") +
         "</div>" +
+        '<i data-lucide="chevron-right" class="event-card-chevron"></i>' +
       "</a>"
     );
   }
@@ -181,8 +172,10 @@
       return '<a href="#events-month-' + month + '" data-month-target="events-month-' + month + '">' + escapeHtml(fmt(d, opts)) + "</a>";
     });
     return (
-      '<div class="events-month-nav-label" aria-hidden="true">' + escapeHtml(i18n.events_jump_label || "Jump to") + "</div>" +
-      '<nav class="events-month-nav" aria-label="' + escapeHtml(i18n.events_jump || "Jump to month") + '">' + links.join("") + "</nav>"
+      '<nav class="events-month-nav" aria-label="' + escapeHtml(i18n.events_jump || "Jump to month") + '">' +
+        '<span class="events-month-nav-label" aria-hidden="true">' + escapeHtml(i18n.events_jump_label || "Jump to") + "</span>" +
+        links.join("") +
+      "</nav>"
     );
   }
 
@@ -199,25 +192,225 @@
     );
   }
 
+  // ─── Month grid calendar ───
+  //
+  // Day arithmetic uses UTC day numbers so DST changes never shift a cell.
+  // Each week row is a CSS grid: day cells span every row as the clickable
+  // background, the day number sits in row 1, event bars take one lane row
+  // each (CAL_LANES of them, matching the lane rows in _events.scss), and the
+  // "+N more" overflow sits in the last row.
+  var CAL_LANES = 3;
+  var SUNDAY_START = { US: true, CA: true, BR: true };
+  var cal = { code: null, month: null, selected: null, events: [] };
+
+  function isoToDay(iso) {
+    var p = String(iso).split("-");
+    return Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)) / 864e5;
+  }
+
+  function dayToIso(n) {
+    return new Date(n * 864e5).toISOString().slice(0, 10);
+  }
+
+  function shiftMonth(yyyymm, delta) {
+    var p = yyyymm.split("-");
+    var d = new Date(Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1 + delta, 1));
+    return d.toISOString().slice(0, 7);
+  }
+
+  function eventsOnDay(day) {
+    return cal.events.filter(function (x) { return x.s <= day && x.e >= day; });
+  }
+
+  function renderCalendar() {
+    var el = document.getElementById("events-calendar");
+    if (!el) return;
+    if (!cal.events.length) {
+      el.hidden = true;
+      el.innerHTML = "";
+      return;
+    }
+    el.hidden = false;
+
+    var today = isoToDay(todayIso());
+    var thisMonth = todayIso().slice(0, 7);
+    var minMonth = cal.events[0].ev.start_date.slice(0, 7);
+    var maxMonth = thisMonth;
+    cal.events.forEach(function (x) {
+      var m = dayToIso(x.e).slice(0, 7);
+      if (m > maxMonth) maxMonth = m;
+    });
+    if (thisMonth < minMonth) minMonth = thisMonth;
+
+    var p = cal.month.split("-");
+    var y = parseInt(p[0], 10);
+    var mo = parseInt(p[1], 10) - 1;
+    var first = Date.UTC(y, mo, 1) / 864e5;
+    var last = Date.UTC(y, mo + 1, 0) / 864e5;
+    var sundayStart = !!SUNDAY_START[cal.code];
+    var dow = new Date(first * 864e5).getUTCDay();
+    var gridStart = first - (sundayStart ? dow : (dow + 6) % 7);
+    var weeks = Math.ceil((last - gridStart + 1) / 7);
+
+    var html =
+      '<div class="cal-head">' +
+        '<h2 class="cal-title">' + escapeHtml(formatMonthHeading(cal.month)) + "</h2>" +
+        '<div class="cal-controls">' +
+          '<button type="button" class="cal-today" data-cal-nav="today"' + (cal.month === thisMonth ? " disabled" : "") + ">" +
+            escapeHtml(i18n.events_cal_today || "Today") + "</button>" +
+          '<button type="button" class="cal-arrow" data-cal-nav="-1" aria-label="' + escapeHtml(i18n.events_cal_prev || "Previous month") + '"' + (cal.month <= minMonth ? " disabled" : "") + '><i data-lucide="chevron-left"></i></button>' +
+          '<button type="button" class="cal-arrow" data-cal-nav="1" aria-label="' + escapeHtml(i18n.events_cal_next || "Next month") + '"' + (cal.month >= maxMonth ? " disabled" : "") + '><i data-lucide="chevron-right"></i></button>' +
+        "</div>" +
+      "</div>";
+
+    // 1 Jan 2024 was a Monday, 7 Jan 2024 a Sunday.
+    html += '<div class="cal-weekdays" aria-hidden="true">';
+    for (var w = 0; w < 7; w++) {
+      var wd = new Date(2024, 0, (sundayStart ? 7 : 1) + w);
+      html += '<span><span class="cal-wd-long">' + escapeHtml(fmt(wd, { weekday: "short" })) + '</span><span class="cal-wd-short">' + escapeHtml(fmt(wd, { weekday: "narrow" })) + "</span></span>";
+    }
+    html += "</div>";
+
+    html += '<div class="cal-grid">';
+    for (var wk = 0; wk < weeks; wk++) {
+      var ws = gridStart + wk * 7;
+      var we = ws + 6;
+      var counts = [0, 0, 0, 0, 0, 0, 0];
+      var hidden = [0, 0, 0, 0, 0, 0, 0];
+      var laneEnds = [];
+      var bars = "";
+
+      cal.events.forEach(function (x) {
+        if (x.s > we || x.e < ws) return;
+        var c0 = Math.max(x.s, ws) - ws;
+        var c1 = Math.min(x.e, we) - ws;
+        var c;
+        for (c = c0; c <= c1; c++) counts[c]++;
+        var lane = 0;
+        while (laneEnds[lane] !== undefined && laneEnds[lane] >= c0) lane++;
+        laneEnds[lane] = c1;
+        if (lane >= CAL_LANES) {
+          for (c = c0; c <= c1; c++) hidden[c]++;
+          return;
+        }
+        var cls = "cal-bar";
+        if (x.e < today) cls += " cal-bar-past";
+        if (x.s < ws) cls += " cal-bar-cont-l";
+        if (x.e > we) cls += " cal-bar-cont-r";
+        bars +=
+          '<a class="' + cls + '" href="' + escapeHtml(localiseUrl(x.ev.url)) + '" title="' + escapeHtml(x.ev.name) + '"' +
+          ' style="grid-column:' + (c0 + 1) + " / span " + (c1 - c0 + 1) + ";grid-row:" + (lane + 2) + '">' +
+          escapeHtml(x.ev.name) + "</a>";
+      });
+
+      html += '<div class="cal-week">';
+      for (var i = 0; i < 7; i++) {
+        var d = ws + i;
+        var iso = dayToIso(d);
+        var cls = "cal-day";
+        if (iso.slice(0, 7) !== cal.month) cls += " cal-day-out";
+        if (d < today) cls += " cal-day-past";
+        if (d === today) cls += " cal-day-today";
+        if (cal.selected === iso) cls += " cal-day-selected";
+        var col = ' style="grid-column:' + (i + 1) + '"';
+        if (counts[i]) {
+          var label = fmt(parseIso(iso), { weekday: "long", day: "numeric", month: "long" }) + ", " + counts[i];
+          html += '<button type="button" class="' + cls + '" data-day="' + iso + '" aria-pressed="' + (cal.selected === iso) + '" aria-label="' + escapeHtml(label) + '"' + col + "></button>";
+        } else {
+          html += '<div class="' + cls + '"' + col + "></div>";
+        }
+        html += '<span class="cal-num' + (d === today ? " cal-num-today" : "") + (iso.slice(0, 7) !== cal.month ? " cal-num-out" : "") + '"' + col + ">" + parseInt(iso.slice(8), 10) + "</span>";
+        if (hidden[i]) {
+          html += '<span class="cal-more"' + col + '><span class="cal-more-long">' +
+            escapeHtml((i18n.events_cal_more || "+%N% more").replace("%N%", hidden[i])) +
+            '</span><span class="cal-more-short">+' + hidden[i] + "</span></span>";
+        }
+      }
+      html += bars + "</div>";
+    }
+    html += "</div>";
+
+    if (cal.selected) {
+      var sel = isoToDay(cal.selected);
+      var onDay = eventsOnDay(sel);
+      html +=
+        '<div class="cal-panel">' +
+          '<div class="cal-panel-head">' +
+            '<h3 class="cal-panel-title">' + escapeHtml(fmt(parseIso(cal.selected), { weekday: "long", day: "numeric", month: "long", year: "numeric" })) + "</h3>" +
+            '<button type="button" class="cal-arrow" data-cal-close aria-label="' + escapeHtml(i18n.events_cal_close || "Close") + '"><i data-lucide="x"></i></button>' +
+          "</div>" +
+          '<div class="events-month-list">' + onDay.map(function (x) { return renderCard(x.ev, x.e < today); }).join("") + "</div>" +
+        "</div>";
+    }
+
+    el.innerHTML = html;
+    if (window.lucide) lucide.createIcons();
+  }
+
+  function setCalendarEvents(code, scoped) {
+    if (cal.code !== code) {
+      cal.code = code;
+      cal.month = todayIso().slice(0, 7);
+      cal.selected = null;
+    }
+    // Longer events first among same-day starts so spans claim the top lanes.
+    cal.events = scoped.map(function (ev) {
+      return { ev: ev, s: isoToDay(ev.start_date), e: isoToDay(ev.end_date || ev.start_date) };
+    }).sort(function (a, b) { return a.s - b.s || (b.e - b.s) - (a.e - a.s); });
+    renderCalendar();
+  }
+
+  function initCalendarGrid() {
+    var el = document.getElementById("events-calendar");
+    if (!el) return;
+    el.addEventListener("click", function (e) {
+      var t = e.target.closest ? e.target : null;
+      if (!t) return;
+      var nav = t.closest("[data-cal-nav]");
+      if (nav) {
+        var v = nav.getAttribute("data-cal-nav");
+        cal.month = v === "today" ? todayIso().slice(0, 7) : shiftMonth(cal.month, parseInt(v, 10));
+        cal.selected = null;
+        renderCalendar();
+        var again = el.querySelector('[data-cal-nav="' + v + '"]');
+        if (again && !again.disabled) again.focus();
+        return;
+      }
+      if (t.closest("[data-cal-close]")) {
+        cal.selected = null;
+        renderCalendar();
+        return;
+      }
+      var day = t.closest("[data-day]");
+      if (day) {
+        var iso = day.getAttribute("data-day");
+        cal.selected = cal.selected === iso ? null : iso;
+        if (cal.selected && iso.slice(0, 7) !== cal.month) cal.month = iso.slice(0, 7);
+        renderCalendar();
+        var panel = el.querySelector(".cal-panel");
+        if (panel && panel.scrollIntoView) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+  }
+
   function render(code) {
     var container = document.getElementById("events-list");
     if (!container) return;
 
-    var countryEl = document.querySelector("#events-country span");
+    var countryEl = document.getElementById("events-country");
     if (countryEl) countryEl.textContent = countryLabel(code);
 
     var today = todayIso();
     var scoped = ALL_EVENTS.filter(function (ev) { return ev.country === code; });
     scoped.sort(function (a, b) { return a.start_date < b.start_date ? -1 : a.start_date > b.start_date ? 1 : 0; });
 
+    setCalendarEvents(code, scoped);
+
     var upcoming = [];
     var past = [];
     scoped.forEach(function (ev) {
       ((ev.end_date || ev.start_date) < today ? past : upcoming).push(ev);
     });
-
-    var cta = document.getElementById("events-cta");
-    if (cta) cta.hidden = upcoming.length === 0;
 
     var html = "";
     if (upcoming.length === 0) {
@@ -249,22 +442,13 @@
     }
 
     container.innerHTML = html;
-    // The CTA lives in the header markup but is shown below the month nav;
-    // re-render wipes the container, so re-insert the node each time.
-    if (cta) {
-      var nav = container.querySelector(".events-month-nav");
-      if (nav) {
-        nav.insertAdjacentElement("afterend", cta);
-      } else {
-        container.insertBefore(cta, container.firstChild);
-      }
-    }
     if (window.lucide) lucide.createIcons();
   }
 
   function initCalendar() {
     var container = document.getElementById("events-list");
     if (!container) return;
+    initCalendarGrid();
 
     // Delegated so the links keep working across country-change re-renders.
     container.addEventListener("click", function (e) {

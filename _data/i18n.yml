@@ -28,6 +28,14 @@ nav_about:
   es: "Acerca de"
   pl: "O nas"
 
+nav_add_listing:
+  en: "Add Listing"
+  de: "Eintragen"
+  it: "Aggiungi"
+  fr: "Ajouter"
+  es: "Añadir"
+  pl: "Dodaj"
+
 nav_contribute:
   en: "Add Club"
   de: "Club hinzufügen"
@@ -35,14 +43,6 @@ nav_contribute:
   fr: "Ajouter un club"
   es: "Añadir un club"
   pl: "Dodaj klub"
-
-nav_contribute_short:
-  en: "Add"
-  de: "Neu"
-  it: "Aggiungi"
-  fr: "Ajouter"
-  es: "Añadir"
-  pl: "Dodaj"
 
 nav_country:
   en: "Country"
@@ -956,6 +956,54 @@ events_jump:
   es: "Ir al mes"
   pl: "Przejdź do miesiąca"
 
+events_cal_label:
+  en: "Events calendar"
+  de: "Veranstaltungskalender"
+  it: "Calendario degli eventi"
+  fr: "Calendrier des événements"
+  es: "Calendario de eventos"
+  pl: "Kalendarz wydarzeń"
+
+events_cal_today:
+  en: "Today"
+  de: "Heute"
+  it: "Oggi"
+  fr: "Aujourd'hui"
+  es: "Hoy"
+  pl: "Dzisiaj"
+
+events_cal_prev:
+  en: "Previous month"
+  de: "Vorheriger Monat"
+  it: "Mese precedente"
+  fr: "Mois précédent"
+  es: "Mes anterior"
+  pl: "Poprzedni miesiąc"
+
+events_cal_next:
+  en: "Next month"
+  de: "Nächster Monat"
+  it: "Mese successivo"
+  fr: "Mois suivant"
+  es: "Mes siguiente"
+  pl: "Następny miesiąc"
+
+events_cal_more:
+  en: "+%N% more"
+  de: "+%N% weitere"
+  it: "+%N% altri"
+  fr: "+%N% autres"
+  es: "+%N% más"
+  pl: "+%N% więcej"
+
+events_cal_close:
+  en: "Close"
+  de: "Schließen"
+  it: "Chiudi"
+  fr: "Fermer"
+  es: "Cerrar"
+  pl: "Zamknij"
+
 add_to_calendar:
   en: "Add to calendar"
   de: "Zum Kalender hinzufügen"
@@ -1059,14 +1107,6 @@ club_type_events:
   fr: "Événements"
   es: "Eventos"
   pl: "Wydarzenia"
-
-events_cta:
-  en: "Missing an event?"
-  de: "Fehlt ein Event?"
-  it: "Manca un evento?"
-  fr: "Un événement manque ?"
-  es: "¿Falta algún evento?"
-  pl: "Brakuje wydarzenia?"
 
 event_format_convention:
   en: "Convention"

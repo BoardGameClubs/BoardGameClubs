@@ -216,9 +216,6 @@
 
       a.nav-cta {
         gap: 0.5rem;
-
-        .nav-cta-short { display: none; }
-        .nav-cta-full { display: inline; }
       }
 
       a.nav-github {
@@ -274,19 +271,6 @@
         width: 16px;
         height: 16px;
         stroke-width: 2.5;
-      }
-
-      .nav-cta-short {
-        display: none;
-      }
-
-      @media (max-width: $bp-md - 1) {
-        .nav-cta-full {
-          display: none;
-        }
-        .nav-cta-short {
-          display: inline;
-        }
       }
     }
 
