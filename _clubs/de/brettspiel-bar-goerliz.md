@@ -10,7 +10,7 @@ location:
   lat: 51.14819749999999
   lng: 14.9754089
 cost: ""
-image: ""
+image: "https://www.rabryka.eu/uploads/02_Rabrykawelt/02_02_Theater_Musik_Kultur/Brettspiel_Bar/brettspielbar.jpg"
 website: "https://www.rabryka.eu/projekte/detail/10-Brettspiel-Bar"
 facebook: ""
 discord: ""

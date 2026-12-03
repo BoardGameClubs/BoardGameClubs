@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://brettspielbandetriersite.wordpress.com/"
-facebook: ""
+facebook: "https://www.facebook.com/groups/442212785814377/"
 discord: ""
 bgg: ""
 description: >-

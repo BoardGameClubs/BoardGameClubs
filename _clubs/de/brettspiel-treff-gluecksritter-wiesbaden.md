@@ -10,7 +10,7 @@ location:
   lat: 50.0408985
   lng: 8.231266699999999
 cost: ""
-image: ""
+image: "http://brettspieltreff-wiesbaden.de/bsw/logo.png"
 website: "http://brettspieltreff-wiesbaden.de/"
 facebook: ""
 discord: ""

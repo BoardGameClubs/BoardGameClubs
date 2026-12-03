@@ -10,7 +10,7 @@ location:
   lat: 53.9332035
   lng: 10.3035862
 cost: ""
-image: ""
+image: "https://bibse.bibliotheca-open.de/portals/0/Brettspielchaos.jpg"
 website: "https://bibse.bibliotheca-open.de/Aktuelles/Veranstaltungen-Termine"
 facebook: ""
 discord: ""

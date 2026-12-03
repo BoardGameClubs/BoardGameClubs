@@ -10,9 +10,9 @@ location:
   lat: 49.5449973
   lng: 10.2338007
 cost: ""
-image: ""
+image: "https://www.dekanat-uffenheim.de/sites/dekanat-uffenheim.de/files/styles/max_1300x1300/public/media/img/2024_brettspielabende_mit_pfarrer_heid.jpg?itok=hTcpfBwj"
 website: "https://www.dekanat-uffenheim.de/brettspielabende-mit-pfarrer-frederik-heid"
-facebook: ""
+facebook: "https://www.facebook.com/evang.dekanat.uffenheim"
 discord: ""
 bgg: ""
 description: >-

@@ -11,7 +11,7 @@ location:
   lng: 6.8049148
 cost: ""
 image: ""
-website: "https://boardgames-muenstereifel.club/"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

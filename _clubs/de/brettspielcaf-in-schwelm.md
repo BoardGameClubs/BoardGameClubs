@@ -3,7 +3,7 @@ country: "DE"
 name: "Brettspielcafé in Schwelm"
 days: ["Saturday"]
 time: ""
-frequency: "Weekly"
+frequency: "Twice monthly (1st and 3rd Saturday)"
 location:
   name: "Schwelm"
   address: "58332 Schwelm"

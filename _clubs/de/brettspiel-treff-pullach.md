@@ -3,7 +3,7 @@ country: "DE"
 name: "Brettspiel-Treff (Pullach)"
 days: ["Friday"]
 time: ""
-frequency: "Weekly"
+frequency: "Monthly (3rd Friday)"
 location:
   name: "Grünwald"
   address: "82031 Grünwald"

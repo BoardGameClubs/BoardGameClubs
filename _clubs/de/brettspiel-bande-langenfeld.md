@@ -3,16 +3,16 @@ country: "DE"
 name: "Brettspiel Bande (Langenfeld)"
 days: ["Tuesday", "Saturday"]
 time: "12:00 - 22:00 Uhr"
-frequency: "Weekly"
+frequency: "Twice monthly (every 2nd Tuesday in odd weeks and every 2nd Saturday in even weeks)"
 location:
   name: "Langenfeld-Wiescheid"
   address: "Alt Wiescheid 20A, 40764 Langenfeld (Rheinland)"
   lat: 51.1316082
   lng: 6.988739499999999
 cost: ""
-image: ""
+image: "http://brettspiel-bande.de/wp-content/uploads/2022/12/BrettspielBande-final-1.png"
 website: "http://brettspiel-bande.de/"
-facebook: ""
+facebook: "https://www.facebook.com/brettspiel.bande.1/"
 discord: ""
 bgg: ""
 description: >-

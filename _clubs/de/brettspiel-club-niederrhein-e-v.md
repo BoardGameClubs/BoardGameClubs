@@ -10,9 +10,9 @@ location:
   lat: 51.22331
   lng: 6.469552699999999
 cost: ""
-image: ""
+image: "https://brettspielclub-niederrhein.de/wp-content/uploads/2023/09/logo_bcn_web.png"
 website: "https://brettspielclub-niederrhein.de"
-facebook: ""
+facebook: "https://www.facebook.com/brettspielclubniederrheinev"
 discord: ""
 bgg: ""
 description: >-

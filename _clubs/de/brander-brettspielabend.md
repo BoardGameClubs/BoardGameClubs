@@ -2,7 +2,7 @@
 country: "DE"
 name: "Brander Brettspielabend"
 days: ["Thursday"]
-time: ""
+time: "19:00"
 frequency: "Twice monthly"
 location:
   name: "Mobilé St. Donatus"
@@ -10,8 +10,8 @@ location:
   lat: 50.5839688
   lng: 6.262533
 cost: "Free"
-image: ""
-website: ""
+image: "https://mobile-brand.de/files/mobile/images/angebote/offene%20angebote/Foto%20Brander%20Brettspielabend%20klein.jpg"
+website: "https://mobile-brand.de/angebot-offene-angebote/brander-brettspielabend.html"
 facebook: ""
 discord: ""
 bgg: ""

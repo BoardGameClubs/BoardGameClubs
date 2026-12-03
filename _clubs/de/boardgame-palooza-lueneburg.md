@@ -3,14 +3,14 @@ country: "DE"
 name: "Boardgame Palooza (Lüneburg)"
 days: ["Tuesday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly (every two weeks)"
 location:
   name: "Lüneburg"
   address: "21335 Lüneburg"
   lat: 53.2130077
   lng: 10.3924227
 cost: ""
-image: ""
+image: "http://boardgamepalooza.de/assets/img/new_logo.webp"
 website: "http://boardgamepalooza.de/"
 facebook: ""
 discord: ""
