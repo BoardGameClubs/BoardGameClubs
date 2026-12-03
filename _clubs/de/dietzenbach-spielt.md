@@ -11,8 +11,8 @@ location:
   lng: 8.7869609
 cost: ""
 image: ""
-website: "https://www.facebook.com/Dietzenbach-spielt-288865691259502/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/Dietzenbach-spielt-288865691259502/"
 discord: ""
 bgg: ""
 description: >-

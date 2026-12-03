@@ -11,8 +11,8 @@ location:
   lng: 8.756556999999999
 cost: ""
 image: ""
-website: "https://www.facebook.com/people/Die-Spielebr%C3%BCcke-eV/100066606067214/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/people/Die-Spielebr%C3%BCcke-eV/100066606067214/"
 discord: ""
 bgg: ""
 description: >-

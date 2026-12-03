@@ -2,17 +2,17 @@
 country: "DE"
 name: "Chemnitzer Würfeltürmer e.V."
 days: ["Friday"]
-time: ""
-frequency: "Weekly"
+time: "18:00"
+frequency: "Monthly"
 location:
-  name: "Chemnitz"
-  address: "09111 Chemnitz"
+  name: "Inspire"
+  address: "Brühl 49, 09111 Chemnitz"
   lat: 50.8365233
   lng: 12.9239317
 cost: ""
-image: ""
+image: "https://wuerfeltuermer.de/wordpress/wp-content/uploads/2016/04/Schriftzug-1.jpg"
 website: "https://wuerfeltuermer.de/"
-facebook: ""
+facebook: "https://facebook.com/Chemnitzer-W%C3%BCrfelt%C3%BCrmer-119938678388252"
 discord: ""
 bgg: ""
 description: >-

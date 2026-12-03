@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://derspielspass.jimdofree.com/gesellschaftsspiele/"
-facebook: ""
+facebook: "https://www.facebook.com/DerSpielspass"
 discord: ""
 bgg: ""
 description: >-
