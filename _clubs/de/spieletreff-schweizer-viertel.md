@@ -10,8 +10,8 @@ location:
   lat: 53.0656837
   lng: 8.9522082
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.schweizerviertel-bremen.de/freizeitkultur/asb-spieletreff-schweizer-viertel/index.php?rex_media_type=photos&rex_media_file=16.jpg"
+website: "https://www.schweizerviertel-bremen.de/freizeitkultur/asb-spieletreff-schweizer-viertel/"
 facebook: ""
 discord: ""
 bgg: ""

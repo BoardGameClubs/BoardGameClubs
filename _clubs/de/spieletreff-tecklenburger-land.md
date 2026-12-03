@@ -2,14 +2,14 @@
 country: "DE"
 name: "Spieletreff Tecklenburger Land"
 days: ["Friday"]
-time: ""
-frequency: "Weekly"
+time: "19:00"
+frequency: "Twice monthly"
 location:
   name: "Brochterbeck"
   address: "Dorfstraße 34, 49545 Tecklenburg"
   lat: 52.2253062
   lng: 7.750483999999999
-cost: ""
+cost: "EUR 2.50 per person incl. drinks"
 image: ""
 website: "http://www.spieletreff-tecklenburgerland.de/"
 facebook: ""

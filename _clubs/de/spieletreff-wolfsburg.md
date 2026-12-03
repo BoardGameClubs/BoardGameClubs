@@ -2,8 +2,8 @@
 country: "DE"
 name: "Spieletreff Wolfsburg"
 days: ["Saturday"]
-time: ""
-frequency: "Weekly"
+time: "18:00-23:00"
+frequency: "Twice monthly (2nd & last Saturday)"
 location:
   name: "Wolfsburg"
   address: "38446 Wolfsburg"
