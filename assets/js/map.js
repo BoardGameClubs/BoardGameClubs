@@ -125,7 +125,10 @@
       var center = profile.map_center || [53.8, -1.58];
       var zoom = profile.map_zoom || 9;
 
-      this.map = L.map("map", { worldCopyJump: true });
+      // No tile fade: tiles show as soon as they load, so the first view
+      // paints ~200ms sooner and the data fetch (gated on firstTiles below)
+      // can't start before that paint.
+      this.map = L.map("map", { worldCopyJump: true, fadeAnimation: false });
       // Open on the same framing fitToBounds() gives the country's clubs once
       // they load, so that later fit doesn't move the map and refetch tiles.
       var b = window.GameClubClubBounds && window.GameClubClubBounds[profile.code];
