@@ -148,15 +148,32 @@
         crossOrigin: true
       }).addTo(this.map);
 
-      // Resolves once the first view's tiles have loaded and been painted (or
-      // after a second). Recorded here because they can finish before app.js
-      // runs. The two frames let the tiles paint before anything else starts.
+      // Resolves once a map tile has painted as the page's largest paint (or
+      // after a second). Recorded here because it can happen before app.js
+      // runs. Where the browser doesn't report LCP, the tiles' load event
+      // plus two frames stands in for the paint.
       var tiles = this.tiles;
       this.firstTiles = new Promise(function (resolve) {
-        tiles.once("load", function () {
-          requestAnimationFrame(function () { requestAnimationFrame(resolve); });
-        });
         setTimeout(resolve, 1000);
+        var types = window.PerformanceObserver && PerformanceObserver.supportedEntryTypes;
+        if (types && types.indexOf("largest-contentful-paint") !== -1) {
+          var observer = new PerformanceObserver(function (list) {
+            var entries = list.getEntries();
+            for (var i = 0; i < entries.length; i++) {
+              var el = entries[i].element;
+              if (el && el.classList && el.classList.contains("leaflet-tile")) {
+                observer.disconnect();
+                resolve();
+                return;
+              }
+            }
+          });
+          observer.observe({ type: "largest-contentful-paint", buffered: true });
+        } else {
+          tiles.once("load", function () {
+            requestAnimationFrame(function () { requestAnimationFrame(resolve); });
+          });
+        }
       });
 
       this.markers = L.markerClusterGroup({
