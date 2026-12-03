@@ -87,7 +87,6 @@
     width: auto;
     object-fit: contain;
     object-position: left center;
-    transition: filter 0.15s ease;
 
     @media (max-width: $bp-lg - 1) {
       height: 28px;
@@ -95,19 +94,6 @@
 
     @media (max-width: 429px) {
       height: 24px;
-    }
-  }
-
-  // The logo is an <img>, so its fill can't be recoloured directly. This
-  // filter turns the pin's $color-accent into ~$color-accent-light (the
-  // primary-button hover colour) and barely shifts the dark lettering.
-  .site-brand:focus-visible .site-logo {
-    filter: brightness(1.2) saturate(0.84);
-  }
-
-  @media (min-width: $bp-lg) {
-    .site-brand:hover .site-logo {
-      filter: brightness(1.2) saturate(0.84);
     }
   }
 
