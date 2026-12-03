@@ -644,13 +644,41 @@
     });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () {
-      init();
-      initSidebarScroll();
+  function initSidebarToggle() {
+    var btn = document.getElementById("sidebar-toggle");
+    var layout = document.querySelector(".home-layout");
+    if (!btn || !layout) return;
+    var KEY = "gameclub.sidebar_collapsed";
+
+    function apply(collapsed) {
+      layout.classList.toggle("sidebar-collapsed", collapsed);
+      var label = btn.getAttribute(collapsed ? "data-label-show" : "data-label-hide");
+      btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      btn.setAttribute("aria-label", label);
+      btn.setAttribute("title", label);
+      window.GameClubMap.invalidateSize();
+    }
+
+    var stored = false;
+    try { stored = localStorage.getItem(KEY) === "1"; } catch (e) {}
+    if (stored) apply(true);
+
+    btn.addEventListener("click", function () {
+      var collapsed = !layout.classList.contains("sidebar-collapsed");
+      apply(collapsed);
+      try { localStorage.setItem(KEY, collapsed ? "1" : "0"); } catch (e) {}
     });
-  } else {
+  }
+
+  function start() {
     init();
     initSidebarScroll();
+    initSidebarToggle();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start);
+  } else {
+    start();
   }
 })();

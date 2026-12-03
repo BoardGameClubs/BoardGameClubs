@@ -13,16 +13,6 @@
 {% assign contribute_path = url_prefix | append: "/contribute/" %}
 {% assign home_path = url_prefix | append: "/" %}
 <nav class="site-nav">
-  <button type="button" class="nav-burger" id="nav-burger" aria-haspopup="true" aria-expanded="false" aria-controls="nav-menu" aria-label="{{ i18n.nav_menu[lang] | default: 'Menu' }}">
-    <i data-lucide="menu"></i>
-  </button>
-  <div class="nav-menu" id="nav-menu">
-    <a href="{{ home_path | relative_url }}"><i data-lucide="map" class="nav-link-icon"></i>{{ i18n.nav_map[lang] }}</a>
-    <a href="{{ events_path | relative_url }}"><i data-lucide="calendar-days" class="nav-link-icon"></i>{{ i18n.nav_events[lang] }}</a>
-    <a href="{{ about_path | relative_url }}"><i data-lucide="info" class="nav-link-icon"></i>{{ i18n.nav_about[lang] }}</a>
-    <a href="{{ contribute_path | relative_url }}" class="nav-cta"><i data-lucide="plus" class="nav-link-icon"></i><span class="nav-cta-full">{{ i18n.nav_contribute[lang] }}</span><span class="nav-cta-short">{{ i18n.nav_contribute_short[lang] | default: "Add" }}</span></a>
-    <a href="https://github.com/BoardGameClubs/BoardGameClubs" target="_blank" rel="noopener" class="nav-github nav-github-menu" aria-label="GitHub"><i data-lucide="github"></i><span class="nav-github-label">GitHub</span></a>
-  </div>
   <div class="nav-country" id="nav-country" data-label-country="{{ i18n.nav_country[lang] }}">
     <button type="button" class="nav-country-toggle" id="nav-country-toggle" aria-haspopup="listbox" aria-expanded="false" title="{{ i18n.nav_country[lang] }}">
       <i data-lucide="map-pin"></i>
@@ -105,6 +95,16 @@
       {% endfor %}
       </div>
     </div>
+  </div>
+  <button type="button" class="nav-burger" id="nav-burger" aria-haspopup="true" aria-expanded="false" aria-controls="nav-menu" aria-label="{{ i18n.nav_menu[lang] | default: 'Menu' }}">
+    <i data-lucide="menu"></i>
+  </button>
+  <div class="nav-menu" id="nav-menu">
+    <a href="{{ home_path | relative_url }}"><i data-lucide="map" class="nav-link-icon"></i>{{ i18n.nav_map[lang] }}</a>
+    <a href="{{ events_path | relative_url }}"><i data-lucide="calendar-days" class="nav-link-icon"></i>{{ i18n.nav_events[lang] }}</a>
+    <a href="{{ about_path | relative_url }}"><i data-lucide="info" class="nav-link-icon"></i>{{ i18n.nav_about[lang] }}</a>
+    <a href="{{ contribute_path | relative_url }}" class="nav-cta"><i data-lucide="plus" class="nav-link-icon"></i><span class="nav-cta-full">{{ i18n.nav_contribute[lang] }}</span><span class="nav-cta-short">{{ i18n.nav_contribute_short[lang] | default: "Add" }}</span></a>
+    <a href="https://github.com/BoardGameClubs/BoardGameClubs" target="_blank" rel="noopener" class="nav-github nav-github-menu" aria-label="GitHub"><i data-lucide="github"></i><span class="nav-github-label">GitHub</span></a>
   </div>
   <a href="https://github.com/BoardGameClubs/BoardGameClubs" target="_blank" rel="noopener" class="nav-github nav-github-desktop" aria-label="GitHub"><i data-lucide="github"></i></a>
 </nav>

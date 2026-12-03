@@ -9,9 +9,7 @@ permalink: /fr/about/
 
 # À propos
 
-BoardGameClubs.org est un annuaire gratuit, maintenu par la communauté, des clubs de jeux de société partout dans le monde. Utilise le sélecteur de pays en haut de la navigation pour changer le pays affiché sur la carte. Nous mettons les gens en lien avec les clubs locaux, pour qu'il soit facile de découvrir où et quand des groupes se réunissent près de chez toi.
-
-Il y a aussi un [calendrier des événements]({{ "/fr/events/" | relative_url }}) : conventions, journées jeux et tournois.
+BoardGameClubs.org est un annuaire gratuit, maintenu par la communauté, des clubs et événements de jeux de société partout dans le monde, pour voir où et quand on joue près de chez toi.
 
 ## Comment ça marche
 

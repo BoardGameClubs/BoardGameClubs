@@ -630,6 +630,22 @@ sorted_by_nearest:
   es: "ordenados por cercanía a %LOCATION%"
   pl: "posortowane według odległości od %LOCATION%"
 
+sidebar_hide:
+  en: "Hide list"
+  de: "Liste ausblenden"
+  it: "Nascondi elenco"
+  fr: "Masquer la liste"
+  es: "Ocultar lista"
+  pl: "Ukryj listę"
+
+sidebar_show:
+  en: "Show list"
+  de: "Liste anzeigen"
+  it: "Mostra elenco"
+  fr: "Afficher la liste"
+  es: "Mostrar lista"
+  pl: "Pokaż listę"
+
 clear_location:
   en: "Clear location"
   de: "Standort löschen"

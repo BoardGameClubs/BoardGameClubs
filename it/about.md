@@ -9,9 +9,7 @@ permalink: /it/about/
 
 # Chi siamo
 
-BoardGameClubs.org è una directory gratuita, gestita dalla community, dei club di giochi da tavolo in tutto il mondo. Usa il selettore di paese in alto nella navigazione per cambiare quale paese vedi sulla mappa. Mettiamo in contatto le persone con i club locali, così è facile scoprire dove e quando si incontrano i gruppi vicino a te.
-
-C'è anche un [calendario eventi]({{ "/it/events/" | relative_url }}) con convention, giornate di gioco e tornei.
+BoardGameClubs.org è una directory gratuita, gestita dalla community, di club ed eventi di giochi da tavolo in tutto il mondo, per scoprire dove e quando si gioca vicino a te.
 
 ## Come funziona
 

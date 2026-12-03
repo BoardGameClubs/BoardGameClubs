@@ -46,7 +46,12 @@
   position: relative;
   z-index: 1010;
   border-bottom: 1px solid $color-border;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+
+  &:not(.site-header--home) {
+    position: sticky;
+    top: 0;
+    box-shadow: 0 1px 10px rgba(15, 23, 42, 0.06);
+  }
 
   // Fix header in place on mobile home page so it doesn't scroll away
   // when browser shifts viewport on input focus
@@ -103,6 +108,10 @@
     align-items: center;
     flex-shrink: 0;
     position: relative;
+
+    @media (min-width: $bp-lg) {
+      flex: 1;
+    }
   }
 
   $nav-btn-height: calc(0.88rem * 1.5 + 1rem);
@@ -310,7 +319,7 @@
   }
 
   // Two GitHub links share .nav-github styling but appear at different sizes:
-  //  • .nav-github-desktop sits after the country selector (icon only),
+  //  • .nav-github-desktop sits before the country selector (icon only),
   //    inheriting the ≥992px visibility above.
   //  • .nav-github-menu lives inside the burger dropdown for mobile only.
   // Hide each outside its own breakpoint.
@@ -327,11 +336,21 @@
   }
 
   // ─── Country selector in nav ───
+  // First in the markup so it sits beside the logo on desktop; below
+  // $bp-lg it moves back to the right-hand end, after the burger and links.
   .nav-country {
     position: relative;
     margin-left: 0.25rem;
     display: inline-flex;
     align-items: center;
+
+    @media (max-width: $bp-lg - 1) {
+      order: 1;
+    }
+
+    @media (min-width: $bp-lg) {
+      margin: 0 auto 0 0;
+    }
   }
 
   .nav-country-toggle {
@@ -344,7 +363,7 @@
     font-size: 0.88rem;               // matches nav link size
     font-weight: 500;
     border: 1px solid $color-border;
-    border-radius: 999px;
+    border-radius: $border-radius-sm;
     cursor: pointer;
     transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     line-height: 1.5;
@@ -393,6 +412,11 @@
     top: calc(100% + 6px);
     right: 0;
     min-width: 200px;
+
+    @media (min-width: $bp-lg) {
+      right: auto;
+      left: 0;
+    }
     background: #fff;
     border: 1px solid rgba(#000, 0.08);
     border-radius: $border-radius-sm;
@@ -543,7 +567,7 @@
   background: #fff;
   color: $color-text-light;
   text-align: center;
-  padding: 1.75rem 1rem;
+  padding: 1.25rem 1rem;
   margin-top: auto;
   font-size: 0.82rem;
   border-top: 1px solid $color-border;
@@ -629,7 +653,7 @@
   }
 
   p {
-    margin: 0 0 0.7rem 0;
+    margin: 0 0 0.4rem 0;
 
     &:last-child {
       margin-bottom: 0;
@@ -641,7 +665,7 @@
     justify-content: center;
     flex-wrap: wrap;
     align-items: center;
-    gap: 1.25rem;
+    gap: 0.4rem 1rem;
   }
 
   a {
@@ -747,6 +771,48 @@
     width: $sidebar-width;
     height: 100%;
     border-left: 1px solid $color-border;
+
+    .sidebar-collapsed & {
+      display: none;
+    }
+  }
+}
+
+.sidebar-toggle {
+  display: none;
+
+  @media (min-width: $bp-lg) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    z-index: 1000;
+    width: 32px;
+    height: 64px;
+    padding: 0;
+    transform: translateY(-50%);
+    background: $color-surface;
+    color: $color-accent;
+    border: 1px solid $color-border;
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+    box-shadow: -2px 0 8px rgba(15, 23, 42, 0.06);
+    cursor: pointer;
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    &:hover {
+      background: $color-tag;
+    }
+
+    .sidebar-collapsed & svg {
+      transform: rotate(180deg);
+    }
   }
 }
 

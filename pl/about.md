@@ -9,9 +9,7 @@ permalink: /pl/about/
 
 # O nas
 
-BoardGameClubs.org to bezpłatny katalog klubów gier planszowych na całym świecie, prowadzony przez społeczność. Użyj przełącznika kraju u góry nawigacji, aby zmienić kraj wyświetlany na mapie. Łączymy ludzi z lokalnymi klubami, dzięki czemu łatwo dowiesz się, gdzie i kiedy spotykają się grupy w Twojej okolicy.
-
-Jest też [kalendarz wydarzeń]({{ "/pl/events/" | relative_url }}) z konwentami, dniami gier i turniejami.
+BoardGameClubs.org to bezpłatny katalog klubów i wydarzeń planszówkowych na całym świecie, prowadzony przez społeczność. Sprawdź, gdzie i kiedy gra się w Twojej okolicy.
 
 ## Jak to działa
 

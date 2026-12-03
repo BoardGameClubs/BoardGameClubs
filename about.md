@@ -9,9 +9,7 @@ permalink: /about/
 
 # About
 
-BoardGameClubs.org is a free, community-maintained directory of board game clubs around the world. We connect people with local clubs, making it easy to discover where and when groups meet near you.
-
-There's also an [events calendar]({{ "/events/" | relative_url }}) of conventions, game days and tournaments. Use the country switcher in the top nav to change which country's clubs and events you see.
+BoardGameClubs.org is a free, community-maintained directory of board game clubs and events around the world, showing you where and when people meet to play near you.
 
 ## How It Works
 
