@@ -83,18 +83,18 @@
   // below (64px etc.) assume the nav buttons set the header height.
   .site-logo {
     display: block;
-    height: 36px;
+    height: 30px;
     width: auto;
     object-fit: contain;
     object-position: left center;
     transition: filter 0.15s ease;
 
     @media (max-width: $bp-lg - 1) {
-      height: 34px;
+      height: 28px;
     }
 
     @media (max-width: 429px) {
-      height: 30px;
+      height: 24px;
     }
   }
 
@@ -132,21 +132,22 @@
     width: $nav-btn-height;
     height: $nav-btn-height;
     padding: 0;
-    background: $color-tag;
+    background: transparent;
     color: $color-text;
-    border: 1px solid $color-border;
+    border: 0;
     border-radius: $border-radius-sm;
     cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease;
+    transition: background 0.15s ease, color 0.15s ease;
 
     svg {
-      width: 18px;
-      height: 18px;
+      width: 20px;
+      height: 20px;
     }
 
-    &:hover {
-      background: rgba($color-accent, 0.1);
-      border-color: rgba($color-accent, 0.35);
+    &:hover,
+    &[aria-expanded="true"] {
+      background: rgba($color-accent, 0.08);
+      color: $color-accent;
     }
 
     @media (max-width: $bp-md - 1) {
@@ -351,34 +352,47 @@
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
-    padding: 0.45rem 0.7rem;
-    background: $color-tag;
+    padding: 0.5rem 0.75rem;
+    background: transparent;
     color: $color-text;
     font-size: 0.88rem;               // matches nav link size
     font-weight: 500;
     border: 1px solid $color-border;
-    border-radius: $border-radius-sm;
+    border-radius: 999px;
     cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     line-height: 1.5;
     letter-spacing: 0.02em;
     box-sizing: border-box;
 
-    &:hover {
-      background: rgba($color-accent, 0.1);
+    &:hover,
+    &[aria-expanded="true"] {
+      background: rgba($color-accent, 0.08);
       border-color: rgba($color-accent, 0.35);
+      color: $color-accent;
     }
 
     svg {
       width: 14px;
       height: 14px;
       flex-shrink: 0;
-      opacity: 0.85;
+      color: $color-accent;
     }
 
     .nav-country-caret {
       width: 12px;
       height: 12px;
+      color: inherit;
+      opacity: 0.6;
+    }
+
+    // Small phones: drop the pin icon so the wide logo keeps its size.
+    @media (max-width: 429px) {
+      padding: 0.5rem 0.6rem;
+
+      > svg:first-child {
+        display: none;
+      }
     }
 
     .nav-country-current {
