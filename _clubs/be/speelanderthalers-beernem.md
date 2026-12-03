@@ -1,20 +1,21 @@
 ---
 country: "BE"
 name: "Speelanderthalers Beernem"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:30"
+frequency: "Monthly"
 location:
-  name: "Beernem"
-  address: "Café de Brug Lattenklieversstraat 1, 8730, Beernem"
+  name: "Oedelem"
+  address: "Het Schepenhuys, Markt 1, 8730 Oedelem"
   lat: 51.1274736
   lng: 3.369592
-cost: "Free"
-image: ""
-website: "https://www.facebook.com/groups/199627676809214/"
-facebook: ""
+cost: "€2 (first visit free)"
+image: "https://speelanderthalers.be/favicon.png"
+website: "https://speelanderthalers.be/"
+facebook: "https://www.facebook.com/groups/199627676809214"
 discord: ""
 bgg: ""
 description: >-
-  Speelanderthalers Beernem is a board game club in Beernem, Belgium.
+  Spelen verbindt. Elke laatste vrijdag van de maand, vanaf 19:30 tot de laatste dobbelsteen valt, in
+  Het Schepenhuys, Markt 1, 8730 Beernem. Voor wie? Iedereen! Jong of oud, expert of beginner.
 ---

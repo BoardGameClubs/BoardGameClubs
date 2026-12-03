@@ -1,9 +1,9 @@
 ---
 country: "BE"
 name: "Spelgroeve Aalst"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Saturday"]
+time: "19:30"
+frequency: "Monthly"
 location:
   name: "Meldert-Aalst"
   address: "Parochiecentrum Stevensveldstraat 3, 9310, Meldert-Aalst"
@@ -11,10 +11,11 @@ location:
   lng: 4.1332303
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/groups/372582990101354"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/groups/372582990101354"
 discord: ""
 bgg: ""
 description: >-
-  Spelgroeve Aalst is a board game club in Meldert-Aalst, Belgium.
+  De Spelgroeve is een bordspellenclub waar iedereen welkom is om met gelijkgestemde gamers één keer
+  per maand samen te komen om een bordspel of ander table-topspel te komen spelen.
 ---

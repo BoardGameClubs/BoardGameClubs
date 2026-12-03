@@ -1,9 +1,9 @@
 ---
 country: "BE"
 name: "Over-Spel Lochristi"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:00-01:00"
+frequency: "Monthly (3rd Friday)"
 location:
   name: "Lochristi"
   address: "Dorp-Oost 32, 9080, Lochristi"
@@ -11,10 +11,12 @@ location:
   lng: 3.8336666
 cost: "Free"
 image: ""
+instagram: "https://www.instagram.com/overspellochristi/?hl=nl"
 website: "https://www.over-spel.be/"
-facebook: ""
+facebook: "https://www.facebook.com/spellenavondoverspel/"
 discord: ""
 bgg: ""
 description: >-
-  Over-Spel Lochristi is a board game club in Lochristi, Belgium.
+  Gezellige, familiale spellenclub in Lochristi. Ben je ook gebeten door de spelmicrobe? Schuif dan
+  gezellig mee aan één van onze speeltafels en laat je verrassen door de wondere bordspellenwereld.
 ---
