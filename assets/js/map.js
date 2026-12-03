@@ -187,10 +187,6 @@
             getTypeIcon(club) + "</svg></div>";
         }
 
-        var venue = club.location && club.location.name
-          ? '<div class="popup-venue"><i data-lucide="map-pin"></i><span>' + self.escapeHtml(club.location.name) + '</span></div>'
-          : '';
-
         var daysText;
         if (isEvent) {
           daysText = window.GameClubEvents && window.GameClubEvents.formatDateRange
@@ -217,7 +213,6 @@
           '<div class="popup-name">' +
           self.escapeHtml(club.name) +
           "</div>" +
-          venue +
           daysLine +
           "</div>" +
           "</div>" +
