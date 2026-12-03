@@ -10,7 +10,7 @@ location:
   lat: 48.2483829
   lng: 9.2153251
 cost: ""
-image: ""
+image: "https://spieletreff-gammertingen.de/media/website/Logo1.svg"
 website: "https://spieletreff-gammertingen.de"
 facebook: ""
 discord: ""

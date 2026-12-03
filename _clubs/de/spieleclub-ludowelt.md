@@ -11,7 +11,7 @@ location:
   lng: 6.5339971
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.ludowelt.de/"
 facebook: ""
 discord: ""
 bgg: ""

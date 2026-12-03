@@ -10,7 +10,7 @@ location:
   lat: 49.5323509
   lng: 11.1540547
 cost: ""
-image: ""
+image: "https://dicehunters.de/wp-content/uploads/elementor/thumbs/logo_rund_transparent-pj78925vy16e9kyuz9e31uu1j3gxf9800m2w4uudmk.png"
 website: "http://www.dicehunters.de/"
 facebook: ""
 discord: ""

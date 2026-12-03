@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Brettspiele für Jedermann (Erfurt)"
-days: ["Various"]
-time: ""
+days: ["Monday"]
+time: "14:00-18:00"
 frequency: "Monthly"
 location:
   name: "Stadt- und Regionalbibliothek Erfurt"

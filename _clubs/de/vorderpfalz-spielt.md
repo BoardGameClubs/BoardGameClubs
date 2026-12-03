@@ -1,17 +1,17 @@
 ---
 country: "DE"
 name: "Vorderpfalz spielt!"
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "Thu 19:00-23:00"
 frequency: "Monthly"
 location:
-  name: "Mutterstadt"
-  address: "Johannes-Sefrit-Straße 16, 67112 Mutterstadt"
+  name: "Altes Kantonsgefaengnis / Seniorentreff"
+  address: "Jahnstrasse 4, Mutterstadt"
   lat: 49.4423959
   lng: 8.3619419
 cost: "Free"
-image: ""
-website: ""
+image: "https://vorderpfalz-spielt.de/wp-content/uploads/2023/11/Elwetritsch-transparenter-Hintergrund-Zuschnitt-830x1024.png"
+website: "https://vorderpfalz-spielt.de/"
 facebook: ""
 discord: ""
 bgg: ""

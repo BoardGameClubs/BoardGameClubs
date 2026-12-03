@@ -2,13 +2,11 @@
 country: "DE"
 name: "Spielekreis Heilbronn"
 days: ["Monday", "Thursday"]
-time: "19:15 Uhr"
-frequency: "Weekly"
+time: "19:00"
+frequency: "Twice monthly"
 location:
-  name: "Heilbronn
-Zusätzlich"
-  address: "74072 Heilbronn
-Zusätzlich"
+  name: "Gemeindesaal Martin-Luther-Kirche"
+  address: "Beethovenstr. 17, 74074 Heilbronn"
   lat: 49.1423079
   lng: 9.2148545
 cost: ""

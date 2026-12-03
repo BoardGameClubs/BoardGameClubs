@@ -10,7 +10,7 @@ location:
   lat: 52.7313661
   lng: 10.6024499
 cost: ""
-image: ""
+image: "https://www.diespielkameraden.de/wp-content/uploads/2021/11/image-2.png"
 website: "https://www.diespielkameraden.de/veranstaltungen/"
 facebook: ""
 discord: ""

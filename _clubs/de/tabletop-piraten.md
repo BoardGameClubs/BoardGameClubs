@@ -10,8 +10,8 @@ location:
   lat: 53.48717019999999
   lng: 10.2191859
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.tabletop-freibeuter.de/wp-content/uploads/2022/02/Tabletop-Freibeuter-Weisser-Hintergrund_2000x2000px_Transparent2-1024x1024.png"
+website: "https://www.tabletop-freibeuter.de/"
 facebook: ""
 discord: ""
 bgg: ""

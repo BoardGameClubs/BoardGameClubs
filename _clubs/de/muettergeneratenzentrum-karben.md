@@ -10,11 +10,11 @@ location:
   lat: 50.2591557
   lng: 8.797184999999999
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.mueze-karben.de/wp-content/uploads/2023/11/Mueze_Schriftzug.png"
+website: "https://www.mueze-karben.de/spieleabend-im-muezetreff/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  A games night once a month — usually the second Friday — starting at 7:00 pm.
+  Im MüZeTreff spielen wir in zwangloser Runde Brett-, Taktik-, Würfel- und Kartenspiele …
 ---

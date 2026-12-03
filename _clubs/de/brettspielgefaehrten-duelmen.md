@@ -10,7 +10,7 @@ location:
   lat: 51.8294309
   lng: 7.2782483
 cost: ""
-image: ""
+image: "https://www.brettspielgefaehrten-duelmen.de/wp-content/uploads/2020/08/Logo_Brettspielgefaehrten_RGB.png"
 website: "https://www.brettspielgefaehrten-duelmen.de/"
 facebook: ""
 discord: ""

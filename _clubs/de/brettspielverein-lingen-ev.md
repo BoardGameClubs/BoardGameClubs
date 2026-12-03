@@ -12,7 +12,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-facebook: ""
+facebook: "https://www.facebook.com/BrettspieletreffLingen"
 discord: ""
 bgg: ""
 description: >-

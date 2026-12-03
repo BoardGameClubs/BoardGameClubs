@@ -1,15 +1,15 @@
 ---
 country: "DE"
 name: "ZusammenZeit - Spieletreff (Wolfsburg)"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Thursday"]
+time: "18:00-21:00"
+frequency: "Monthly"
 location:
   name: "Vereinsheim Wolfsburg"
   address: "38440 Wolfsburg"
   lat: 52.4206786
   lng: 10.7700258
-cost: ""
+cost: "Free"
 image: ""
 website: "https://www.wolfsburg-erleben.de/event/zusammenzeit-spieletreff"
 facebook: ""

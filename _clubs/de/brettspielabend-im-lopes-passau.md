@@ -13,7 +13,7 @@ cost: ""
 image: ""
 website: "https://fantasyspiele.de/modified/shop_content.php?coID=31&already18=yes"
 facebook: ""
-discord: ""
+discord: "https://discord.gg/2k4S9fVyYM"
 bgg: ""
 description: >-
   Vom Fantasy Spieleladen ausgerichtet findet im Café Lopes 1-2 mal im Monat (Mittwoch ab ab 18:15 bzw. 19:15Uhr) ein Brettspielabend statt.

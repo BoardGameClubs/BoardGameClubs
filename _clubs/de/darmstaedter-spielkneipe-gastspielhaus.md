@@ -2,7 +2,7 @@
 country: "DE"
 name: "Darmstädter Spielkneipe Gastspielhaus"
 days: ["Various"]
-time: ""
+time: "Mon-Sat from 17:00, Sun from 15:00"
 frequency: "Weekly"
 location:
   name: "Gastspielhaus"
@@ -11,10 +11,11 @@ location:
   lng: 8.6609382
 cost: "Free"
 image: ""
-website: ""
+website: "https://gastspielhaus-darmstadt.de/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Darmstadt's games pub.
+  Die Spielekneipe am Riegerplatz in Darmstadt. Über tausend Gesellschaftsspiele (Brett- und Kartenspiele, Würfel- oder
+  Rollenspiele,...) stehen bei uns zur Ausleihe bereit.
 ---

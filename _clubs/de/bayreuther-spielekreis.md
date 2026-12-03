@@ -2,7 +2,7 @@
 country: "DE"
 name: "Bayreuther Spielekreis"
 days: ["Monday", "Friday"]
-time: ""
+time: "19:00"
 frequency: "Weekly"
 location:
   name: "ESG Bayreuth"

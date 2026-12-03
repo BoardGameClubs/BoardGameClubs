@@ -1,18 +1,18 @@
 ---
 country: "DE"
 name: "Achimer Brettspiele-Club e. V."
-days: ["Friday"]
-time: "19:30 Uhr"
+days: ["Friday", "Sunday"]
+time: "18:00"
 frequency: "Weekly"
 location:
-  name: "Achim"
-  address: "28832 Achim"
+  name: "KASCH"
+  address: "Bergstraße 2, 28832 Achim"
   lat: 53.0230093
   lng: 9.0726476
 cost: ""
-image: ""
+image: "https://achimer-bc.de/wp-content/uploads/2019/11/logo_abc_neu-298x300.png"
 website: "https://www.facebook.com/Achimer-Brettspiele-Club-eV-147185515489248/"
-facebook: ""
+facebook: "https://www.facebook.com/Achimer-Brettspiele-Club-eV-147185515489248/"
 discord: ""
 bgg: ""
 description: >-

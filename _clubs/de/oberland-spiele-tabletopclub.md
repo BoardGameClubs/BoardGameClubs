@@ -10,8 +10,8 @@ location:
   lat: 47.869869
   lng: 11.475872
 cost: "Free"
-image: ""
-website: ""
+image: "https://stc-oberland.de/wp-content/uploads/2024/04/Logo100x100.png"
+website: "https://stc-oberland.de/"
 facebook: ""
 discord: ""
 bgg: ""

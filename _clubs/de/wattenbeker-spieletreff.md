@@ -2,8 +2,8 @@
 country: "DE"
 name: "Wattenbeker Spieletreff"
 days: ["Saturday"]
-time: ""
-frequency: "Weekly"
+time: "from 15:00"
+frequency: "Twice monthly (2nd & 4th Saturday)"
 location:
   name: "Schalthaus Wattenbek"
   address: "Reesdorfer Weg 4b, 24582 Wattenbek"

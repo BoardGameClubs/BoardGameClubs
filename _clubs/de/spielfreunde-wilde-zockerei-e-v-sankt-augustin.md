@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spielfreunde \"Wilde Zockerei e.V.\" (Sankt Augustin)"
 days: ["Thursday"]
-time: ""
+time: "from 19:00"
 frequency: "Weekly"
 location:
   name: "AWO Troisdorf-Oberlar"
@@ -10,7 +10,7 @@ location:
   lat: 50.8108613
   lng: 7.1410655
 cost: ""
-image: ""
+image: "https://wilde-zockerei.de/wp-content/uploads/LogoWZLazyPumpkin_100x100.jpg"
 website: "https://wilde-zockerei.de/"
 facebook: ""
 discord: ""

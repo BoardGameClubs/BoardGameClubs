@@ -10,9 +10,9 @@ location:
   lat: 48.5283076
   lng: 9.3484812
 cost: ""
-image: ""
+image: "https://www.fritzelsspielerei.de/wp-content/uploads/2018/03/cropped-Logo-FritZels-Spielerei.png"
 website: "http://www.fritzelsspielerei.de/"
-facebook: ""
+facebook: "https://www.facebook.com/FritZelsSpielerei"
 discord: ""
 bgg: ""
 description: >-

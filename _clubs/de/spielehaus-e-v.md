@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://www.facebook.com/spielehaus/?locale=de_DE"
-facebook: ""
+facebook: "https://www.facebook.com/spielehaus/"
 discord: ""
 bgg: ""
 description: >-

@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spielkultur Zülpich"
 days: ["Wednesday", "Sunday"]
-time: ""
+time: "Wed 18:00-20:00, Sun from 11:00"
 frequency: "Monthly"
 location:
   name: "Café Siechhaus"

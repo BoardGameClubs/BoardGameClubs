@@ -10,7 +10,7 @@ location:
   lat: 51.5279591
   lng: 7.210458999999998
 cost: ""
-image: ""
+image: "https://www.herner-burg.de/wp-content/uploads/2018/10/cropped-banner-burg-1.png"
 website: "https://www.herner-burg.de/"
 facebook: ""
 discord: ""

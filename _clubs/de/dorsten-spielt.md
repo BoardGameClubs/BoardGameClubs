@@ -2,7 +2,7 @@
 country: "DE"
 name: "Dorsten-spielt"
 days: ["Wednesday"]
-time: "ab 19:00 Uhr"
+time: "18:00"
 frequency: "Fortnightly"
 location:
   name: "Evangelischer Kindergarten"
@@ -10,7 +10,7 @@ location:
   lat: 51.6798375
   lng: 6.9289735
 cost: ""
-image: ""
+image: "https://www.dorsten-spielt.de/wp-content/uploads/2019/03/cropped-Kopfbild-2.jpg"
 website: "http://www.dorsten-spielt.de/"
 facebook: ""
 discord: ""

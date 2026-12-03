@@ -3,7 +3,7 @@ country: "DE"
 name: "Spielspass (Bremerhaven)"
 days: ["Friday"]
 time: "19:00 Uhr"
-frequency: "Weekly"
+frequency: "Twice monthly (2nd & last Friday)"
 location:
   name: "Bremerhaven"
   address: "27568 Bremerhaven"

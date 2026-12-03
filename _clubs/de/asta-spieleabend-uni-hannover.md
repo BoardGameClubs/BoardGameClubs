@@ -3,7 +3,7 @@ country: "DE"
 name: "AStA-Spieleabend Uni Hannover"
 days: ["Friday"]
 time: "19:30 Uhr"
-frequency: "Weekly"
+frequency: "Twice monthly (2nd and 4th Friday)"
 location:
   name: "Hannover"
   address: "30167 Hannover"
@@ -11,7 +11,7 @@ location:
   lng: 9.7156831
 cost: ""
 image: ""
-website: "https://asta-hannover.de/angebote/spieleabend/"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

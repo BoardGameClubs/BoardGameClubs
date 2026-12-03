@@ -11,9 +11,9 @@ location:
   lng: 13.4076006
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.nachbarschaftshaus.de/angebote/spieltreff-kreuzberg-sued/"
 facebook: ""
-discord: ""
+discord: "https://discord.gg/dCXGmy2"
 bgg: ""
 description: >-
   Running since 2010. Adults play expert, connoisseur, family and social games — around 150 games on site. International crowd speaking German, English, Russian, Ukrainian, French and other languages. Friday evenings 6:00 to 11:45 pm. Buffet at moderate prices, donations welcome. No pets; smoking outside; children must be accompanied. Only partially wheelchair accessible.

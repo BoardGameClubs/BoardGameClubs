@@ -11,7 +11,7 @@ location:
   lng: 8.892667
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.pgrev.de/"
 facebook: ""
 discord: ""
 bgg: ""

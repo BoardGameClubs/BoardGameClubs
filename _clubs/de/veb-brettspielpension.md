@@ -11,7 +11,7 @@ location:
   lng: 10.4302234
 cost: "Free"
 image: ""
-website: ""
+website: "https://brettspielpension.de/"
 facebook: ""
 discord: ""
 bgg: ""

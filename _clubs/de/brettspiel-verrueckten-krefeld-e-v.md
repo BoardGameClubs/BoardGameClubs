@@ -10,9 +10,9 @@ location:
   lat: 51.3289104
   lng: 6.5599075
 cost: ""
-image: ""
+image: "http://www.brettspielverrueckte.de/.cm4all/mediadb/Logos%20allgemein/brettspie-verrueckte%20Logo%281%29.jpg"
 website: "http://www.brettspielverrueckte.de/"
-facebook: ""
+facebook: "https://www.facebook.com/profile.php?id=100063832742013"
 discord: ""
 bgg: ""
 description: >-

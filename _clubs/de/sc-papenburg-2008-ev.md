@@ -11,8 +11,8 @@ location:
   lng: 7.388489199999999
 cost: "Free"
 image: ""
-website: ""
-facebook: ""
+website: "https://www.spielklub-papenburg.de/"
+facebook: "https://www.facebook.com/spielklubpapenburg2008ev"
 discord: ""
 bgg: ""
 description: >-

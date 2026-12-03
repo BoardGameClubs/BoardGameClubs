@@ -2,7 +2,7 @@
 country: "DE"
 name: "Ali Baba Spieleclub e.V. Erlangen"
 days: ["Wednesday"]
-time: ""
+time: "19:00"
 frequency: "Weekly"
 location:
   name: "Treffpunkt Röthelheimpark"
@@ -10,7 +10,7 @@ location:
   lat: 49.5867483
   lng: 11.0158505
 cost: ""
-image: ""
+image: "https://www.ali-baba-spieleclub.de/wp-content/uploads/2020/02/wappen-erlangen-300x225.jpg"
 website: "https://www.ali-baba-spieleclub.de/erlangen/"
 facebook: ""
 discord: ""

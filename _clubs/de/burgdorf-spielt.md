@@ -11,8 +11,8 @@ location:
   lng: 10.01583
 cost: ""
 image: ""
-website: "https://www.facebook.com/Burgdorfspielt/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/Burgdorfspielt/"
 discord: ""
 bgg: ""
 description: >-

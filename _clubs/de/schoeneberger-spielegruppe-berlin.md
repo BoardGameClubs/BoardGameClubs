@@ -11,8 +11,8 @@ location:
   lng: 13.3488258
 cost: ""
 image: ""
-website: "https://www.facebook.com/Brettspielegruppe/?locale=de_DE"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/Brettspielegruppe/?locale=de_DE"
 discord: ""
 bgg: ""
 description: >-

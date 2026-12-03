@@ -2,19 +2,19 @@
 country: "DE"
 name: "Spielkultur Frankfurt e.V."
 days: ["Tuesday"]
-time: ""
+time: "19:00-22:00"
 frequency: "Weekly"
 location:
-  name: "Jugendzentrum (JUZ) Heideplatz"
-  address: "Heideplatz, 60316 Frankfurt am Main"
+  name: "freiraum"
+  address: "Oeder Weg 6, 60318 Frankfurt"
   lat: 50.1228198
   lng: 8.6996349
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.spielkultur-frankfurt.de"
 facebook: ""
-discord: ""
-bgg: ""
+discord: "https://discord.com/invite/s2XGWH2"
+bgg: "https://boardgamegeek.com/guild/4576"
 description: >-
   A group of gaming enthusiasts and socially engaged individuals promoting analog board and card games. Members meet every Tuesday; non-members welcome. With the Frankfurt City Library, organises regular 'Bibliotheksspiele' game nights across many libraries. Discord channel with daily updates on board games and meetups in Frankfurt.
 ---

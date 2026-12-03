@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Wiesbaden-spielt  (Wiesbaden)"
-days: ["Tuesday"]
-time: ""
+days: ["Tuesday", "Wednesday"]
+time: "Biebrich spielt Tue 19:00-22:00; Mitte spielt Wed from 19:00"
 frequency: "Weekly"
 location:
   name: "Wiesbaden"
@@ -11,7 +11,7 @@ location:
   lng: 8.2080971
 cost: ""
 image: ""
-website: "https://wiesbaden-spielt.de/2022/07/18/willkommen/"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Mediathek Müllheim"
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "19:00"
 frequency: "Ad-hoc"
 location:
   name: "Mediathek Müllheim"
@@ -11,7 +11,7 @@ location:
   lng: 7.6282031
 cost: "Free"
 image: ""
-website: ""
+website: "https://bibliothek.komm.one/muellheim/Veranstaltungen/f%C3%BCr-Erwachsene"
 facebook: ""
 discord: ""
 bgg: ""

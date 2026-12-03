@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Ali Baba Spieleclub e.V. Neubrandenburg"
-days: ["Tuesday", "Friday"]
-time: ""
+days: ["Friday"]
+time: "16:00"
 frequency: "Weekly"
 location:
   name: "Neubrandenburg"

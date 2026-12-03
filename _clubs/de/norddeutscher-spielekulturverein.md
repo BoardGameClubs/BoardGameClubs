@@ -11,10 +11,11 @@ location:
   lng: 10.5180211
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.spielekultur.de/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Organises regular public game nights in Braunschweig, Salzgitter and Wolfsburg.
+  Wir wollen Gesellschaftsspiele in der Gesellschaft verbreiten und die Akzeptanz von Spielen vergrößern. Außerdem
+  wollen wir die Hemmungen vor Spielen nehmen.
 ---

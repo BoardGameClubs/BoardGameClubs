@@ -2,8 +2,8 @@
 country: "DE"
 name: "Spielgruppen (Neustadt b. Coburg)"
 days: ["Tuesday", "Friday"]
-time: "14:00 - 15:30 Uhr"
-frequency: "Weekly"
+time: "Senior afternoon Fridays 14:30-16:30"
+frequency: "Monthly — for the senior afternoon"
 location:
   name: "Neustadt"
   address: "96465 Neustadt"

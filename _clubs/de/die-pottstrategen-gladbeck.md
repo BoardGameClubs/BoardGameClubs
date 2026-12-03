@@ -11,8 +11,8 @@ location:
   lng: 6.9664828
 cost: ""
 image: ""
-website: "https://www.facebook.com/groups/pottstrategen/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/groups/pottstrategen/"
 discord: ""
 bgg: ""
 description: >-

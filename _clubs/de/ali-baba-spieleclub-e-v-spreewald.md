@@ -10,7 +10,7 @@ location:
   lat: 51.971556
   lng: 13.5955945
 cost: ""
-image: ""
+image: "https://www.ali-baba-spieleclub.de/wp-content/uploads/2025/09/wappen-spreewald-300x225-1.jpg"
 website: "https://www.ali-baba-spieleclub.de/spreewald/"
 facebook: ""
 discord: ""

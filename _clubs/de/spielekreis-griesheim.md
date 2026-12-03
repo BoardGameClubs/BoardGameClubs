@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spielekreis im Kulturverein Griesheim"
 days: ["Friday"]
-time: "19:00"
+time: "19:30"
 frequency: "Twice monthly"
 location:
   name: "Gemeindezentrum St. Stephan"
@@ -11,7 +11,7 @@ location:
   lng: 8.5817254
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.spielekreis-darmstadt.de/spieletreffs/spiele-club-im-griesheimer-kulturverein/"
 facebook: ""
 discord: ""
 bgg: ""

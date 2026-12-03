@@ -5,8 +5,8 @@ days: ["Various"]
 time: "19:00 - 23:00 Uhr"
 frequency: "Fortnightly"
 location:
-  name: "Turnerheim Mönchengladbach"
-  address: "41236 Mönchengladbach"
+  name: "Gaststaette Wagner"
+  address: "Berger Dorfstrasse 45, 41189 Moenchengladbach-Wickrathberg"
   lat: 51.1668326
   lng: 6.449492299999999
 cost: ""

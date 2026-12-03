@@ -2,8 +2,8 @@
 country: "DE"
 name: "Spieletreff im Kulturcafé (Neukeferloh)"
 days: ["Monday"]
-time: "19:30 Uhr"
-frequency: "Weekly"
+time: "19:00-23:30"
+frequency: "Fortnightly (Mondays)"
 location:
   name: "Grasbrunn"
   address: "85630 Grasbrunn"
@@ -11,7 +11,7 @@ location:
   lng: 11.7445658
 cost: ""
 image: ""
-website: "https://www.grasbrunn-aktuell.de/veranstaltung/spieletreff-im-kulturcafe-im-buergerhaus-neukeferloh/2023-01-23"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

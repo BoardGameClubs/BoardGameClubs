@@ -11,8 +11,8 @@ location:
   lng: 7.5288862
 cost: ""
 image: ""
-website: "https://de-de.facebook.com/EmsdettenSpielt/"
-facebook: ""
+website: ""
+facebook: "https://de-de.facebook.com/EmsdettenSpielt/"
 discord: ""
 bgg: ""
 description: >-

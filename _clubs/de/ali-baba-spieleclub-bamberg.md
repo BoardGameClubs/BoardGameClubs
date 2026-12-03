@@ -10,8 +10,8 @@ location:
   lat: 49.9107283
   lng: 10.9152134
 cost: "Free"
-image: ""
-website: ""
+image: "http://www.ali-baba-spieleclub.de/wp-content/uploads/2019/01/wappen-bamberg-300x225.jpg"
+website: "https://www.ali-baba-spieleclub.de/bamberg/"
 facebook: ""
 discord: ""
 bgg: ""

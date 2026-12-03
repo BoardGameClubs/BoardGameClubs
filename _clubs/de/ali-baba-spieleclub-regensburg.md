@@ -10,8 +10,8 @@ location:
   lat: 49.0408713
   lng: 12.1161714
 cost: "Free"
-image: ""
-website: ""
+image: "http://www.ali-baba-spieleclub.de/wp-content/uploads/2019/01/wappen-regensburg-300x225.jpg"
+website: "https://www.ali-baba-spieleclub.de/regensburg/"
 facebook: ""
 discord: ""
 bgg: ""

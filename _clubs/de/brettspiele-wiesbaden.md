@@ -13,7 +13,7 @@ cost: ""
 image: ""
 website: "https://www.brettspiele-wiesbaden.de/"
 facebook: ""
-discord: ""
+discord: "https://discord.gg/5bhMgDr8Uz"
 bgg: ""
 description: >-
   Two weekly game meetups under the 'Wiesbaden spielt' umbrella — Mitte-Spielt on Wednesdays from 7 pm at the Ringkirche parish and Biebrich-Spielt on Tuesdays from 7 pm at the Nachbarschaftshaus. Plus a monthly schauSPIEL evening at Alfmeier Kulturkaufhaus, monthly family games afternoons at the Biebrich district library and a quarterly BrettSpielZeit drawing 80 to 100 players.

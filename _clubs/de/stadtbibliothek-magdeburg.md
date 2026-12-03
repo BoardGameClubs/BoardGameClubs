@@ -11,7 +11,7 @@ location:
   lng: 11.6388559
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.magdeburg-stadtbibliothek.de/"
 facebook: ""
 discord: ""
 bgg: ""

@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spielkultur Hamburg"
 days: ["Monday", "Wednesday", "Friday"]
-time: "18:30 Uhr"
+time: "Mon & Wed from 18:00, Fri from 18:30"
 frequency: "Weekly"
 location:
   name: "Hamburg

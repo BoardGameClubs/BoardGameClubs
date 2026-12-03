@@ -1,9 +1,9 @@
 ---
 country: "DE"
 name: "Spiely e.V. (Schenefeld)"
-days: ["Wednesday", "Thursday"]
-time: "15:30:00 - 17:30:00 Uhr"
-frequency: "Weekly"
+days: ["Sunday"]
+time: "14:00-17:00"
+frequency: "Monthly"
 location:
   name: "Schenefeld"
   address: "22869 Schenefeld"

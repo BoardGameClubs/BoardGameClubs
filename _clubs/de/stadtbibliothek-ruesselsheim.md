@@ -11,7 +11,7 @@ location:
   lng: 8.432798199999999
 cost: "Free"
 image: ""
-website: ""
+website: "https://kultur123ruesselsheim.de/stadtbcherei/WILLKOMMEN-BEI-DER-STADTBCHEREI-RSSELSHEIM-K1006.htm"
 facebook: ""
 discord: ""
 bgg: ""

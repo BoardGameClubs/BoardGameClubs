@@ -5,7 +5,7 @@ days: ["Wednesday"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Kempen"
+  name: "Kempen Wednesday treff no longer listed on the parent club site (Dec 2026); the club's public treffs are now Moenchengladbach (Mon), Willich-Neersen (Fri) and Krefeld (monthly)"
   address: "47906 Kempen"
   lat: 51.3704929
   lng: 6.4273577

@@ -2,10 +2,10 @@
 country: "DE"
 name: "Brettspielverein Kißlegg e.V."
 days: ["Tuesday"]
-time: ""
+time: "19:30 - 23:00"
 frequency: "Weekly"
 location:
-  name: "Kißlegg"
+  name: "Evangelisches Gemeindehaus, Kißlegg"
   address: "88353 Kißlegg"
   lat: 47.7925042
   lng: 9.894487000000002

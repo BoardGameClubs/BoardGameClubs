@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Brettspieletreff Merzig"
-days: ["Various"]
-time: ""
+days: ["Monday"]
+time: "18:00"
 frequency: "Weekly"
 location:
   name: "Merzig"
@@ -11,7 +11,7 @@ location:
   lng: 6.6395198
 cost: "Free"
 image: ""
-website: ""
+website: "https://ev-merzig.de/offener-treff-merzig/"
 facebook: ""
 discord: ""
 bgg: ""

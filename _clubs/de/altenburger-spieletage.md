@@ -10,7 +10,7 @@ location:
   lat: 50.9900513
   lng: 12.4263993
 cost: ""
-image: ""
+image: "http://www.altenburger-spieletage.de/uploads/Spieleabende%202026%201.png"
 website: "http://www.altenburger-spieletage.de/"
 facebook: ""
 discord: ""

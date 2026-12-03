@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://www.brettspiele-landshut.de/"
-facebook: ""
+facebook: "https://www.facebook.com/Gesellschafts-und-Brettspiele-Landshut-eV-100717315144428"
 discord: ""
 bgg: ""
 description: >-

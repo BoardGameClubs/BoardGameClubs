@@ -2,7 +2,7 @@
 country: "DE"
 name: "Brettspieltreff Kreis Kleve"
 days: ["Saturday"]
-time: ""
+time: "19:00-23:00"
 frequency: "Monthly"
 location:
   name: "SOS-Kinderdorf"

@@ -10,8 +10,8 @@ location:
   lat: 52.0552891
   lng: 8.5523624
 cost: "Free"
-image: ""
-website: ""
+image: "https://hot-schildesche.de/wp-content/uploads/2021/01/cropped-Logo-farbig-gross-gelb-rot-scaled-1-300x300.jpg"
+website: "https://hot-schildesche.de/"
 facebook: ""
 discord: ""
 bgg: ""

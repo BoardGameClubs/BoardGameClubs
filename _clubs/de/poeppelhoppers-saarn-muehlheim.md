@@ -10,7 +10,7 @@ location:
   lat: 51.4040045
   lng: 6.8783188
 cost: ""
-image: ""
+image: "https://poeppelhoppers.de/wp-content/uploads/2017/01/Logo_cmyk_kon.jpg"
 website: "https://poeppelhoppers.de/"
 facebook: ""
 discord: ""

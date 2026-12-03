@@ -11,7 +11,7 @@ location:
   lng: 9.1981562
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.druebberholz.de/"
 facebook: ""
 discord: ""
 bgg: ""

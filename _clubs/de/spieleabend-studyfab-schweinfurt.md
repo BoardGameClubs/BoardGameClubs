@@ -11,7 +11,7 @@ location:
   lng: 10.2335256
 cost: ""
 image: ""
-website: "https://schweinfurt-fabulous.de/news-events"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

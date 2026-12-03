@@ -10,7 +10,7 @@ location:
   lat: 47.92728049999999
   lng: 8.192580099999999
 cost: ""
-image: ""
+image: "https://dice-devils.de/assets/img/og-image.jpg"
 website: "https://dice-devils.de/"
 facebook: ""
 discord: ""

@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://familienzentrum-bammental.de/"
-facebook: ""
+facebook: "https://www.facebook.com/fzbammental"
 discord: ""
 bgg: ""
 description: >-

@@ -1,9 +1,9 @@
 ---
 country: "DE"
 name: "Spiel mit! Spielertreff Meschede"
-days: ["Wednesday"]
+days: ["Wednesday", "Sunday"]
 time: "19:00 - 22:30"
-frequency: "Monthly"
+frequency: "Twice monthly"
 location:
   name: "Meschede"
   address: "Stiftsplatz 10, 59872 Meschede"
@@ -11,7 +11,7 @@ location:
   lng: 8.282024500000002
 cost: "Free"
 image: ""
-website: ""
+website: "https://meschede-spielt.de/"
 facebook: ""
 discord: ""
 bgg: ""

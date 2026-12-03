@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://www.zwickau.de/veranstaltungen/stadtbibliothek-zwickau/brettspielabend-fuer-erwachsene-28248-30098"
-facebook: ""
+facebook: "https://www.facebook.com/spielevater"
 discord: ""
 bgg: ""
 description: >-

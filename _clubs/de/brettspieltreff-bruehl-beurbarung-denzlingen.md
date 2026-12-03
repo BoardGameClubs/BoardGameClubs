@@ -10,9 +10,9 @@ location:
   lat: 48.0735675
   lng: 7.8842175
 cost: ""
-image: ""
+image: "https://spieletreff-freiburg.de/Wordpress/wp-content/uploads/2011/11/banner.jpg"
 website: "http://www.spieletreff-freiburg.de/Wordpress/?page_id=34"
-facebook: ""
+facebook: "https://www.facebook.com/groups/214264758737280/"
 discord: ""
 bgg: ""
 description: >-

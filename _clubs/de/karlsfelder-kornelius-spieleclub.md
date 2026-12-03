@@ -1,7 +1,7 @@
 ---
 country: "DE"
 name: "Karlsfelder Kornelius Spieleclub"
-days: ["Various"]
+days: ["Thursday"]
 time: ""
 frequency: "Fortnightly"
 location:
@@ -11,7 +11,7 @@ location:
   lng: 11.4701082
 cost: "Free"
 image: ""
-website: ""
+website: "https://spieletreff-karlsfeld.de/"
 facebook: ""
 discord: ""
 bgg: ""

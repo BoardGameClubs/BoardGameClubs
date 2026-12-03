@@ -10,9 +10,9 @@ location:
   lat: 49.7969495
   lng: 9.9350009
 cost: ""
-image: ""
+image: "https://fswue.de/wp-content/themes/fswue/assets/img/og-default.jpg?v=2"
 website: "https://fswue.de/"
-facebook: ""
+facebook: "https://www.facebook.com/FSWue"
 discord: ""
 bgg: ""
 description: >-

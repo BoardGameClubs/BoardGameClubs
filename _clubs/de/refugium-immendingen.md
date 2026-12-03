@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Refugium Immendingen"
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "18:00"
 frequency: "Weekly"
 location:
   name: "Refugium Immendingen"
@@ -10,9 +10,9 @@ location:
   lat: 47.93725269999999
   lng: 8.7313393
 cost: "Free"
-image: ""
-website: ""
-facebook: ""
+image: "https://refugium-immendingen.de/wp-content/uploads/2021/03/cropped-cropped-Logo-Kopfschaltung-mit-Hintergrund.jpg"
+website: "https://refugium-immendingen.de/"
+facebook: "https://www.facebook.com/refugiumimmendingen"
 discord: ""
 bgg: ""
 description: >-

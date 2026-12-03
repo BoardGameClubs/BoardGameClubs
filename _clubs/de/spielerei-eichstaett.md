@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Spielerei Eichstätt"
-days: ["Various"]
-time: ""
+days: ["Wednesday", "Sunday"]
+time: "Wed 18:00-22:00, Sun 15:00-22:00"
 frequency: "Ad-hoc"
 location:
   name: "Kolping Tagungshotel"

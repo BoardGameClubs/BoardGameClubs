@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spieletreff Altenberge"
 days: ["Monday", "Sunday"]
-time: ""
+time: "1st Mon 19:00-22:00, 3rd Sun 14:00-18:00"
 frequency: "Twice monthly"
 location:
   name: "Altenberge"
@@ -11,7 +11,7 @@ location:
   lng: 7.4671966
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.heimatverein-altenberge.de/aktivit%C3%A4ten/spieletreff-altenberge/"
 facebook: ""
 discord: ""
 bgg: ""

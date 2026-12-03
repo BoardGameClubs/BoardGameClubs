@@ -5,13 +5,13 @@ days: ["Various"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Darmstädter Spielezentrum"
-  address: "Rheinstraße, 64347 Darmstadt"
+  name: "Luisenplatz 4"
+  address: "1. OG, Darmstadt"
   lat: 49.8653623
   lng: 8.5958003
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.spielekreis-darmstadt.de/"
 facebook: ""
 discord: ""
 bgg: ""

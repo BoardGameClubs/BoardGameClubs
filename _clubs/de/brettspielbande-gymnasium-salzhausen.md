@@ -11,10 +11,12 @@ location:
   lng: 10.1683211
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.gymnasium-salzhausen.de/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  The board game group and a few teachers regularly organise events for students and anyone else interested. Offers game lending, rule explanations, a flea market and game tournaments.
+  Die Brettspielbande (die Brettspiel-AG) und ein paar Lehrkräfte veranstalten regelmäßig Events für Schüler:innen und
+  alle anderen Interessierten. Wir bieten neben einer Spieleausleihe und Erklärungen auch einen Flohmarkt und
+  Spieleturniere an.
 ---

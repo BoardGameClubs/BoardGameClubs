@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Gusenburger Brettspieltreff"
-days: ["Thursday"]
-time: ""
+days: ["Tuesday", "Friday"]
+time: "19:00"
 frequency: "Twice monthly"
 location:
   name: "Gusenburg"

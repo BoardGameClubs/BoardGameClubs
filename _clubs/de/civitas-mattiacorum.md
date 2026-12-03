@@ -11,8 +11,8 @@ location:
   lng: 8.2570237
 cost: ""
 image: ""
-website: "https://www.facebook.com/CivitasMattiacorum/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/CivitasMattiacorum/"
 discord: ""
 bgg: ""
 description: >-

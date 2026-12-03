@@ -1,7 +1,7 @@
 ---
 country: "DE"
 name: "Nerdchurch Witten"
-days: ["Various"]
+days: ["Wednesday"]
 time: ""
 frequency: "Monthly"
 location:
@@ -10,8 +10,8 @@ location:
   lat: 51.4204344
   lng: 7.278765699999998
 cost: "Free"
-image: ""
-website: ""
+image: "https://the-nerdchurch.de/wp-content/uploads/2020/12/cropped-logo5.png"
+website: "https://the-nerdchurch.de/projekt/spieleabende-witten-herbede/"
 facebook: ""
 discord: ""
 bgg: ""

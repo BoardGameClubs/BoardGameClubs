@@ -11,7 +11,7 @@ location:
   lng: 9.459443799999999
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.vellmar.de/Aemter/JuWE-Jugendtreff-West.html"
 facebook: ""
 discord: ""
 bgg: ""

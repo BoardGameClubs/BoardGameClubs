@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://sport.htwk-leipzig.de/sportangebote/detail/sport/819"
-facebook: ""
+facebook: "https://www.facebook.com/brettspielkultur"
 discord: ""
 bgg: ""
 description: >-

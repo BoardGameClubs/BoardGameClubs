@@ -2,7 +2,7 @@
 country: "DE"
 name: "Brettspieltreff Altdorfer Gemeindebücherei"
 days: ["Various"]
-time: ""
+time: "19:30-23:00"
 frequency: "Monthly"
 location:
   name: "Gemeindebücherei Altdorf Pfalz"
@@ -11,7 +11,7 @@ location:
   lng: 8.2200594
 cost: "Free"
 image: ""
-website: ""
+website: "https://vorderpfalz-spielt.de/event/brettspieltreff-der-gemeindebuecherei-altdorf-pfalz/"
 facebook: ""
 discord: ""
 bgg: ""

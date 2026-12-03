@@ -14,7 +14,7 @@ image: ""
 website: "http://www.frieslandspielt.de/spielorte/schortens/"
 facebook: ""
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/collection/user/Frieslandspielt"
 description: >-
   Wir treffen uns im Pferdestall (Zentrum für Kinder, Jugendliche und Familien) jeden letzten Samstag des Monats ab 17 Uhr. Sowie jeden ersten Sonntag im letzten Monat eines Quartals von 15:30 Uhr bis 17:30 Uhr. Dieser Termin richtet sich vornehmlich an Kinder und Jugendliche.
 ---

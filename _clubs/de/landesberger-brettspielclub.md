@@ -3,14 +3,14 @@ country: "DE"
 name: "Landesberger Brettspielclub"
 days: ["Friday"]
 time: "20:00 Uhr"
-frequency: "Weekly"
+frequency: "Twice monthly"
 location:
   name: "Hochzeitsmühle Landesbergen"
   address: "Mühlenplatz 1, 31628 Landesbergen"
   lat: 52.5598542
   lng: 9.1251711
 cost: ""
-image: ""
+image: "https://landesberger-brettspielclub.de/wp-content/uploads/2026/01/NeuesLogoundbanner.jpeg"
 website: "https://landesberger-brettspielclub.de/#page-content"
 facebook: ""
 discord: ""

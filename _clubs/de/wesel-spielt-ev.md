@@ -1,17 +1,17 @@
 ---
 country: "DE"
 name: "WESEL spielt e.V."
-days: ["Thursday"]
-time: "18:00 - 23:00"
+days: ["Wednesday", "Thursday"]
+time: "18:00-22:00"
 frequency: "Monthly"
 location:
-  name: "Wesel canoe club"
-  address: "An der Marina 3, 46487 Wesel"
+  name: "Weseler Kanu-Club"
+  address: "Am Yachthafen 3"
   lat: 51.6802862
   lng: 6.5529368
 cost: "Free"
-image: ""
-website: ""
+image: "https://weselspielt.de/wp-content/uploads/2024/02/cropped-wESEL-normal1000-1.jpg"
+website: "https://weselspielt.de/"
 facebook: ""
 discord: ""
 bgg: ""

@@ -11,7 +11,7 @@ location:
   lng: 12.1225833
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.lawendls.de/"
 facebook: ""
 discord: ""
 bgg: ""

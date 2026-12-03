@@ -16,5 +16,9 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Spielen in Randerath ist ein offener Spielenachmittag, der einmal monatlich, jeweils an einem Sonntag, stattfindet. Jeder, der Lust hat, ist herzlich eingeladen. Frei nach dem Motto „Kommt vorbei und probiert (es) aus!“ Die Besucher können sich dabei kostenlos Spiele aus unserer Ludothek , sowie viele aktuelle Spiele aus unserer privaten Sammlung, auswählen und ausprobieren. Auch das Regel lesen entfällt, denn die Spielregeln werden sehr gerne von uns erklärt. Zielgruppe sind alle Menschen von 2-99 und älter und so ist auch unser Spieleangebot aufgestellt. Es stehen, angefangen von…
+  Spielen in Randerath ist ein offener Spielenachmittag, der jeweils an einem Sonntag stattfindet. Jeder, der Lust hat,
+  ist herzlich eingeladen. Besucher können sich kostenlos Spiele aus dem Bestand der Ludothek (mehr als 700 Spiele)
+  sowie viele aktuelle Spiele aus der privaten Sammlung auswählen und ausprobieren – die Spielregeln werden erklärt. Von
+  Kinderspielen ab 2–3 Jahren über Familien-, Wissens- und Partyspiele bis hin zu komplexen Strategiespielen ist alles
+  dabei.
 ---

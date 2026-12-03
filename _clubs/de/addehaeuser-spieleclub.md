@@ -16,5 +16,6 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Monthly games meet-ups and game nights with free game lending.
+  Monthly games meet-ups and game nights in the Rathaus with free game lending; a Saturday evening session for adults
+  and a Sunday afternoon session for children.
 ---

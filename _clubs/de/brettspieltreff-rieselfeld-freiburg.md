@@ -2,15 +2,15 @@
 country: "DE"
 name: "Brettspieltreff Rieselfeld (Freiburg)"
 days: ["Saturday"]
-time: ""
-frequency: "Weekly"
+time: "20:00-24:00"
+frequency: "Fortnightly (every 2nd Saturday)"
 location:
   name: "Café Glashaus, Rieselfeld"
   address: "Maria-von-Rudloff-Platz 2, 79111 Freiburg im Breisgau"
   lat: 47.99941279999999
   lng: 7.792186600000001
 cost: ""
-image: ""
+image: "https://spieletreff-freiburg.de/Wordpress/wp-content/uploads/2011/11/banner.jpg"
 website: "http://www.spieletreff-freiburg.de/Wordpress/?page_id=895"
 facebook: ""
 discord: ""

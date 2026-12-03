@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "SpielenD e.V."
-days: ["Various"]
-time: ""
+days: ["Thursday", "Saturday"]
+time: "Board games 1st & 3rd Thu 19:00, 2nd & 4th Sat 14:00"
 frequency: "Weekly"
 location:
   name: "Neuburg an der Donau"
@@ -11,10 +11,11 @@ location:
   lng: 11.1751793
 cost: "Free"
 image: ""
-website: ""
+website: "https://spiele-nd.de/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  The games club SpielenD e.V. in Neuburg an der Donau meets regularly for all kinds of board, card and tabletop games across many genres.
+  Der Brettspielverein in Neuburg an der Donau, gegründet 2014. Wir treffen uns regelmäßig zu Brett-, Karten- und
+  Tabletopspielen aller Genres; je nach Interesse der Mitglieder werden auch Trading-Card- oder Rollenspiele angeboten.
 ---

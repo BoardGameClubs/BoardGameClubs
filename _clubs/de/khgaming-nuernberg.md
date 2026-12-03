@@ -2,7 +2,7 @@
 country: "DE"
 name: "KHGaming (Nürnberg)"
 days: ["Tuesday"]
-time: ""
+time: "19:30"
 frequency: "Fortnightly"
 location:
   name: "Nürnberg

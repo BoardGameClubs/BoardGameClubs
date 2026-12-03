@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spielrausch e. V. (Bremen)"
 days: ["Monday"]
-time: ""
+time: "Mondays 18:00-22:00"
 frequency: "Weekly"
 location:
   name: "Bremen"
@@ -16,5 +16,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  "Wir" sind der Spieletreff "Spielrausch" von rund 20 Brettspielenthusiasten aus Bremen und um zu. Wir verfügen über mehr als 300 Brett-, Karten- und Geschicklichkeitsspiele. Unser Bestand wird von uns regelmäßig aktualisiert. Unsere Mitglieder kommen schon seit vielen Jahren zum Spielen in das Bürgerhaus Weserterassen, denn den Spieletreff Spielrausch gibt es schon seit über 25 Jahren. Wenn Du einfach mal neugierig auf ein Brettspiel bist oder ein bestimmtes Brettspiel kennen lernen möchtest, bist Du bei uns richtig. Wir erklären jedes Spiel und geben Neulingen auch Tipps während des…
+  Wir, der Spieletreff „Spielrausch“, sind rund 20 Spiele-Enthusiasten aus Bremen und um zu. Wir haben über 200 Brett-
+  und Kartenspiele, wobei unser Bestand regelmäßig aktualisiert und erneuert wird. Oft spielen wir anspruchsvolle bis
+  hin zu komplexe Kenner- und Expertenspiele, auch wenn diese 2-3 Stunden dauern. Die Spiele werden, wenn jemand sie
+  nicht kennt, ausführlich erklärt.
 ---

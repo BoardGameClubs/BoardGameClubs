@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spieleclub Chip77"
 days: ["Saturday", "Sunday"]
-time: ""
+time: "Sat 16:30-22:30, Sun 13:30-21:30"
 frequency: "Weekly"
 location:
   name: "Berlin"

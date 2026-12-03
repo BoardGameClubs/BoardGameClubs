@@ -2,8 +2,8 @@
 country: "DE"
 name: "Aschheimer Spiele-Treff"
 days: ["Tuesday"]
-time: ""
-frequency: "Weekly"
+time: "19:30"
+frequency: "Twice monthly (1st, 3rd and 5th Tuesday)"
 location:
   name: "Aschheim"
   address: "85609 Aschheim"

@@ -10,7 +10,7 @@ location:
   lat: 50.7082905
   lng: 7.004626
 cost: ""
-image: ""
+image: "https://franz.braunbeck.de/gielsdorf-spielt/bilder/logo.gif"
 website: "https://franz.braunbeck.de/gielsdorf-spielt/"
 facebook: ""
 discord: ""

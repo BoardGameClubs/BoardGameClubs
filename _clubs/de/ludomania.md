@@ -11,7 +11,7 @@ location:
   lng: 7.008774
 cost: "Free"
 image: ""
-website: ""
+website: "http://www.ludomania.de/"
 facebook: ""
 discord: ""
 bgg: ""

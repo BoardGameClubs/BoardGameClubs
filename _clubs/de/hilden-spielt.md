@@ -11,7 +11,7 @@ location:
   lng: 6.9327074
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.hilden.de/de/kultur-freizeit/kultureinrichtungen/stadtbibliothek/veranstaltungen/"
 facebook: ""
 discord: ""
 bgg: ""

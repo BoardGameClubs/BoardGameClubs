@@ -1,9 +1,9 @@
 ---
 country: "DE"
 name: "Spieletreff Playtime"
-days: ["Various"]
-time: ""
-frequency: "Monthly"
+days: ["Friday"]
+time: "from 19:00"
+frequency: "Twice monthly (2nd & 4th Friday)"
 location:
   name: "Wedel"
   address: "Friedrich-Eggers-Straße 77-79, 22880 Wedel"
@@ -11,7 +11,7 @@ location:
   lng: 9.719628
 cost: "Free"
 image: ""
-website: ""
+website: "https://leonero2601.wixsite.com/playtime"
 facebook: ""
 discord: ""
 bgg: ""

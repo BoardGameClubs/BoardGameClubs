@@ -6,12 +6,12 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Jugendzentrum Plaidt"
-  address: "Mühlstraße, 56637 Plaidt"
+  address: "Mühlenstraße 48"
   lat: 50.389155
   lng: 7.3936362
 cost: "Free"
 image: ""
-website: ""
+website: "https://juzplaidt.de/"
 facebook: ""
 discord: ""
 bgg: ""

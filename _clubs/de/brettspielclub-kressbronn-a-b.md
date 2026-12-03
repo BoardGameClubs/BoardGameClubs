@@ -3,7 +3,7 @@ country: "DE"
 name: "Brettspielclub Kressbronn a. B."
 days: ["Wednesday"]
 time: ""
-frequency: "Weekly"
+frequency: "Monthly (first Wednesday)"
 location:
   name: "Kressbronn am Bodensee"
   address: "Hemigkofener Straße 11, 88079 Kressbronn am Bodensee"
