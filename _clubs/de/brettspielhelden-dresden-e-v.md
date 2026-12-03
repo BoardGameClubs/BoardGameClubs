@@ -10,9 +10,9 @@ location:
   lat: 51.048821
   lng: 13.7712971
 cost: ""
-image: ""
+image: "https://brettspielhelden-dresden.de/wp-content/uploads/2017/06/BSH_512x512_transp.gif"
 website: "https://brettspielhelden-dresden.de/"
-facebook: ""
+facebook: "https://www.facebook.com/BrettspielheldenDresden/"
 discord: ""
 bgg: ""
 description: >-

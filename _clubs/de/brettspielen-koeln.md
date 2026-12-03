@@ -10,9 +10,9 @@ location:
   lat: 50.9516638
   lng: 6.911026799999999
 cost: ""
-image: ""
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibq5C4LhPbyrSnC7HDi3wKQAwmzQ-q1XO_3PCQtV4oZ7VShgnta7vBYIedUKUqjZG7X7OqV0KhyKiXIuAugVl0ynJxUlGnITkBU56-shOaHwfiCux_1UddA6RwxY5pszGMPjQu3EQ9qeMg/w1200-h630-p-k-no-nu/Spielcafeneu2.png"
 website: "http://www.brettspielen.koeln/p/spielcafe.html"
-facebook: ""
+facebook: "https://www.facebook.com/groups/brettspielenkoeln"
 discord: ""
 bgg: ""
 description: >-

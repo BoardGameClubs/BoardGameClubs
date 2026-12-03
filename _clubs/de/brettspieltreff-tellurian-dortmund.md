@@ -13,7 +13,7 @@ cost: ""
 image: ""
 website: "http://www.tellurian.de/wordpress/my-calendar/"
 facebook: ""
-discord: ""
+discord: "https://discord.gg/8SGagAyax7"
 bgg: ""
 description: >-
   In dem Spieleladen Tellurian finden regelmäßig alle 14 Tage mittwochs und donnerstags Spieleteffen statt. Sie starten jeweils um 19 Uhr.

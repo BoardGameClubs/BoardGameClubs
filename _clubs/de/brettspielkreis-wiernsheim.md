@@ -2,8 +2,8 @@
 country: "DE"
 name: "Brettspielkreis Wiernsheim"
 days: ["Thursday"]
-time: ""
-frequency: "Weekly"
+time: "19:30-23:00"
+frequency: "Twice monthly (1st and 3rd Thursday)"
 location:
   name: "In Wiernsheim in der Seniorenwohnanlage Herrschaftsgärten"
   address: "In Wiernsheim in der Seniorenwohnanlage Herrschaftsgärten, 75446 Wiernsheim"

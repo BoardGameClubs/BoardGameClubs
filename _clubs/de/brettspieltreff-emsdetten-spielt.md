@@ -3,7 +3,7 @@ country: "DE"
 name: "Brettspieltreff \"Emsdetten spielt!\""
 days: ["Tuesday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly (Tuesdays in odd calendar weeks)"
 location:
   name: "Emsdetten"
   address: "48282 Emsdetten"
@@ -11,8 +11,8 @@ location:
   lng: 7.522652899999999
 cost: ""
 image: ""
-website: "https://www.facebook.com/EmsdettenSpielt"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/EmsdettenSpielt"
 discord: ""
 bgg: ""
 description: >-

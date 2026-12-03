@@ -1,18 +1,18 @@
 ---
 country: "DE"
 name: "Brettspielfreunde WF (Wolfenbüttel)"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "18:00-23:30"
 frequency: "Monthly"
 location:
-  name: "Alte Schule Fümmelse"
-  address: "38300 Wolfenbüttel"
+  name: "Stadtbücherei Wolfenbüttel"
+  address: "Bahnhof 1, 38300 Wolfenbüttel"
   lat: 52.1492943
   lng: 10.5617114
 cost: ""
-image: ""
+image: "https://brettspielfreunde-wf.de/wp-content/uploads/2025/08/Header3_4F.png"
 website: "https://www.brettspielfreunde-wf.de/"
-facebook: ""
+facebook: "https://www.facebook.com/BrettspielfreundeWF"
 discord: ""
 bgg: ""
 description: >-

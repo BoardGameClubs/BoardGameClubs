@@ -10,9 +10,9 @@ location:
   lat: 52.16264719999999
   lng: 9.9498605
 cost: ""
-image: ""
+image: "https://brettspielfreunde-hildesheim.de/wp-content/uploads/2025/03/BFH-Logo-1-300x263.jpg"
 website: "https://brettspielfreunde-hildesheim.de/"
-facebook: ""
+facebook: "https://www.facebook.com/profile.php?id=61559222617368"
 discord: ""
 bgg: ""
 description: >-
