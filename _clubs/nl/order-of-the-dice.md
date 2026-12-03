@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "Order of the dice"
-days: ["Various"]
-time: ""
+days: ["Tuesday"]
+time: "20:00 - 23:00"
 frequency: "Weekly"
 location:
   name: "Enschede"
@@ -10,11 +10,12 @@ location:
   lat: 52.228039
   lng: 6.8951693
 cost: "Free"
-image: ""
-website: ""
+image: "https://orderofthedice.nl/wp-content/uploads/2024/11/IMG_20240914_183341-scaled-e1757684610194.jpg"
+website: "https://orderofthedice.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Order of the dice is a board game club in Enschede, the Netherlands.
+  De Order of the Dice is een bordspelgroep met bordspelliefhebbers die regelmatig samenkomen om
+  spelletjes te spelen en die openbaar toegankelijk is voor iedereen.
 ---

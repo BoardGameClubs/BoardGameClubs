@@ -1,20 +1,21 @@
 ---
 country: "NL"
 name: "Dobbelix Vleuten"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Tuesday", "Friday"]
+time: "19:30 - 22:30"
+frequency: "Fortnightly"
 location:
   name: "Vleuten"
   address: "Schoolstraat 11, 3451 AA, Vleuten"
   lat: 52.1072387
   lng: 5.0101563
 cost: "Free"
-image: ""
-website: "https://www.facebook.com/dobbelixvleuten/"
-facebook: ""
+image: "https://www.dobbelix.nl/wp-content/uploads/2019/03/cropped-Dobbelix_2.png"
+website: "https://www.dobbelix.nl/"
+facebook: "https://www.facebook.com/dobbelixvleuten/"
 discord: ""
 bgg: ""
 description: >-
-  Dobbelix Vleuten is a board game club in Vleuten, the Netherlands.
+  Dobbelix is de spellenvereniging van Vleuten & Leidsche Rijn (en omgeving). Ons doel: het promoten
+  van (bord)spellen en mensen met elkaar in contact brengen.
 ---

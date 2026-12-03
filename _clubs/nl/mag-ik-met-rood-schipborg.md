@@ -1,20 +1,21 @@
 ---
 country: "NL"
 name: "Mag ik met Rood Schipborg"
-days: ["Various"]
+days: ["Wednesday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly"
 location:
   name: "Schipborg"
   address: "Dorpshuis Schipborg Borgweg 15 B, 9469 PE, Schipborg"
   lat: 53.0740989
   lng: 6.667384
 cost: "Free"
-image: ""
-website: "http://www.spellenclub.eu"
+image: "https://magikmetrood.nl/wp-content/uploads/2026/02/PXL_20260121_205347046.MP_-1024x576.jpg"
+website: "https://magikmetrood.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Mag ik met Rood Schipborg is a board game club in Schipborg, the Netherlands.
+  Spellenclub Mag ik met rood: houd je van bordspellen? Kom gezellig een keer langs. Wij zorgen de
+  hele dag voor gratis koffie, thee en koekjes. Jij hoeft alleen je goede zin mee te nemen!
 ---

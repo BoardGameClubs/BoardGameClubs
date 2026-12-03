@@ -1,7 +1,7 @@
 ---
 country: "NL"
 name: "Hobbelpaardje Roermond"
-days: ["Various"]
+days: ["Thursday"]
 time: ""
 frequency: "Weekly"
 location:
