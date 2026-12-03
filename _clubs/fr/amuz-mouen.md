@@ -11,14 +11,15 @@ location:
   lat: 49.1460392
   lng: -0.485231
 cost: "Free"
-image: ""
+image: "https://mouen.fr/wp-content/uploads/2020/10/AmuzMouen-768x1024.jpg"
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/Amuzmouen/"
 discord: ""
 bgg: ""
-description: |
-  L'association joue tous les vendredis ainsi qu'un mercredi sur 2 de 20.30 à 23.30.
-
-  Les soirées se déroulent occasionnellement à côté de la salle des fêtes.
+description: >-
+  Amuz'Mouen est une association qui permet de se réunir autour de jeux de société. Nous disposons
+  d'un fond de 200 jeux environ, qui vont du jeu d'ambiance aux jeux de stratégie, mais aussi jeux de
+  réflexion, jeux de mots. Nous sommes ouverts à tous ceux qui veulent partager un moment ludique et
+  convivial.
 ---

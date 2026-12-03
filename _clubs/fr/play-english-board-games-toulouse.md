@@ -6,11 +6,11 @@ days: ["Various"]
 time: "Tue/Thu 19:30 - 21:30 (alternating)"
 frequency: "Weekly"
 location:
-  name: "Play English Board Games"
-  address: "Toulouse"
+  name: "BlastoDice"
+  address: "52 Avenue Honoré Serres, Toulouse"
   lat: 43.6048462
   lng: 1.442848
-cost: "Free"
+cost: "€2 per session (Blastodice game-access fee)"
 image: ""
 website: ""
 meetup: "https://www.meetup.com/Play-English-Board-Games-in-Toulouse/"

@@ -2,21 +2,22 @@
 country: "FR"
 name: "L'Empire des Rois Joueurs"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "20:00 - 02:00"
 frequency: "Weekly"
 location:
   name: "Foyer Emile Deslandes"
-  address: "57970 Koenigsmacker"
+  address: "Foyer Emile Deslandes, rue de Trèves, 57970 Koenigsmacker"
   lat: 49.39641899999999
   lng: 6.279959
 cost: "Free"
 image: ""
-website: ""
+website: "http://erj.xooit.com/index.php"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/860"
 description: >-
-  Club de joueurs basé à Koenigsmacker (Moselle), à 15 km du Luxembourg et de l'Allemagne.
+  Nous sommes un club de joueurs. Notre vocation est de faire découvrir le monde du Jeu et de réunir
+  des passionnés. « L'Empire des Rois Joueurs » a officiellement vu le jour le 27 novembre 2006.
 ---

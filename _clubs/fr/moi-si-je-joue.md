@@ -11,10 +11,10 @@ location:
   lat: 48.6290329
   lng: 2.5902564
 cost: "20€ (individuel) / 30€ (famille)"
-image: ""
+image: "https://senlud.fr/wp-content/uploads/2024/03/Logo-Chouchou-transparent-300x266.gif"
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/ms2j77/"
 discord: ""
 bgg: ""
 description: >-

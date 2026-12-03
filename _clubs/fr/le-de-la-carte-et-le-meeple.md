@@ -10,13 +10,16 @@ location:
   address: "Ferrière-la-Petite, 59680"
   lat: 50.238232
   lng: 4.020321
-cost: "Free"
-image: ""
-website: ""
+cost: "3 trial sessions free, then €10/year membership"
+image: "https://www.ville-ferrierelapetite.fr/wp-content/uploads/2021/03/16113013-V2-750x379.jpg"
+website: "http://ledelacarteetlemeeple.e-monsite.com/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/1795243640760800"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3333"
 description: >-
-  Le Dé, la Carte et le Meeple — le club de jeux SASS de Ferrière-la-Petite — se retrouve chaque vendredi soir de 20h à 23h à la Mairie pour partager des jeux de société entre gens de bonne compagnie. Néophytes bienvenus, vétérans acceptés. Venez avec vos jeux, ou simplement votre bonne humeur.
+  Le Dé, la Carte et le Meeple se retrouvent chaque vendredi soir pour passer un moment convivial
+  autour des jeux de société. Que vous soyez grands débutants ou adeptes de grosses mécaniques
+  pointues, vous êtes les bienvenues. Venez avec vos jeux, ou simplement votre bonne humeur ! Trois
+  séances d'essai gratuites, puis 10 € de cotisation annuelle.
 ---

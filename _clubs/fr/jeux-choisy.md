@@ -17,8 +17,8 @@ meetup: ""
 facebook: ""
 discord: ""
 bgg: ""
-description: |
-  Club de jeux de société sur Choisy, près d'Annecy, en Haute-Savoie, France. Nous nous réunissons les mercredis et vendredis soirs à partir de 19h30. Première visite sans engagement, contactez-nous et venez jouer tout simplement 👍
-
-  Adhésion : 10 € par an et par famille pour la section jeux de société, plus 15 € pour l'association Club Loisirs Choisy. Ouvert à partir de 13 ans.
+description: >-
+  Des jeux modernes et des soirées conviviales, pour les débutants comme pour les passionnés. Le club
+  de jeux de société du Club Loisirs Choisy (Haute-Savoie, près d'Annecy) vous accueille le mercredi
+  et le vendredi soir.
 ---
