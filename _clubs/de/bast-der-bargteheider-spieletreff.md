@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://www.vhs-bargteheide.de/programm/kultur.html?action%5B99%5D=course&courseId=526-C-1239642&rowIndex=0"
-facebook: ""
+facebook: "https://www.facebook.com/VhsBargteheide"
 discord: ""
 bgg: ""
 description: >-

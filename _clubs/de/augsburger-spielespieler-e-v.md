@@ -10,9 +10,9 @@ location:
   lat: 48.3796752
   lng: 10.8528247
 cost: ""
-image: ""
+image: "https://spielespieler.de/wp-content/uploads/banner_994_168.gif"
 website: "https://spielespieler.de/"
-facebook: ""
+facebook: "https://www.facebook.com/Spielespieler/"
 discord: ""
 bgg: ""
 description: >-

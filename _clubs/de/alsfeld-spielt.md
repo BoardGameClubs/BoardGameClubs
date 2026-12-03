@@ -3,7 +3,7 @@ country: "DE"
 name: "Alsfeld spielt…"
 days: ["Thursday", "Saturday"]
 time: ""
-frequency: "Weekly"
+frequency: "Twice monthly (1st Saturday 15:00 and 3rd Thursday 15:00-18:00 Spielcafé)"
 location:
   name: "Alsfeld"
   address: "36304 Alsfeld"
@@ -11,8 +11,8 @@ location:
   lng: 9.275865
 cost: ""
 image: ""
-website: "http://fz-alsfeld.de/calendar/veranstaltungen-im-freiwilligenzentrum/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/freiwilligenzentrum"
 discord: ""
 bgg: ""
 description: >-

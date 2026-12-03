@@ -10,7 +10,7 @@ location:
   lat: 48.7822101
   lng: 9.170831
 cost: ""
-image: ""
+image: "http://www.ali-baba-spieleclub.de/wp-content/uploads/2019/01/wappen-stuttgart-300x225.jpg"
 website: "https://www.ali-baba-spieleclub.de/stuttgart/"
 facebook: ""
 discord: ""

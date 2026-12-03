@@ -9,11 +9,11 @@ location:
   address: "Friedrichstraße 27, 57072 Siegen"
   lat: 50.8758109
   lng: 8.0224876
-cost: "Free"
-image: ""
-website: ""
+cost: "€2 per event"
+image: "https://abenteuer-gilde-siegen.de/wp-content/uploads/2026/10/AGS_Logo_klein-1.png"
+website: "https://abenteuer-gilde-siegen.de/"
 facebook: ""
-discord: ""
+discord: "https://discord.gg/shPgD6pm9A"
 bgg: ""
 type: ["RPG"]
 description: >-

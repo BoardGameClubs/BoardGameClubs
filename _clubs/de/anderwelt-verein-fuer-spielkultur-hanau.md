@@ -10,7 +10,7 @@ location:
   lat: 50.1268222
   lng: 8.9216451
 cost: ""
-image: ""
+image: "http://anderwelt.net/img/anderwelt_schriftzug.gif"
 website: "http://anderwelt.net/index2.htm"
 facebook: ""
 discord: ""

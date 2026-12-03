@@ -3,7 +3,7 @@ country: "DE"
 name: "AFK Brettspiel Lounge (Donauwörth)"
 days: ["Saturday"]
 time: "14:00 Uhr"
-frequency: "Weekly"
+frequency: "Twice monthly (2nd and 4th Saturday)"
 location:
   name: "Donauwörth"
   address: "86609 Donauwörth"

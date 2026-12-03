@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Aiblinger Zockerbande"
-days: ["Various"]
-time: ""
+days: ["Wednesday"]
+time: "18:00"
 frequency: "Monthly"
 location:
   name: "Stadtbibliothek Bad Aibling"
@@ -10,9 +10,9 @@ location:
   lat: 47.8638545
   lng: 12.0096883
 cost: "Free"
-image: ""
-website: ""
-facebook: ""
+image: "https://aiblinger-zockerbande.de/assets/images/logo-az-15-95x95.jpg"
+website: "https://aiblinger-zockerbande.de/"
+facebook: "https://www.facebook.com/AiblingerZockerbande"
 discord: ""
 bgg: ""
 description: >-
