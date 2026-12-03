@@ -2,16 +2,16 @@
 country: "GB"
 name: "Portsmouth On Board (Fridays)"
 days: ["Friday"]
-time: "12:00pm"
+time: "12:00pm - 5:00pm"
 frequency: "Monthly"
 location:
   name: "Dice Gaming Lounge"
   address: "149 Albert Rd, Southsea, Portsmouth, PO4 0JW"
   lat: 50.786824
   lng: -1.0756992
-cost: "Free"
+cost: "£3 (DICE entry, POB members)"
 age_restriction: ""
-image: ""
+image: "portsmouth-on-board-fridays.jpg"
 website: ""
 facebook: "https://www.facebook.com/groups/PortsmouthOnBoard/"
 discord: ""

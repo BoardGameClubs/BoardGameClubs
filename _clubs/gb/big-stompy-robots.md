@@ -3,7 +3,7 @@ country: "GB"
 name: "Big Stompy Robots"
 type: ["Board Games", "RPG", "Wargames", "TCG", "BOTC"]
 days: ["Thursday"]
-time: "17:30 - 22:00"
+time: "5:30pm - 9:30pm"
 frequency: "Weekly"
 location:
   name: "The Moorsley Hut"
@@ -11,7 +11,7 @@ location:
   lat: 54.8074606
   lng: -1.4755793
 cost: "£6 (First Session Free)"
-image: ""
+image: "big-stompy-robots.jpg"
 website: "https://www.bigstompyrobots.club"
 meetup: ""
 facebook: "https://www.bigstompyrobots.club/facebook"

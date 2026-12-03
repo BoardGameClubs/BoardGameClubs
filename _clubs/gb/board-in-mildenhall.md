@@ -17,5 +17,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  We have wide variety of many games, ranging from group games like D&D all the way to solo games. Tailor groups to meet any level of player with casual basic games like Cluedo and King of Tokyo all the way up to the more complex meaty games like On Mars and Frost Punk.
+  We run a non profit community center that has open house board games (like a game cafe only free).
+  We have a wide variety of many games, ranging from group games like D&D all the way to solo games.
+  We tailor groups to meet any level of player, with casual basic games like Cluedo and King of Tokyo
+  all the way up to the more complex meaty games like On Mars and Frostpunk.
 ---

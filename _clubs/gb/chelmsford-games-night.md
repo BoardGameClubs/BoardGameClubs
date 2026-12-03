@@ -10,11 +10,13 @@ location:
   lat: 51.73892
   lng: 0.46079
 cost: "Free"
-image: ""
+image: "chelmsford-games-night.jpg"
 website: ""
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Friendly games night open to all. Find us on meetup.com at Geekzone Chelmsford.
+  Board games night at the Globe, Rainsford Road, Chelmsford. Games night, Tuesdays 5pm to midnight.
+  All board games, RPGs and Magic welcome. Fun, friendly, welcoming group. Happy to include and teach
+  games to new folks.
 ---

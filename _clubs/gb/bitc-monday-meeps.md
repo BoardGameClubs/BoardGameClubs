@@ -18,7 +18,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  A friendly group who play a wide range of board games at Board in the City in
-  Southampton. There is also a Blood on the Clocktower group who meet on the same night.
+  A friendly group who play a wide range of board games at Board in the City in Southampton. We hold
+  an open gaming night on Mondays where people new to the hobby can come and try out games in a
+  welcoming environment. There is also a Blood on the Clocktower group who meet on the same night.
   Newcomers welcome.
 ---

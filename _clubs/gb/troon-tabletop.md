@@ -10,11 +10,14 @@ location:
   lat: 55.54303
   lng: -4.65805
 cost: "£5"
-image: ""
-website: ""
+image: "troon-tabletop.jpg"
+website: "https://ayrshiregamesexpo.co.uk/about/"
 facebook: "https://m.facebook.com/groups/751126004186980/?ref=share"
 discord: "https://discord.gg/7DRVxSxdM7"
 bgg: ""
 description: >-
-  Troon Tabletop is providing a space for people to enjoy board games and meet new friends. Mainly playing board games and party games. Open to players of all games though!
+  We organise weekly tabletop gaming sessions including board games, trading cards and role-playing.
+  Our welcoming atmosphere is the perfect place to meet new people and get into the hobby at your own
+  pace. We host regular attendees, existing gamer friend groups and newcomers alike! You can expect a
+  curated library of games to choose from or feel free to bring your own.
 ---

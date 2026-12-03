@@ -12,7 +12,7 @@ location:
   lng: -1.229255
 cost: "£4 (First Session Free)"
 age_restriction: ""
-image: ""
+image: "kimberley-gamers.jpg"
 website: "https://kimberleygamers.org"
 meetup: ""
 facebook: "https://www.facebook.com/p/Kimberley-Gamers-61595221261164"

@@ -4,18 +4,21 @@ name: "Hophack RPG Group"
 type: ["RPG"]
 days: ["Saturday"]
 time: "2:00pm - 6:00pm"
-frequency: "Weekly"
+frequency: "Monthly"
 location:
   name: "The Hopsun, Heathen House, triangle road"
   address: "The Hopsun, Heathen House, triangle road, Haywards heath, RH16 4HW"
   lat: 50.993788
   lng: -0.099690
 cost: "Free"
-image: ""
+image: "hophack-rpg-group.png"
 website: "https://Www.thehopsuntap.co.uk"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Hophack usually offers 1-3 rpgs in the Hopsun tap room. Circa 30 plus members but on average 8-16 attend. We offer: classic D&D eg T1 Village of Hommlet Dungeon Crawl classics Call of Cthulhu- classic era, Delta Green and Elizabethan adventures.
+  Hop Hack is a role-playing games group that meet once a month at the Hop Sun to play games like
+  Dungeons and Dragons, Hellfrost, ALIENS and Call of Cthulhu. They meet between 2pm and 6pm on a
+  Saturday once a month and new players are always welcome — you do not need to have played any of the
+  games before!
 ---

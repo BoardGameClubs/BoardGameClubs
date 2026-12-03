@@ -13,11 +13,14 @@ location:
 cost: "£2 (First Session Free)"
 age_restriction: ""
 image: ""
-website: ""
+website: "http://www.cambridgewargames.org.uk/"
 meetup: ""
 facebook: ""
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/1683"
 description: >-
-  A friendly group playing board games and RPG sessions. Games include Brass Birmingham, Disney Lorcana, worker placement games, and many others old and new. All welcome.
+  A friendly group playing board games, wargames and RPG sessions on Monday evenings at the Scout
+  Centre, Logan's Way, Chesterton, Cambridge. Doors open at 7pm and play runs until 10.30pm. We play a
+  wide range of games from miniature wargames to RPGs and boardgames of various kinds. Entry is £3 per
+  adult, with a reduced rate for children, students, OAPs and unemployed; first gaming night is free.
 ---

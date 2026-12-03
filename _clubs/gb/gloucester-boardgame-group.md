@@ -10,7 +10,7 @@ location:
   lat: 51.86164
   lng: -2.20523
 cost: "Free"
-image: ""
+image: "gloucester-boardgame-group.jpg"
 website: "https://www.gloucesterboardgamegroup.co.uk"
 facebook: "https://www.facebook.com/groups/gloucesterboardgamegroup"
 discord: ""

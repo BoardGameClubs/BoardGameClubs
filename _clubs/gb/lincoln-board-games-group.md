@@ -11,11 +11,11 @@ location:
   lng: -0.5386
 cost: "Free"
 age_restriction: ""
-image: ""
+image: "lincoln-board-games-group.jpg"
 website: "https://lincolnboardgames.blogspot.com/"
 facebook: "https://www.facebook.com/groups/lincolnboardgames/"
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/123"
 description: >-
   Social board gaming in Lincoln, England since 2006! We mostly meet Tuesday evenings with one week a month being a Thursday instead, and an extra all-day Sunday session most months.
 ---

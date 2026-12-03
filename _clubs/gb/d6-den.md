@@ -10,11 +10,14 @@ location:
   lat: 54.91399
   lng: -1.52133
 cost: "Free"
-image: ""
+image: "d6-den.png"
 website: "https://www.d6den.co.uk"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  We are D6 Den a hub of social activity, brining people together to play their favourite table top games and enjoy hobbying together all completely free of charge. Guests can also make use of our on site cafe and our shop which offers fantastic discounts.
+  We are D6 Den, a welcoming tabletop gaming and community venue in Washington, Tyne & Wear, bringing
+  people together to play their favourite tabletop games and enjoy hobbying together. We host
+  wargaming, card games, board games, roleplaying, hobbying, events and more, with an on-site cafe and
+  shop.
 ---

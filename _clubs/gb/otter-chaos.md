@@ -11,13 +11,15 @@ location:
   lng: -0.1135464
 cost: "£5"
 age_restriction: ""
-image: ""
+image: "otter-chaos.png"
 website: "https://www.otterchaos.co.uk/#events"
 meetup: "https://www.meetup.com/south-london-board-games/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  The Tuesday social at Otter Chaos in Brixton. A weekly board game night with a wide
-  selection of games available to play.
+  Brixton's board game café, nestled under Brixton station, with over 500 games for you to play — from
+  the silliest of party games to the most involved heavy strategy games. Bring your family, a couple
+  of friends, or the whole gang. The weekly Boardgame Social runs every Tuesday from 6pm: rock up and
+  join in with one of the friendly groups revisiting favourites or trying out new games.
 ---

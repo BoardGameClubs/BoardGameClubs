@@ -11,7 +11,7 @@ location:
   lng: -3.20329
 cost: "Free"
 image: ""
-website: ""
+website: "http://www.boardgamescardiff.btck.co.uk/"
 facebook: "https://www.facebook.com/groups/CardiffGames/"
 discord: ""
 bgg: ""

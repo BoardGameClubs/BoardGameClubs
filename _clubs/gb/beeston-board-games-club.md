@@ -17,5 +17,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  We are a vibrant club of all ages that play board, card, role-playing, and tabletop games on Thursday evenings at Yellow Wood Cafe in Beeston, Nottingham. We currently have approximately 100 members, with a mix of those new to the hobby and experienced board game players who can also teach.
+  It is a board games club that runs in Beeston at Yellow Wood Cafe on Thursday evenings, 7-10pm.
+  Games and gamers of all styles are welcome! We are a vibrant club of all ages that play board, card,
+  role-playing, and tabletop games on Thursday evenings at Yellow Wood Cafe in Beeston, Nottingham.
+  There is an entry fee of £6 which includes a single drink of choice.
 ---

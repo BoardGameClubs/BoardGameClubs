@@ -11,7 +11,7 @@ location:
   lng: -1.5796
 cost: "£2"
 age_restriction: ""
-website: ""
+website: "https://headingleygamesclub.wordpress.com/"
 facebook: "https://www.facebook.com/groups/259303224108193"
 description: >-
   Long-running club with a wide selection of games. Newcomers encouraged to

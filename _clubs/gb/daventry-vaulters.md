@@ -16,5 +16,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  My FLGS is now the home of our games club. Established over a decade ago in The Games Vault (where we got our name) we're a fun group of eclectic gamers who are happy to play anything.
+  Wednesday night games club at Battlefield Hobbies in Daventry. We're a fun group of eclectic gamers
+  who are happy to play anything - board games, tabletop miniatures and card games. Established over a
+  decade ago in The Games Vault (where we got our name).
 ---

@@ -16,5 +16,9 @@ facebook: "https://www.facebook.com/groups/north.cardiff.boardgames"
 discord: ""
 bgg: ""
 description: >-
-  Friendly informal, welcoming, inclusive games group - all welcome. Upstairs at the Fino Lounge in Whitchurch from 7pm every Wednesday. You can just turn up or we do have a Discord channel where we discuss games we might like to play.
+  Friendly informal, welcoming, inclusive games group — all welcome. Upstairs at the Fino Lounge in
+  Whitchurch from 7pm every Wednesday. You can just turn up, or join the Discord channel where we
+  discuss games we might like to play. We'll always find you a game to play and we'll teach the rules.
+  You are welcome to bring a game you'd like to play too. No membership fee and no need to turn up
+  every week — just drop in and you'll be made welcome.
 ---

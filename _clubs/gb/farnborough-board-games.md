@@ -10,15 +10,16 @@ location:
   lat: 51.28487775403996
   lng: -0.7548685112457548
 cost: "Free"
-image: ""
+image: "farnborough-board-games.jpg"
 website: "https://farnborough.carrd.co"
 meetup: "https://www.meetup.com/farnborough-board-games-club/"
 facebook: "https://www.facebook.com/groups/farnboroughboardgames/"
 discord: ""
 bgg: ""
+aftergame: "https://aftergame.app/groups/farnborough-board-games?invite=true"
 description: >-
-  We've been meeting in Farnborough since 2016 and have grown into a friendly,
-  welcoming group of regulars and newcomers alike. Whether you're completely new
-  to the hobby or you've got shelves full of cardboard at home, you'll fit in
-  just fine.
+  Love board games? Curious about modern tabletop games? You're in the right place. We've been meeting
+  in Farnborough since 2016 and have grown into a friendly, welcoming group of regulars and newcomers
+  alike. We meet every Thursday from 7pm at The Gloster for open board gaming, and run Blood on the
+  Clocktower sessions on the 2nd and 4th Tuesday of each month.
 ---

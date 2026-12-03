@@ -11,7 +11,7 @@ location:
   lat: 51.58018
   lng: -3.17598
 cost: "Free"
-image: ""
+image: "the-games-table.png"
 website: "https://www.thegamestable.org"
 facebook: ""
 discord: ""

@@ -2,7 +2,7 @@
 country: "GB"
 name: "Midlothian Meeples"
 type: ["Board Games"]
-days: ["Tuesday"]
+days: ["Wednesday"]
 time: "7:00pm - 11:00pm"
 frequency: "Fortnightly"
 location:
@@ -12,7 +12,7 @@ location:
   lng: -3.190906
 cost: "Free"
 age_restriction: ""
-image: ""
+image: "midlothian-meeples.jpg"
 website: ""
 meetup: ""
 facebook: "https://www.facebook.com/groups/1728905355158071"

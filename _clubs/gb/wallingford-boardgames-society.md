@@ -11,7 +11,7 @@ location:
   lng: -1.1427
 cost: "£3"
 age_restriction: ""
-image: ""
+image: "wallingford-boardgames-society.png"
 website: "https://wallingford.games"
 facebook: ""
 discord: ""

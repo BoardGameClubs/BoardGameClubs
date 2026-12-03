@@ -17,7 +17,8 @@ facebook: "https://www.facebook.com/groups/1876174979195589"
 discord: ""
 bgg: ""
 description: >-
-  A friendly group welcoming anyone from the local community who wants to try
-  games ranging from easy to medium difficulty. Bring along your own games or
-  play from the club's collection.
+  Join us for board games at Riverside Vineyard Church, Room G14 every Friday. We start at 7pm and aim
+  to finish around 9.30pm depending on gameplay. Please use the main entrance. Bring along your own
+  games or play from the club's collection — games range from easy to medium difficulty and anyone
+  from the local community is welcome.
 ---

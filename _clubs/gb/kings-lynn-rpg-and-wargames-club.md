@@ -11,7 +11,7 @@ location:
   lat: 52.7615317
   lng: 0.4234102
 cost: "£3"
-image: ""
+image: "kings-lynn-rpg-and-wargames-club.jpg"
 website: "https://kingslynnrpg.weebly.com/"
 meetup: ""
 facebook: "https://www.facebook.com/share/1945N3VqBo/"

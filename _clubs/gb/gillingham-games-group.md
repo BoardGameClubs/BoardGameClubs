@@ -12,7 +12,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-facebook: ""
+facebook: "https://www.facebook.com/thegreatgamesgillingham"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4254"
 description: >-

@@ -9,12 +9,13 @@ location:
   address: "Winton House, Petersfield, GU32 3JL"
   lat: 51.0039
   lng: -0.93558
-cost: "Free"
-image: ""
+cost: "£3"
+image: "petersfield-cards-and-dice.jpg"
 website: ""
 facebook: ""
 discord: ""
 bgg: ""
+meetup: "https://www.meetup.com/petersfield-cards-and-dice/"
 description: >-
   What? A friendly bi-monthly Meetup to play board, card and dice games. Join us to play a growing collection of Euro and US games that include Catan, Flashpoint, Village, Viva Java, Ticket To Ride, Coup, Perudo, Dominion, Hanabi, Compounded and more!
 ---

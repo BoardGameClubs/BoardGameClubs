@@ -16,5 +16,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Using St Andrew's church in the middle of Rugby on Thursday nights from 18 00 till late.
+  When a local pub we used asked us to buy more drinks we asked the local church if we could use their
+  location. They said yes — a bring and play group. Using St Andrew's church in the middle of Rugby on
+  Thursday nights from 6pm till late.
 ---

@@ -11,7 +11,7 @@ location:
   lng: -1.141581
 cost: "£5"
 age_restriction: ""
-image: ""
+image: "the-oxshed-game-nights.jpg"
 website: "https://www.oxshed.co.uk/post/games-night"
 meetup: ""
 facebook: ""

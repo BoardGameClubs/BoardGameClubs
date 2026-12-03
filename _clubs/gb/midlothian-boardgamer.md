@@ -19,5 +19,6 @@ facebook: "https://www.facebook.com/groups/591799998049942"
 discord: ""
 bgg: ""
 description: >-
-  Board games, wargames, and RPGs — all welcome.
+  Come along to the Midlothian Boardgamers Club — this fortnightly group meets in Lasswade Library,
+  10am-1pm. Join us for board games, wargames and RPGs — all are welcome!
 ---
