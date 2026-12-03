@@ -3,7 +3,7 @@ country: "US"
 name: "Friday Night Dice (Annapolis)"
 type: ["Board Games"]
 days: ["Friday"]
-time: "6:30pm - 11:30pm"
+time: "7:00pm - 11:30pm"
 frequency: "Monthly"
 location:
   name: "Bridge Church"

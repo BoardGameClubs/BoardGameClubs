@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: "http://www.meetup.com/grandgamers/"
-facebook: ""
+facebook: "https://www.facebook.com/pages/Grand-Gamers-of-St-Petersburg/357050806438"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1700"
 description: >-

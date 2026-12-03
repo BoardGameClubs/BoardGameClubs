@@ -2,7 +2,7 @@
 country: "US"
 name: "Lancaster Board Gamers"
 type: ["Board Games"]
-days: ["Tuesday", "Thursday"]
+days: ["Tuesday", "Friday"]
 time: ""
 frequency: "Fortnightly"
 location:

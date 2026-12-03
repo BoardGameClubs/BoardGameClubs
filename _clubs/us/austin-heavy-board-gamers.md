@@ -13,7 +13,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "https://www.meetup.com/Austin-Heavy-Board-Game-Meetup/"
+meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3485"

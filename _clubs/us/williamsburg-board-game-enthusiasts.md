@@ -11,7 +11,7 @@ location:
   lat: 37.2757305
   lng: -76.7098049
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/1/6/3/6/600_501305686.jpeg"
 website: ""
 meetup: "http://www.meetup.com/Williamsburg-Board-Gamers/"
 facebook: ""

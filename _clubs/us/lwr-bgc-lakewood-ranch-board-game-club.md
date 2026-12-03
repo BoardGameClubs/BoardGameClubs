@@ -18,5 +18,6 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2680"
 description: >-
-  A club giving residents of Lakewood Ranch the chance to make new friends while playing modern board and card games they love.
+  The Suncoast Gamers Board Game Club (new name) is an opportunity for residents of Sarasota and
+  surrounding cities to make new friends while playing modern board and card games.
 ---

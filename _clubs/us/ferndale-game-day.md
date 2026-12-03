@@ -14,9 +14,13 @@ cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/ferndale.gameday"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1721"
 description: >-
-  A monthly open-gaming event held every second Saturday at the Ferndale Library, running from 1-6pm. There are 50+ games available, all taught with no experience necessary, and attendees are encouraged to bring their own favorites. Free to attend; adults and kids welcome.
+  Ferndale Game Day is a monthly event happening every second Saturday of the month at the Ferndale
+  Library from 1pm-6pm and continuing at the Ferndale Elks Lodge from 6pm-midnight. There are 50+
+  games available, all taught with no experience necessary, and attendees are encouraged to bring
+  their own favorites. Free to attend; adults and kids welcome at the library (under-12s with an
+  adult), 18+ only at the Elks Lodge.
 ---

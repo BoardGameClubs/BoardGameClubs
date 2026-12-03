@@ -11,7 +11,7 @@ location:
   lat: 41.49932
   lng: -81.6943605
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/9/5/6/6/600_499898246.jpeg"
 website: ""
 meetup: "http://www.meetup.com/clevelandgamers/"
 facebook: ""

@@ -13,7 +13,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "http://www.meetup.com/CentralValleyGameLovers/"
+meetup: "https://www.meetup.com/centralvalleygamelovers/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1587"

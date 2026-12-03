@@ -3,11 +3,11 @@ country: "US"
 name: "Kingstowne Gaming Brigade"
 type: ["Board Games"]
 days: ["Saturday", "Sunday"]
-time: ""
+time: "9:00am - 5:00pm"
 frequency: "Fortnightly"
 location:
-  name: "Kingstowne Center for Active Adults"
-  address: "6488 Landsdowne Centre Dr, Alexandria, VA 22315"
+  name: "Franconia District Governmental Center"
+  address: "7130 Silver Lake Blvd, Rm 117-120, Alexandria, VA"
   lat: 38.762556
   lng: -77.1552928
 cost: "Free"

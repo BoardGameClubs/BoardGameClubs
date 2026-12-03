@@ -3,11 +3,11 @@ country: "US"
 name: "Oakland County Gamers"
 type: ["Board Games"]
 days: ["Saturday"]
-time: ""
+time: "12:00pm - 10:00pm"
 frequency: "Monthly"
 location:
-  name: "Flat Land Games"
-  address: "28990 S. Wixom Rd., Wixom, MI 48393"
+  name: "VFW Wixom"
+  address: "2652 Hillcrest, Wixom, MI"
   lat: 42.5037858
   lng: -83.5349877
 cost: "Free"
@@ -18,5 +18,10 @@ facebook: "https://www.facebook.com/OCBGM/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2426"
 description: >-
-  This group meets the second Saturday of every month at Flat Land Games in Wixom, MI, conveniently located off I-96. The goal is to share an interest in board games and spread it to new gamers; some basic games are taught at the start of each meet, though members are also welcome to set up their own games.
+  Oakland County Gamers (OCG) is a novice friendly group that focuses on building friendships and
+  connections through teaching games and encouraging interaction. Our goal is to build a friendly
+  community to support local charities, while creating an awareness of how board games can bring
+  people together. OCG's regular monthly gaming event takes place every 2nd Saturday of the month,
+  noon - 10pm, at VFW Wixom. There will never be a cover charge or dues assigned for this community.
+  All events and teaching services are provided and managed by volunteers.
 ---

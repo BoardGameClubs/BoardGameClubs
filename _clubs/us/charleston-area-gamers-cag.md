@@ -12,9 +12,9 @@ location:
   lng: -80.1758171
 cost: "Free"
 image: ""
-website: "https://tinyurl.com/CharlestonAreaGamers"
+website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/CharlestonAreaGamers/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/622"
 description: >-

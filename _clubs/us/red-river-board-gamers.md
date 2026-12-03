@@ -18,5 +18,9 @@ facebook: "http://www.facebook.com/groups/121544494529708/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1512"
 description: >-
-  An active group that meets every third Saturday from 10am to 10pm in the Community Room at Barksdale Federal Credit Union in southern Bossier City. Members also organize casual pick-up sessions in their homes. Started with six people over two years ago, the group has grown to over 50 and draws gamers from across NW Louisiana, east Texas, southern Arkansas, and central Louisiana playing Euro, Ameritrash, war, and card games.
+  An active group that generally meets every third Saturday from 10am to 10pm in the Community Room at
+  Barksdale Federal Credit Union in southern Bossier City. Individuals also organize casual pick-up
+  sessions in their homes. The group has grown to over 100 people and draws gamers from across NW
+  Louisiana, east Texas, southern Arkansas, and central Louisiana, playing Euro, Ameritrash, war, and
+  card games, with over 1000 games in members' combined collections.
 ---

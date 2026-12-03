@@ -12,7 +12,7 @@ location:
   lng: -84.2472116
 cost: "Free"
 image: ""
-website: "https://www.gaming4growth.org"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

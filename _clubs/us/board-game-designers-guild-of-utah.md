@@ -11,12 +11,16 @@ location:
   lat: 40.7605601
   lng: -111.8881397
 cost: "Free"
-image: ""
+image: "https://www.bgdg.games/wp-content/uploads/2019/10/cropped-BGDG_Icon_resized-1-270x270.png"
 website: "http://www.bgdg.games"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/551"
 description: >-
-  A board game design club that meets monthly for presentations and play-testing at Game Night Games in Sugar House, with play-testing throughout the month. Anyone interested is invited, whether they have a prototype, are thinking of making one, or just want to help others. New participants must play-test and give feedback on another prototype before having their own game tested.
+  The Board Game Design Guild of Utah facilitates the development of publishable quality prototype
+  board games by sharing best practices and providing opportunities for playtesting. The guild also
+  participates in local gaming conventions such as SaltCON and Salt Lake Gaming Con. After starting
+  out in Salt Lake City, the guild has grown and now holds regular meetings across three counties:
+  Davis, Salt Lake, and Utah.
 ---

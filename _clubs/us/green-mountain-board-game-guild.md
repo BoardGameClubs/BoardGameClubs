@@ -2,9 +2,9 @@
 country: "US"
 name: "Green Mountain Board Game Guild"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Monday"]
 time: ""
-frequency: "Ad-hoc"
+frequency: "Fortnightly"
 location:
   name: "Green Mountain Beer Company"
   address: "2585 S Lewis Way, Lakewood, CO 80227"
@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://m.facebook.com/groups/144850989459104"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3139"
 description: >-

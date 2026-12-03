@@ -12,7 +12,7 @@ location:
   lng: -112.0592411
 cost: "Free"
 image: ""
-website: "http://www.cohoots.com/events/game-night/"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

@@ -3,14 +3,14 @@ country: "US"
 name: "Hatfield Board Games Club"
 type: ["Board Games"]
 days: ["Saturday"]
-time: ""
+time: "7:00pm"
 frequency: "Fortnightly"
 location:
-  name: "Hatfield"
+  name: "Jenny & Matt's house, Lansdale, PA"
   address: "Hatfield, Pennsylvania"
   lat: 40.27982739999999
   lng: -75.2993417
-cost: "Free"
+cost: "$1"
 image: ""
 website: ""
 meetup: "http://www.meetup.com/HatfieldGameClub/"

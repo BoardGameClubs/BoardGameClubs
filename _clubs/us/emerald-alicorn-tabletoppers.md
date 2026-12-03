@@ -6,7 +6,7 @@ days: ["Various"]
 time: ""
 frequency: "Fortnightly"
 location:
-  name: "My FroYo"
+  name: "Adventures Underground, Richland"
   address: "Kennewick, Washington"
   lat: 46.2086683
   lng: -119.119948

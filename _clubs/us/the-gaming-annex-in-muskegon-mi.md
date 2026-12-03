@@ -11,7 +11,7 @@ location:
   lat: 43.2058603
   lng: -86.2926205
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/e/7/2/600_515823698.jpeg"
 website: ""
 meetup: "http://www.meetup.com/The-Gaming-Annex-in-Muskegon/"
 facebook: ""

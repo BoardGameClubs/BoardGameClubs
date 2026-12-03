@@ -18,5 +18,7 @@ facebook: "https://www.facebook.com/Spokaneboardgamers"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1819"
 description: >-
-  Spokane Board Gamers provides a safe, welcoming environment for people of all backgrounds to gather and play games. The group is open to anyone to join and there is no cost to join.
+  Spokane Board Gamers seeks to provide a safe environment for people of all backgrounds to gather and
+  play games. Founded by Mark Scrudder, the group is open to anyone to join and there is no cost to
+  join.
 ---

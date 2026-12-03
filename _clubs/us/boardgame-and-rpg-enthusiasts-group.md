@@ -13,10 +13,14 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "http://roleplayers.meetup.com/441"
+meetup: ""
 facebook: ""
-discord: ""
+discord: "https://discord.gg/nagJvNAmvs"
 bgg: "https://boardgamegeek.com/guild/848"
 description: >-
-  A game club in the Bloomington-Normal area of Illinois that meets every Wednesday night and reaches out to gamers across the region.
+  A game club located in Bloomington-Normal, Illinois that meets every Wednesday night. The group
+  currently plays board games online on Discord each Wednesday from 8:30-11:30pm, most often via
+  BoardGameArena, and is carefully reopening in-person events. The group's core aim is to make friends
+  by giving people a way to meet, with five guidelines including honouring others' personal space,
+  RSVPing 24 hours in advance, and no collectible games.
 ---

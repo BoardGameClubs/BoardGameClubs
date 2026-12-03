@@ -3,7 +3,7 @@ country: "US"
 name: "Asheville Board Game Club"
 type: ["Board Games"]
 days: ["Wednesday"]
-time: "5:30pm - 10:00pm"
+time: "5:30pm - 9:30pm"
 frequency: "Weekly"
 location:
   name: "Well Played Board Game Café"
@@ -18,7 +18,8 @@ facebook: "https://www.facebook.com/profile.php?id=61584563393250"
 discord: "https://discord.gg/7hJHc5ngr8"
 bgg: ""
 description: >-
-  We're a welcoming, inclusive community that shares the joy of playing board
-  and card games in person. Entry is free - a food or drink purchase for our
-  host is appreciated, but not required.
+  Love tabletop games or want to learn something new? Join our weekly public meetup for a fun, casual
+  evening of board games, card games, and great company. We play a wide variety of games — strategy,
+  party, cooperative, and more — and we're always happy to teach, so no experience needed! Come solo
+  or bring a friend every Wednesday from 5:30-9:30 p.m. There's always a seat at the table!
 ---

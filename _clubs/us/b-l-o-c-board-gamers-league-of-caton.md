@@ -2,9 +2,9 @@
 country: "US"
 name: "B.L.O.C (Board Gamers League Of Canton)"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Ad-hoc"
+days: ["Saturday"]
+time: "12:00pm - 5:00pm"
+frequency: "Monthly"
 location:
   name: "Canton Public Library"
   address: "1200 S Canton Center Rd, Canton, MI 48187"
@@ -13,10 +13,12 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "http://www.meetup.com/BoardGamersLeague/"
+meetup: ""
 facebook: "http://www.facebook.com/groups/155391861182921/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1197"
 description: >-
-  A friendly group averaging 35 players per meetup, mostly adults with some kids. Come and go as you please across the ~6 hour sessions. They play a wide range of board and card games, leaning toward euro/German-style titles like Puerto Rico, Power Grid and Agricola, and rules are taught before nearly every game. A cafe is attached to the library and an after-party often follows.
+  The Board Gaming League of Canton (B.L.O.C.) is a board gaming group founded in 2009 that meets at
+  the Canton Public Library on the first Saturday of each month from 12-5pm. Run by Chelle and Dave,
+  the group has around 30 regular members and welcomes players of all skill levels.
 ---

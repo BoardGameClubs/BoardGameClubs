@@ -11,7 +11,7 @@ location:
   lat: 38.7300743
   lng: -77.7996694
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/9/2/3/3/600_470977427.jpeg"
 website: ""
 meetup: "https://www.meetup.com/Fauquier-County-Board-Gamers-Meetup/"
 facebook: ""

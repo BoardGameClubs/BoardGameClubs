@@ -18,5 +18,9 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2602"
 description: >-
-  Games on Tap is a group of tabletop game enthusiasts set on making friendly, inclusive, and fun game nights a Louisville mainstay. They play a variety of games in a relaxed bar atmosphere, open to both new and seasoned players, with weekly meet-ups.
+  Games on Tap is a casual meetup group centered around having a good time while supporting local
+  businesses. They travel to different locations throughout Louisville during the month, with a
+  collection of more than 98 games to satisfy any gamer's needs. They are a group of tabletop game
+  enthusiasts set on making friendly, inclusive, and fun game nights a Louisville mainstay, open to
+  both new and seasoned players.
 ---

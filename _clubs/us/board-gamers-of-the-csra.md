@@ -13,7 +13,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "https://www.meetup.com/boardgames-611/"
+meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2749"

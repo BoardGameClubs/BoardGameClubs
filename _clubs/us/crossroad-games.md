@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: "http://www.crossroadgames.com/index.php"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/CrossroadGames/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/658"
 description: >-

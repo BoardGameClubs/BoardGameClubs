@@ -12,7 +12,7 @@ location:
   lng: -77.4427558
 cost: "Free"
 image: ""
-website: "http://www.crossroads-community-church.org/SmallGroups/CrossroadsGameGroup/tabid/1086/Default.aspx"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

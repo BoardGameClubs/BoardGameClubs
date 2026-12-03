@@ -2,9 +2,9 @@
 country: "US"
 name: "Winston-Salem Gamer's Guild"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Saturday"]
 time: ""
-frequency: "Ad-hoc"
+frequency: "Fortnightly"
 location:
   name: "Winston-Salem"
   address: "Winston-Salem, North Carolina"
@@ -18,5 +18,8 @@ facebook: "http://www.facebook.com/pages/Winston-Salem-Gamers-Guild/403628499735
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1726"
 description: >-
-  A community for tabletop gaming enthusiasts, covering board games, role playing games, card games and miniature games. They believe tabletop games are meant to be enjoyed for social interaction and fun.
+  The Winston-Salem Gamer's Guild is a community for enthusiasts of tabletop gaming, including board
+  games, role-playing games, card games, and miniature games. They believe tabletop games are meant to
+  be enjoyed for social interaction and fun, and they meet on alternating Saturdays at locations
+  around Winston-Salem.
 ---

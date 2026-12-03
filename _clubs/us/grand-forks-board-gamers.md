@@ -2,11 +2,11 @@
 country: "US"
 name: "Grand Forks Board Gamers"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Ad-hoc"
+days: ["Saturday"]
+time: "1:00pm"
+frequency: "Fortnightly"
 location:
-  name: "Grand Forks"
+  name: "Columbia Mall food court, Grand Forks"
   address: "Grand Forks, North Dakota 58201"
   lat: 47.9252568
   lng: -97.0328547
@@ -18,5 +18,8 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1888"
 description: >-
-  A recreational gaming group in the Grand Forks, North Dakota area welcoming members interested in fellowship and fun. Game nights accommodate everyone from newcomers to veterans, with any game welcome from childhood classics to designer hobby games and war games.
+  Are you looking for something to do in Grand Forks that isn't hockey or hitting the bar? Do you like
+  to play board games or have an interest in trying? From modern favorites like Splendor and Settlers
+  of Catan, to the heavier games like Feast for Odin and Vinhos, members enjoy playing a wide variety
+  of games. They meet for Saturday board gaming at the Columbia Mall food court at 1pm.
 ---

@@ -18,5 +18,9 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2220"
 description: >-
-  Join the Santa Barbara Board Gamers for a night of fun and games at Java Station. They play a range of games and see new ones every week. Bring your own games; Java Station serves food and drinks, but no purchase is required.
+  The Santa Barbara Board Game Night Club is an active gaming group with weekly game nights at local
+  venues in Santa Barbara and Goleta. The club is free to join and people of all ages are welcome.
+  They play a large group of games from the newest to the oldest releases - a typical night could
+  include Settlers of Catan, Dominion, King of Tokyo, Bang!, Ticket to Ride and Forbidden Island - and
+  you can bring your favorite game too.
 ---

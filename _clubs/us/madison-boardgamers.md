@@ -2,7 +2,7 @@
 country: "US"
 name: "Madison Boardgamers"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Wednesday"]
 time: ""
 frequency: "Ad-hoc"
 location:

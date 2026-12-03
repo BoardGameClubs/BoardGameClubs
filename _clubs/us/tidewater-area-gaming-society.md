@@ -11,7 +11,7 @@ location:
   lat: 36.8507689
   lng: -76.28587259999999
 cost: "Free"
-image: ""
+image: "https://linktr.ee/og/image/tagsva.jpg"
 website: "http://tags-va.com/"
 meetup: ""
 facebook: ""

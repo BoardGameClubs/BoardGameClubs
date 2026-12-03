@@ -2,11 +2,11 @@
 country: "US"
 name: "Denton Board Gaming"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Tuesday"]
 time: ""
-frequency: "Monthly"
+frequency: "Weekly"
 location:
-  name: "Denton"
+  name: "d20 Tavern, Denton"
   address: "Denton, Texas"
   lat: 33.2165858
   lng: -97.13241049999999
@@ -18,5 +18,6 @@ facebook: "https://www.facebook.com/groups/dentonbgg"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3928"
 description: >-
-  A group that organizes monthly games and helps people find pick-up games in the Denton, Texas area.
+  A group that organizes monthly games and helps people find pick-up games in the Denton, Texas area -
+  just here to play more games! Weekly meetups every Tuesday at d20 Tavern in Denton.
 ---

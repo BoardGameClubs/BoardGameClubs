@@ -11,7 +11,7 @@ location:
   lat: 40.0758856
   lng: -75.1258734
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/b/9/0/highres_530222960.jpeg"
 website: ""
 meetup: "https://www.meetup.com/Cheltenham-Board-Games/"
 facebook: ""

@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: "http://www.meetup.com/Janesville-Pegheads-Board-Game-Meetup/"
-facebook: ""
+facebook: "https://www.facebook.com/groups/105524651436/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2457"
 description: >-

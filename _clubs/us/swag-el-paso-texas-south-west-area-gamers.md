@@ -13,7 +13,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "https://www.meetup.com/SWAGamers"
+meetup: "https://www.meetup.com/beep-boardgameenthusiastsofelpaso/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/836"

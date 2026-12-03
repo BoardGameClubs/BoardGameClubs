@@ -2,9 +2,9 @@
 country: "US"
 name: "Houston Tabletop Gamers"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Tuesday", "Saturday"]
 time: ""
-frequency: "Fortnightly"
+frequency: "Weekly"
 location:
   name: "1795 N Fry Rd Ste 292"
   address: "1795 N Fry Rd Ste 292, Katy, Texas 77449"
@@ -18,5 +18,7 @@ facebook: "http://www.facebook.com/HoustonTabletopGamers"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/536"
 description: >-
-  A group aiming to help gamers have fun, meet others, and promote the positive social and educational benefits of gaming in the Katy/West Houston area. They hold at least two all-day meetups each month and post recaps of what they played.
+  Houston Tabletop Gamers' mission is to provide a better way for gamers to have fun, meet other
+  gamers, and promote the positive social and educational benefits of gaming in the Houston area. They
+  hold weekly gaming events every Tuesday in the West U area and every Saturday in the Katy area.
 ---

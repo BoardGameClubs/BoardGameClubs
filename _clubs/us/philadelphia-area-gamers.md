@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/9632903077"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/463"
 description: >-

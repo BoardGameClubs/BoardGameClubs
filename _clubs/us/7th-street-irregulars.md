@@ -13,7 +13,7 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: "http://www.meetup.com/7th-Street-Board-Gamers/"
+meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2424"

@@ -18,5 +18,9 @@ facebook: "https://www.facebook.com/groups/369451073677749/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3713"
 description: >-
-  A group organizing and hosting tabletop gaming events in and around the South Bend, Indiana (Michiana) area, offering a place for people to come together and play games and promote the board game hobby.
+  The purpose of this group is to organize and host Tabletop Gaming Events, in and around the South
+  Bend, Indiana area (Michiana). To help promote the board game hobby by offering a place where all
+  people can come together and play games. Meet, Enjoy, Exchange, Play, Learn, and Explore. THERE ARE
+  NO MEMBERSHIP DUES! We run on donations only. Our current meet up spot is at Comfort Suites
+  University Area - South Bend. There is plenty of room for numerous tables and games!
 ---

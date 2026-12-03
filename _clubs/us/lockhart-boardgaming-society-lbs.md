@@ -18,5 +18,9 @@ facebook: "https://www.facebook.com/Lockhart-Boardgamers-Society-162132257669208
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3135"
 description: >-
-  A gaming club in Lockhart, Caldwell County (southeast of Austin), for the promotion and pleasure of playing board games, card games, and war games. Board gamers of all experience levels are encouraged to join.
+  The Lockhart Boardgamers Society is a gaming club for the promotion and pleasure of playing board
+  games, card games, and war games. Get away for the troubles of life, put away your digital life and
+  join us for the companionship of friends and the challenge of gaming. Board gamers of all experience
+  levels are encouraged to join. LBS is located in Lockhart Texas in Caldwell County, located
+  southeast of Austin, Texas.
 ---

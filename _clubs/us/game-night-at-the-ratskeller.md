@@ -13,10 +13,13 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: ""
+meetup: "https://www.meetup.com/thetabletoprevolution/"
 facebook: "https://www.facebook.com/groups/601234530208635"
 discord: ""
 bgg: ""
 description: >-
-  Open game night, for new gamers and old salts alike. Come play your favorites, or someone else's.
+  Game Night at the GACS Ratskeller! A monthly open game night on the second Thursday of the month,
+  7-11pm, at the German-American Cultural Society of Rhode Island in Pawtucket. They have tabletop and
+  euro games available and encourage you to bring your own. Open to new gamers and old salts alike -
+  come play your favorites, or someone else's.
 ---

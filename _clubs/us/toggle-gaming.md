@@ -11,7 +11,7 @@ location:
   lat: 42.0482233
   lng: -87.9741208
 cost: "Free"
-image: ""
+image: "https://i0.wp.com/togglegaming.com/wp-content/uploads/2019/01/Group-Photo.jpg?fit=1200%2C547&ssl=1"
 website: "https://togglegaming.com/"
 meetup: ""
 facebook: ""

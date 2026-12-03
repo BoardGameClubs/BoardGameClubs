@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/tricitiesboardgamers/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1679"
 description: >-

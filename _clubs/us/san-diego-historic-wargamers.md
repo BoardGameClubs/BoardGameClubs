@@ -3,7 +3,7 @@ country: "US"
 name: "San Diego Historic Wargamers"
 type: ["Board Games"]
 days: ["Sunday", "Monday"]
-time: "Sun 1pm onwards, Mon 4pm onwards"
+time: "Sun 12pm onwards, Mon 4pm onwards"
 frequency: "Weekly"
 location:
   name: "At Ease Games"

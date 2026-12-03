@@ -11,7 +11,7 @@ location:
   lat: 41.726942
   lng: -71.2066171
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/c/9/7/f/600_489891583.jpeg"
 website: ""
 meetup: "https://www.meetup.com/friday-game-nights-the-meeting-house/"
 facebook: "https://www.facebook.com/groups/FridayGameNights"

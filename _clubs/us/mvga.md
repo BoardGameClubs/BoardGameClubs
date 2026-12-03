@@ -10,7 +10,7 @@ location:
   address: "Mason Lodge, Holliston, MA 01746"
   lat: 42.141299
   lng: -71.519992
-cost: "Free"
+cost: "$1 per week"
 image: ""
 website: ""
 meetup: ""

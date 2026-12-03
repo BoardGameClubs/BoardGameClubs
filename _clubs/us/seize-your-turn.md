@@ -18,5 +18,8 @@ facebook: "https://www.facebook.com/SeizeYourTurnFans/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1012"
 description: >-
-  A game group that meets in the western Philadelphia suburbs roughly once a month in a pub setting.
+  A social group dedicated to spreading the joy of learning, playing, and collecting tabletop strategy
+  games in the western Philadelphia suburbs. They host free monthly events in local pubs, providing a
+  library of games for strategy board gamers to enjoy, with a motto of 'Drink, Play, Score!' There is
+  no attendance fee, though attendees are encouraged to buy food and drink from the pub.
 ---

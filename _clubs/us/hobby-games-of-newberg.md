@@ -2,7 +2,7 @@
 country: "US"
 name: "Hobby Games of Newberg"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Saturday"]
 time: ""
 frequency: "Weekly"
 location:
@@ -18,5 +18,8 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4593"
 description: >-
-  A weekly game night in Newberg, Oregon, open to all levels of hobby gamers. Newcomers and beginners are always welcome.
+  Hobby Games of Newberg is a casual association of players who host a weekly Saturday meetup, open to
+  all adults aged 18 and above. They play a variety of board games, mostly hobby games including
+  Eurogames and games with a tactical or strategic edge, catering to all skill levels. Newcomers and
+  beginners are always welcome - just bring yourself and a willingness to play.
 ---

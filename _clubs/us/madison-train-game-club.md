@@ -12,7 +12,7 @@ location:
   lng: -89.4007501
 cost: "Free"
 image: ""
-website: ""
+website: "https://groups.io/g/mtgc"
 meetup: ""
 facebook: ""
 discord: ""

@@ -13,10 +13,12 @@ location:
 cost: "Free"
 image: ""
 website: ""
-meetup: ""
+meetup: "https://www.meetup.com/MadCog/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/577"
 description: >-
-  A group meeting on the west side of Madison / Middleton area. They gather every Tuesday during the fall/winter months and one Saturday each month year-round. Players include old-school wargamers and euro and ameritrash fans, both experienced and new.
+  Guilded Chaos is a Madison, Wisconsin board gaming club that welcomes all interested gamers. The
+  group is currently not meeting for gaming at the moment; sessions are coordinated via the Madison
+  Company of Gamers (MadCog) meetup group.
 ---

@@ -2,9 +2,9 @@
 country: "US"
 name: "Third Place Gamers"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Wednesday"]
 time: ""
-frequency: "Ad-hoc"
+frequency: "Weekly"
 location:
   name: "Third Place Books Commons"
   address: "Lake Forest Park Town Center, 17171 Bothell Way NE, Lake Forest Park, WA 98155"

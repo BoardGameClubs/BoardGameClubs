@@ -2,11 +2,11 @@
 country: "US"
 name: "Greater Boston Cube Cartel"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Wednesday"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Watertown"
+  name: "Porter Square, Cambridge"
   address: "Watertown, Massachusetts 02472"
   lat: 42.3709299
   lng: -71.1828321
@@ -18,5 +18,10 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2321"
 description: >-
-  The Greater Boston Cube Cartel meets multiple times per month in Boston and its neighboring suburbs. A diverse and friendly group, they generally play heavier-complexity games and feature weekly Cambridge meetups, monthly 18xx and wargame events, and web-based play leagues for Brass and Through The Ages.
+  We started off as a dissident band of renegades from the Boston Social Strategy Gamers group in
+  search of fellow fans of gamer's games - broadly speaking, stuff with more complexity and/or a
+  nastier streak than Settlers of Catan or Ticket to Ride. We hold an event almost every Wednesday in
+  Porter Square, Cambridge, plus a once-per-month session of 18XX games and a monthly multi-player
+  wargames session, and running online competitions for Brass and Through The Ages. All events are
+  free and open to anyone; newcomers are always welcome.
 ---

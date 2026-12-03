@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "http://www.facebook.com/groups/GainesvilleGamers/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/682"
 description: >-

@@ -18,5 +18,5 @@ facebook: "https://www.facebook.com/groups/1522374938045370"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3111"
 description: >-
-  A board game group that meets around the Dallas/Fort Worth area.
+  A bi-monthly board game group that meets in Carrollton, in the Dallas/Fort Worth area.
 ---

@@ -11,7 +11,7 @@ location:
   lat: 39.7592225
   lng: -84.1936144
 cost: "Free"
-image: ""
+image: "https://linkfox.us/uploads/avatars/4dddea2b213e22f9e4c36a96f7638152.jpg"
 website: "https://linkfox.us/GemCitySC"
 meetup: ""
 facebook: ""

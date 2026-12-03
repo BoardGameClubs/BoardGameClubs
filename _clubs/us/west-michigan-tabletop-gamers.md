@@ -11,7 +11,7 @@ location:
   lat: 42.8812156
   lng: -85.5830093
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/9/6/5/e/600_507878494.jpeg"
 website: ""
 meetup: "http://www.meetup.com/West-Michigan-Tabletop-Gamers/"
 facebook: ""

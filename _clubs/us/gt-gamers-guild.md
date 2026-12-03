@@ -2,11 +2,11 @@
 country: "US"
 name: "GT Gamers Guild"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Sunday"]
+time: "3:00pm"
 frequency: "Weekly"
 location:
-  name: "Georgia Institute of Technology"
+  name: "Student Center, Georgia Tech"
   address: "Atlanta, Georgia"
   lat: 33.7501275
   lng: -84.3885209

@@ -11,7 +11,7 @@ location:
   lat: 42.5365024
   lng: -71.6282351
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/9/2/0/4/highres_532117380.jpeg"
 website: ""
 meetup: "https://www.meetup.com/central-ma-boards-brews/"
 facebook: ""

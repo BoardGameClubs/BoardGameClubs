@@ -11,12 +11,16 @@ location:
   lat: 33.6585087
   lng: -117.8036815
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/a/1/8/5/highres_536321349.jpeg"
 website: ""
-meetup: "http://www.meetup.com/Board-of-Games-California-Southern/events/219373788/"
+meetup: "https://www.meetup.com/board-games-orange-county-ca/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2139"
 description: >-
-  Meets on Fridays in Irvine, California to play games and enjoy good food.
+  Board of Games is a social community built around one simple idea: it's easier to meet people when
+  there's something fun on the table. We create welcoming places where people can play games, meet new
+  people, and enjoy being part of a regular community. Come alone, bring a friend, learn something
+  new, or play an old favorite. You don't need to be an expert. You don't need to own games. You don't
+  need to already know anyone. The Irvine group meets on Fridays to play games and enjoy good food.
 ---

@@ -11,7 +11,7 @@ location:
   lat: 43.0494832
   lng: -76.14739770000001
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/a/b/0/8/600_516463784.jpeg"
 website: ""
 meetup: "https://www.meetup.com/The-Syracuse-Society-of-Geeks/"
 facebook: ""

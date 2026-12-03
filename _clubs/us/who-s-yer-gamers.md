@@ -11,7 +11,7 @@ location:
   lat: 39.76909
   lng: -86.158018
 cost: "Free"
-image: ""
+image: "https://static.wixstatic.com/media/6ae41e_3457bf33725a4e6988466170b0311135%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/6ae41e_3457bf33725a4e6988466170b0311135%7Emv2.jpg"
 website: "http://www.whosyergamers.org"
 meetup: ""
 facebook: ""

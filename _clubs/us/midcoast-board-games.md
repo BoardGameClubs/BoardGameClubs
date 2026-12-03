@@ -4,7 +4,7 @@ name: "Midcoast Board Games"
 type: ["Board Games"]
 days: ["Thursday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly"
 location:
   name: "Rockland"
   address: "Rockland, Maine"
@@ -18,5 +18,6 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2666"
 description: >-
-  A casual group that meets in the Rockland area at least twice a week, including Thursdays. Local players, groups, and people passing through are all welcome to drop in and play. Updated dates, times, and locations are posted in their Facebook group.
+  A casual group that meets in the Rockland area at least twice a month, including Thursdays. Local
+  players, groups, and people passing through are all welcome to drop in and play.
 ---

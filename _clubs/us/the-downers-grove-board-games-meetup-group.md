@@ -11,7 +11,7 @@ location:
   lat: 41.7925348
   lng: -88.0104927
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/9/1/6/c/600_448177228.jpeg"
 website: ""
 meetup: "http://www.meetup.com/boardgames-394/"
 facebook: ""

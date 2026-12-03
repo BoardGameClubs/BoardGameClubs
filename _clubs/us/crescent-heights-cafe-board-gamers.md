@@ -12,7 +12,7 @@ location:
   lng: -82.6449107
 cost: "Free"
 image: ""
-website: "http://www.churchofbeatitudes.org/crescent_heights_cafe/"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

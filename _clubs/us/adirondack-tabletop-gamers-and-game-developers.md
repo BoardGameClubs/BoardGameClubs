@@ -14,9 +14,12 @@ cost: "Free"
 image: ""
 website: "https://www.adirondacktabletopgamers.com"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/adirondacktabletopgamers/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4186"
 description: >-
-  A group started as a Meetup in 2016 that now meets at the local Domino's on Saturday nights, usually at least twice a month, and occasionally at other venues in the Washington/Warren County NY region. They help organize the Adirondacon Tabletop Gaming Convention and ADK Tabletop Day.
+  We're a Tabletop Gaming Group located in the Foothills of the Adirondacks. We play modern board
+  games and role-playing games. Currently we meet every other Saturday at Domino's Pizza in Hudson
+  Falls, NY. They have a side room with plenty of tables and chairs where we can get together. We also
+  have pop-up game nights.
 ---
