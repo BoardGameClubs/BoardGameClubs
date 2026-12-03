@@ -11,7 +11,7 @@ location:
   lat: 50.993788
   lng: -0.099690
 cost: "Free"
-image: "https://static.wixstatic.com/media/402916_e2cd259b179848b39a197f1db648c5d5~mv2.png/v1/fill/w_800,h_800,al_c/402916_e2cd259b179848b39a197f1db648c5d5~mv2.png"
+image: "hophack-rpg-group.png"
 website: "https://Www.thehopsuntap.co.uk"
 facebook: ""
 discord: ""

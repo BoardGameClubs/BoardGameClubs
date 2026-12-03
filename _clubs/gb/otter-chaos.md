@@ -11,7 +11,7 @@ location:
   lng: -0.1135464
 cost: "£5"
 age_restriction: ""
-image: "https://www.otterchaos.co.uk/wp-content/uploads/2026/04/good-logo-transparent-back.png"
+image: "otter-chaos.png"
 website: "https://www.otterchaos.co.uk/#events"
 meetup: "https://www.meetup.com/south-london-board-games/"
 facebook: ""

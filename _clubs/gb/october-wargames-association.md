@@ -11,7 +11,7 @@ location:
   lat: 52.44674
   lng: -1.88295
 cost: "Free"
-image: "https://static.wixstatic.com/media/a07f0a_1d1dc1ab58354475b030ec337b10e444~mv2_d_1948_1412_s_2.jpg/v1/fill/w_1200,h_870,al_c/a07f0a_1d1dc1ab58354475b030ec337b10e444~mv2_d_1948_1412_s_2.jpg"
+image: "october-wargames-association.jpg"
 website: "https://clubwargames.wixsite.com/octoberwargames"
 facebook: "https://www.facebook.com/share/fmoN3PpzTcTg8jtM/?mibextid=WC7FNe"
 discord: ""

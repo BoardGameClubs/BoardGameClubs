@@ -10,7 +10,7 @@ location:
   lat: 51.288433723559805
   lng: -1.0590755939483645
 cost: "£10"
-image: "https://linktr.ee/og/image/meepleofbasingstoke.jpg"
+image: "meeple-of-basingstoke.jpg"
 website: "http://meepleofbasingstoke.com"
 facebook: "https://www.facebook.com/MeepleOfBasingstoke"
 discord: ""

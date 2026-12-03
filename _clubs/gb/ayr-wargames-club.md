@@ -11,7 +11,7 @@ location:
   lat: 55.461400198728334
   lng: -4.633424878120423
 cost: "£5.00"
-image: "https://www.ayrwargamesclub.co.uk/wpimages/wp24447289_05.jpg"
+image: "ayr-wargames-club.jpg"
 website: "https://www.ayrwargamesclub.co.uk"
 facebook: ""
 discord: ""

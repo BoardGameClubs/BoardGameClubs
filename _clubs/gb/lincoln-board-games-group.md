@@ -11,7 +11,7 @@ location:
   lng: -0.5386
 cost: "Free"
 age_restriction: ""
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI6AxvqdnRRuYagIqvM38Inxd9NlYII01TcyyXCi4BQC3sHUgrtV9AOd6JakZuOTqxo0PWv7ycBFVDFqe-6k97JOTs0AaSmI38byHszTU95s-iDcn_J5vaV5Y8AG9Zn4KtIEYPtQ1bHyWk7g9NRQpM3GEtymgzk17LdE-MDNC5Z48C437YEjVwoMqwjDjW/w400-h210/20261201.png"
+image: "lincoln-board-games-group.jpg"
 website: "https://lincolnboardgames.blogspot.com/"
 facebook: "https://www.facebook.com/groups/lincolnboardgames/"
 discord: ""

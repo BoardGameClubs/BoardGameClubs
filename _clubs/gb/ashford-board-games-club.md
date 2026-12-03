@@ -10,7 +10,7 @@ location:
   lat: 51.171866260703446
   lng: 0.8847963809967042
 cost: "Free"
-image: "https://contrafusion.co.uk/images/FB-2.jpg"
+image: "ashford-board-games-club.jpg"
 website: "https://contrafusion.co.uk/AshfordBoardGamesClub.html"
 facebook: "https://www.facebook.com/groups/31085029201/"
 discord: ""

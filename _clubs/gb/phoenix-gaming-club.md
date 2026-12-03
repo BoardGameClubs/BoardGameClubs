@@ -11,7 +11,7 @@ location:
   lat: 52.28827
   lng: -0.59984
 cost: "£2.50 members, £3.50 non-members"
-image: "https://phoenixgaming.wordpress.com/wp-content/uploads/2007/08/phoenix.jpg"
+image: "phoenix-gaming-club.jpg"
 website: "https://phoenixgaming.wordpress.com/"
 facebook: "https://www.facebook.com/groups/phoneixgamingclub"
 discord: ""

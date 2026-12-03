@@ -10,7 +10,7 @@ location:
   lat: 52.22595
   lng: 0.14685
 cost: "£5"
-image: "https://secure.meetupstatic.com/photos/event/2/e/c/600_513240748.jpeg"
+image: "cambridge-board-game-nights-with-morat-games.jpg"
 website: "https://morat.co.uk/"
 facebook: ""
 discord: "https://discord.gg/YQ9Nfmj7mg"

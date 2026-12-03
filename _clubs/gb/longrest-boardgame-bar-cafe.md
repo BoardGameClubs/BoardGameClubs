@@ -11,7 +11,7 @@ location:
   lng: -2.1766
 cost: "Table charge"
 age_restriction: ""
-image: "https://img1.wsimg.com/isteam/ip/d1b6916b-1825-4a48-8f5c-bc22495be43c/316173153_216518627395418_4302744762420115343_.jpg/:/rs=w:900,m"
+image: "longrest-boardgame-bar-cafe.jpg"
 website: "https://longrest.co.uk/"
 facebook: "https://www.facebook.com/groups/1481744438776561"
 discord: ""

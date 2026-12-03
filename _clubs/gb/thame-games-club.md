@@ -10,7 +10,7 @@ location:
   lat: 51.7465
   lng: -0.97283
 cost: "Free"
-image: "https://thamegames.club/wp-content/uploads/2021/09/banner-TGC-4-1024x576.png"
+image: "thame-games-club.png"
 website: "https://www.thamegames.club"
 facebook: ""
 discord: ""

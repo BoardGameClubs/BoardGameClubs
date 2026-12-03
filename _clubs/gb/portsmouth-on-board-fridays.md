@@ -11,7 +11,7 @@ location:
   lng: -1.0756992
 cost: "£3 (DICE entry, POB members)"
 age_restriction: ""
-image: "https://cf.geekdo-images.com/ZEp3ER1z4TxpJfk1OjzhKQ__small/img/4bzecufm70JRtDW5kTAKv6W58hY=/fit-in/200x150/filters:strip_icc()/pic1744161.png"
+image: "portsmouth-on-board-fridays.jpg"
 website: ""
 facebook: "https://www.facebook.com/groups/PortsmouthOnBoard/"
 discord: ""

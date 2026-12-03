@@ -10,7 +10,7 @@ location:
   lat: 55.54303
   lng: -4.65805
 cost: "£5"
-image: "https://ayrshiregamesexpo.co.uk/wp-content/uploads/2026/03/Group-3-1024x768.jpeg"
+image: "troon-tabletop.jpg"
 website: "https://ayrshiregamesexpo.co.uk/about/"
 facebook: "https://m.facebook.com/groups/751126004186980/?ref=share"
 discord: "https://discord.gg/7DRVxSxdM7"

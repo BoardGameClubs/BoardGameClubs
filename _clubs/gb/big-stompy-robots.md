@@ -11,7 +11,7 @@ location:
   lat: 54.8074606
   lng: -1.4755793
 cost: "£6 (First Session Free)"
-image: "https://www.bigstompyrobots.club/wp-content/uploads/2023/05/PXL_20230323_193248714-scaled.jpg"
+image: "big-stompy-robots.jpg"
 website: "https://www.bigstompyrobots.club"
 meetup: ""
 facebook: "https://www.bigstompyrobots.club/facebook"

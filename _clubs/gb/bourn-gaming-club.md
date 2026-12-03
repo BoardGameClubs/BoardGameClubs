@@ -11,7 +11,7 @@ location:
   lat: 52.15001
   lng: 0.05799
 cost: "£3"
-image: "https://bourngamingclub.wordpress.com/wp-content/uploads/2019/10/cropped-bgc_logo.png"
+image: "bourn-gaming-club.png"
 website: "https://bourngamingclub.wordpress.com/"
 facebook: ""
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.761415
   lng: -0.33968
 cost: "£4"
-image: "https://www.stalbansgames.co.uk/icon.png"
+image: "st-albans-boardgames.jpg"
 website: "https://www.stalbansgames.co.uk/"
 facebook: "https://www.facebook.com/groups/StABoardgamesclub"
 discord: "https://discord.gg/djUWZvWupj"

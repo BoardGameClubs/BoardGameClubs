@@ -12,7 +12,7 @@ location:
   lng: -3.190906
 cost: "Free"
 age_restriction: ""
-image: "https://cdn.evbuc.com/images/1178608954/310538384082/1/original.20260227-142645?w=1000&auto=format,compress&q=75&sharp=10&rect=0,220,3506,1753&s=22df6cca81234a550f9733374723a916"
+image: "midlothian-meeples.jpg"
 website: ""
 meetup: ""
 facebook: "https://www.facebook.com/groups/1728905355158071"

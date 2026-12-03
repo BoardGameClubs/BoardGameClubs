@@ -12,7 +12,7 @@ location:
   lng: -4.2309147
 cost: "Free"
 age_restriction: ""
-image: "https://cdn.evbuc.com/images/1184847337/215640628459/1/original.20260518-135616?crop=focalpoint&fit=crop&w=940&auto=format,compress&q=75&sharp=10&fp-x=0.5&fp-y=0.5"
+image: "inverness-board-game-club.jpg"
 website: ""
 meetup: ""
 facebook: "https://www.facebook.com/groups/1744644022768045"

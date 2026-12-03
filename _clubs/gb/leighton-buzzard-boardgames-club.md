@@ -10,7 +10,7 @@ location:
   lat: 51.915
   lng: -0.67557
 cost: "Free"
-image: "https://www.lbboardgames.org.uk/content/images/size/w1000/2026/12/20261114_102405.jpg"
+image: "leighton-buzzard-boardgames-club.jpg"
 website: "https://Lbboardgames.org.uk"
 facebook: ""
 discord: ""

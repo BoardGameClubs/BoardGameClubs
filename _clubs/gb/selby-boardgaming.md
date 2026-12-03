@@ -19,6 +19,6 @@ description: >-
   enthusiasts! Whether you're a seasoned gamer or new to the world of board games, this group is the
   perfect place to meet like-minded individuals and discover new and exciting games. From classic
   favorites to modern hits, we play a variety of board and card games to suit every taste.
-image: "https://secure.meetupstatic.com/photos/event/8/e/4/2/highres_532236418.jpeg"
+image: "selby-boardgaming.jpg"
 
 ---

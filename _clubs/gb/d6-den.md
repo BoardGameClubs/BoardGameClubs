@@ -10,7 +10,7 @@ location:
   lat: 54.91399
   lng: -1.52133
 cost: "Free"
-image: "https://d6den.co.uk/img/logo-1728494911.jpg"
+image: "d6-den.png"
 website: "https://www.d6den.co.uk"
 facebook: ""
 discord: ""

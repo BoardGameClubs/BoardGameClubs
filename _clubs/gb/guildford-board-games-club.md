@@ -10,7 +10,7 @@ location:
   lat: 51.23741
   lng: -0.57214
 cost: "£5 per session"
-image: "https://secure.meetupstatic.com/photos/event/a/a/9/d/clean_533923677.webp"
+image: "guildford-board-games-club.jpg"
 website: ""
 facebook: ""
 discord: ""

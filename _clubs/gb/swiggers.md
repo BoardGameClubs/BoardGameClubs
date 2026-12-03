@@ -10,7 +10,7 @@ location:
   lat: 51.5046
   lng: -0.08354
 cost: "Free"
-image: "https://pevans.co.uk/Swiggers/2025-07-09-1.jpg"
+image: "swiggers.jpg"
 website: "https://www.pevans.co.uk/Swiggers/index.html#Top"
 facebook: ""
 discord: ""

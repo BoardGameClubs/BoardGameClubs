@@ -10,7 +10,7 @@ location:
   lat: 52.08771
   lng: -0.71993
 cost: "£2.50 members, £3 non-members"
-image: "newport-pagnell-board-games-club.jpg"
+image: "newport-pagnell-board-games-club.png"
 website: "https://www.newportpagnell-boardgames.org.uk"
 facebook: ""
 discord: ""

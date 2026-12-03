@@ -11,7 +11,7 @@ location:
   lng: -1.6358584
 cost: "Free"
 age_restriction: ""
-image: "https://secure.meetupstatic.com/photos/event/6/c/0/a/clean_535527658.webp"
+image: "horsforth-boardgamers.jpg"
 website: ""
 facebook: ""
 discord: ""
