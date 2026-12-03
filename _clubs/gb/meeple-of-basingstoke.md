@@ -11,7 +11,7 @@ location:
   lng: -1.0590755939483645
 cost: "Free"
 image: ""
-website: ""
+website: "http://boardgamers.wixsite.com/meepleofbasingstoke"
 facebook: "https://www.facebook.com/MeepleOfBasingstoke"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4054"

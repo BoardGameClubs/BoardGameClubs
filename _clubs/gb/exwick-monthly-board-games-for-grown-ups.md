@@ -16,5 +16,7 @@ facebook: "https://www.facebook.com/groups/1089050544791191"
 discord: ""
 bgg: ""
 description: >-
-  New monthly group meeting on the first Saturday of each month. Bring along a game, although some will be provided.
+  First Saturday of every month, 7pm at Exwick Community Centre, Kinnerton Way. Bring your own board
+  or card game; there will also be some available to play. £4 per person, with refreshments provided,
+  no alcohol.
 ---

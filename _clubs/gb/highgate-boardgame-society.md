@@ -15,7 +15,9 @@ image: ""
 website: ""
 facebook: "https://www.facebook.com/highgateboardgames"
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/4459"
+instagram: "https://www.instagram.com/highgateboardgames"
 description: >-
-  A friendly board game club meeting every Monday evening at The Bull pub in Highgate.
+  A North West London tabletop board game club meeting in Highgate to provide a regular group
+  dedicated to playing boardgames. We meet up weekly every Monday 7:30-11pm.
 ---

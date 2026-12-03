@@ -15,6 +15,7 @@ website: ""
 facebook: ""
 discord: ""
 bgg: ""
+instagram: "https://www.instagram.com/westoxonboardgamers/"
 description: >-
   We meet to play board games every other Wednesday at 19:30 at Como Lounge, Witney. Check for dates!
 ---

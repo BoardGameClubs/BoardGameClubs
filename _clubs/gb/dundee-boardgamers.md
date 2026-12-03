@@ -16,5 +16,6 @@ facebook: "https://www.facebook.com/groups/460966539593000"
 discord: ""
 bgg: ""
 description: >-
-  A group for folks in Dundee who enjoy modern board games. Currently meeting every Thursday evening, 6-9pm at Duke's Corner. Join us!
+  A group for folks in Dundee who enjoy modern board games. Currently meeting every Thursday evening,
+  6-9pm at Duke's Corner, and Sundays 12-7pm at Cake or Dice. Join us!
 ---

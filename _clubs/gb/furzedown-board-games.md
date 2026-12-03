@@ -17,5 +17,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  A friendly board game group that meets every Monday night. We have a collection of games but feel free to bring your own. We have tea, coffee, biscuits (even Party Rings!). Any queries please email furzedownboardgames@gmail.com.
+  Monday night is board games night! Join Dan and the team every Monday at 7pm for an evening of
+  friendship and boardgames. You are most welcome to bring a game with you or turn up and play one
+  brought by someone else. There is no charge for attending but donations are always welcome.
 ---

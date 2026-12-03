@@ -17,5 +17,9 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  We are a small friendly group playing a mix of Tabletop Wargames (40K), Magic the Gathering (MTG) and roleplaying games (RPGs) such as D&D. We have members from Many villages around Cambridge.
+  We aim to offer a place for gamers to play Tabletop Wargames (such as Warhammer 40K), Card Games
+  (such as Magic the Gathering) and Roleplaying Games (such as Dungeons and Dragons). We are also
+  happy to run a wider range of games including historical wargames and board games. We usually run
+  gaming evenings at the Jubilee Recreation Ground Pavilion from 7pm every other Wednesday. Subs £3
+  per person to help cover the cost of the venue.
 ---

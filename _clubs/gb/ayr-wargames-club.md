@@ -17,5 +17,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  We hold weekly Sunday meetings from 12pm until 6pm at Ayr Masonic Lodge, 26 Fullarton St, Ayr. KA7 1UB Club membership is open to everyone although under 16 years olds must be accompanied by an adult. The meetings have a small fee of £5.00 for adults and £2.50 for under 18 year olds, to cover hall hire, tea and coffee.
+  Ayr Wargames Club was founded in the mid-1970's and is the longest established Wargames Club in
+  Ayrshire. We hold weekly Sunday meetings from 12pm until 6pm at Ayr Masonic Lodge, 26 Fullarton St,
+  Ayr. KA7 1UB. Club membership is open to everyone although under 16 year olds must be accompanied by
+  an adult. First session free.
 ---

@@ -14,7 +14,11 @@ image: ""
 website: "https://www.snowdoniadragons.com"
 facebook: "https://www.facebook.com/snowdoniadragons"
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/1506"
 description: >-
-  Our main club is currently held in Llanfairfechan, with members who join us from Conwy, Llandudno, Bangor, Anglesey, Caernarfon, Pwllheli and many other places. If you'd like to come along, you're welcome to join us for just one evening, every now and again or every week. We have 10-15 attendees most weeks, playing a huge variety of games.
+  We're a group of board gamers from North Wales who arrange various game groups and events which are
+  open for anyone to join. Our main club is currently held in Llanfairfechan, with members who join us
+  from Conwy, Llandudno, Bangor, Anglesey, Caernarfon, Pwllheli and many other places. If you'd like
+  to come along, you're welcome to join us for just one evening, every now and again or every week. We
+  have 10-15 attendees most weeks, playing a huge variety of games.
 ---

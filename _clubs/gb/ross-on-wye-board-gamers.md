@@ -19,5 +19,9 @@ facebook: "https://www.facebook.com/share/g/1EdvNwBMRA/?mibextid=wwXIfr"
 discord: ""
 bgg: ""
 description: >-
-  Small and informal group who play Eurogames upstairs at the Drop Inn. We welcome everyone but advance notice is appreciated. Please support the venue by buying drinks!
+  We are a small (typically one or two tables) and very informal group. We tend to prefer mid-weight
+  Euro games on the whole, but have been known to stretch our wings into other genres, and we're never
+  above a silly party game. The bottom line for us is that games are a fun way to socialise and we'd
+  never make anyone play something they didn't enjoy. We welcome everyone but advance notice is
+  appreciated. Please support the venue by buying drinks!
 ---

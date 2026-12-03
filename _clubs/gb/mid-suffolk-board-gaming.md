@@ -16,5 +16,8 @@ facebook: "https://www.facebook.com/groups/midsuffolkgaming"
 discord: ""
 bgg: ""
 description: >-
-  We are a board gaming group based at Wyverstone Village Hall, IP14 4SH. We meet on Fridays 2-3 times per month on the Village Halls public bar nights. Our events are free, and are organised via our Facebook Group.
+  Board gaming group for those in the Mid-Suffolk region, from Bury St Edmunds to Ipswich, Thetford
+  and Diss. We are a board gaming group based at Wyverstone Village Hall, IP14 4SH. We meet on Fridays
+  2-3 times per month on the Village Hall's public bar nights. Our events are free, and are organised
+  via our Facebook Group.
 ---

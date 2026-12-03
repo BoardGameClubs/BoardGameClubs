@@ -19,10 +19,9 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  A well-established wargames club in Tring running for over 30 years.
-  They accommodate all periods and systems including historical battles,
-  fantasy and sci-fi gaming. Popular games include Sharp Practice, Chain of
-  Command, X-Wing, Oathmark and Warhammer 40k Kill Team. Members frequently
-  switch between systems. The club also organises social events, wargames show
-  trips and monthly gaming days. Free parking and tea/coffee included.
+  A well-established wargames club in Tring running for over 30 years. We play many gaming systems
+  across many historical periods, fantasy, and sci-fi — recently including Sharp Practice, Chain of
+  Command, X-Wing, Oathmark, Warhammer 40k, Kill Team, Frostgrave, Congo, Battlegroup, Middle Earth
+  Battle Strategy Game, Shako, Cruel Seas and Black Seas, Wings of War, Gaslands, Fire & Fury and much
+  more. The club also organises social events, wargames show trips and monthly gaming days.
 ---

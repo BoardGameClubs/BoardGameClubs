@@ -14,7 +14,11 @@ image: ""
 website: ""
 facebook: ""
 discord: "https://discord.gg/ZWZP9kkHEy"
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/4097"
 description: >-
-  The Sheffield Nerd Collective does various meetups in and around Sheffield including Board gaming at Patriot Games on Thursday nights from 6.30-10.30 in the main hall. The event is free.
+  The Sheffield Nerd Collective does various meetups in and around Sheffield including Board gaming at
+  Patriot Games on Thursday nights from 6.30-10.30 in the main hall. The event is free. We always play
+  a variety of complexities and different length games (fine for latecomers or leaving early) and all
+  the games are listed for signing up to 4 days before the event so you'll have a seat reserved and
+  know what you're playing in advance. We're an 18+ group.
 ---

@@ -12,10 +12,14 @@ location:
   lng: -0.59984
 cost: "Free"
 image: ""
-website: ""
+website: "https://phoenixgaming.wordpress.com/"
 facebook: "https://www.facebook.com/groups/phoneixgamingclub"
 discord: ""
 bgg: ""
 description: >-
-  Miniature games, Board and card games, and a regular RPG group means a variety of systems are played each week. We were also the first club in the WORLD to host tournaments for both Bolt Action & Burrows and Badgers. We also have yearly Kings of War events, and attend several events / festivals where we run public participation games.
+  The Phoenix Gaming Club has been meeting at the Rushden Scout Headquarters, just behind Orbit Tyres
+  off Skinners Hill, Rushden, since 30th April 2008. Meetings are on a Tuesday evening, starting at
+  7:00pm and running through to 11:00pm. Miniature games, board and card games, and a regular RPG
+  group mean a variety of systems are played each week. We were also the first club in the WORLD to
+  host tournaments for both Bolt Action and Burrows and Badgers, and hold yearly Kings of War events.
 ---

@@ -18,7 +18,9 @@ facebook: "https://www.facebook.com/groups/1395072510738529"
 discord: ""
 bgg: ""
 description: >-
-  We are a friendly bunch of wargamers playing all sorts of miniatures games,
-  board games, role play games and everything in between! Come on down to see us.
-  £3 for club members, £4 for non-members. £10 for annual membership.
+  The Mid-Somerset Wargames Club is a well established group of like minded gamers, who meet regularly
+  in the City of Wells. The Club has a large and diverse membership, who play a wide variety of
+  Wargames, boardgames, cardgames and role-playing games. The Club has a large selection of terrain
+  that any member may use and multiple tables, and promotes an open, friendly atmosphere where all
+  gamers are welcome — newcomers can join in with the fortnightly organised game.
 ---

@@ -17,8 +17,9 @@ facebook: "https://www.facebook.com/groups/PortsmouthOnBoard/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/457"
 description: >-
-  A friendly group and great way to meet fellow gamers. Just turn up and play! We
-  alternate venues: 1st/3rd/5th Wednesday at Dice Gaming Lounge from 6:00pm, 2nd/4th
-  Wednesday at The Vaults from 6:30pm. There is a Teach Table to learn games on the 1st
-  and 2nd Wednesday, and a Welcome Table on the 3rd and 4th Wednesday.
+  A friendly group and great way to meet fellow gamers — just turn up and play! We alternate venues:
+  1st, 3rd and 5th Wednesday at DICE Board Game Lounge from 6:00pm, 2nd and 4th Wednesday at The
+  Vaults from 7:00pm. There is a Teach Table to learn games on the 1st and 2nd Wednesday, and a
+  Welcome Table on the 3rd and 4th Wednesday. Entry to DICE is £3 for members of Portsmouth On Board;
+  there is no fee to join the group.
 ---

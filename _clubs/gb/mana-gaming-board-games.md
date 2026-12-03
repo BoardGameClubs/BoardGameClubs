@@ -13,7 +13,7 @@ location:
 cost: "£5 (First Session Free)"
 age_restriction: ""
 image: ""
-website: ""
+website: "https://managaming.shop/"
 meetup: ""
 facebook: ""
 discord: ""

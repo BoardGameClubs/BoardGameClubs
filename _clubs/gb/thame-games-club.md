@@ -10,11 +10,15 @@ location:
   lat: 51.7465
   lng: -0.97283
 cost: "Free"
-image: ""
+image: "https://thamegames.club/wp-content/uploads/2021/09/banner-TGC-4-1024x576.png"
 website: "https://www.thamegames.club"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  If you enjoy board games, and are over 18, then why not come along and join us for a Tabletop games evening in Thame Snooker Club's function room. It is free to attend and also to join the club. Simply come and go as you please.
+  Are you passionate about board games? Do you thrive in the strategic depths of war games, the
+  imaginative realms of role-playing games, or the dynamic clashes of deck-building card games and
+  worker placement? Look no further – Thame Games Club is the perfect place for you! With a vibrant
+  community of over 225 members spanning various ages, we're not just a club; we're a diverse family
+  of enthusiasts. Join us for a game or come along for the evening!
 ---

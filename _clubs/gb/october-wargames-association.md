@@ -12,10 +12,16 @@ location:
   lng: -1.88295
 cost: "Free"
 image: ""
-website: ""
+website: "https://clubwargames.wixsite.com/octoberwargames"
 facebook: "https://www.facebook.com/share/fmoN3PpzTcTg8jtM/?mibextid=WC7FNe"
 discord: ""
 bgg: ""
+bluesky: "https://bsky.app/profile/owabrum.bsky.social"
 description: >-
-  We are board games and war gamers who enjoy the hobby and meeting new and like minded people.
+  Everything from wargames (of all kinds), RPGs and board games. New people of all levels, beginner
+  and up, are welcome. First night is free, £3 each night after that. Annual membership is £15 (£7.50
+  concessions); £4 for non-members. And best of all we have a bar, and free car parking! Founded in
+  October 1976, the club meets every Tuesday evening (except for two weeks at the end of December) at
+  Moseley All Services Private Members Club, 91 Church Road, Moseley, Birmingham B13 9EA, between
+  5.30pm and 10.30pm.
 ---

@@ -13,9 +13,15 @@ location:
 cost: "£1"
 image: ""
 website: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/349834595078639"
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/4201"
 description: >-
-  Welcoming group of gamers, who meet Friday evenings & most Sundays afternoons. We meet at Moseley All Services Club (social club based on Church Road) - free parking, cheap bar and refreshments (hence group sometimes called Moseley Meeples) Nice large tabletop covers.
+  The club was set up in 2011 to provide an opportunity for relaxed wargaming and boardgaming where
+  the emphasis is on people bringing games they wanted to play or just coming along and joining in
+  games. Each Friday there are several games going on, and whilst some are long and more involved, we
+  also play shorter games as well. The club meets every Friday evening from 6.30pm and every Sunday
+  from 1.00pm onwards at the Moseley All Services Club (MASC), 91 Church Road, Moseley, Birmingham,
+  B13 9EA. The club can cater for all forms of gaming; board games, card games, role-playing games and
+  wargames.
 ---

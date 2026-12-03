@@ -18,10 +18,8 @@ facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/902"
 description: >-
-  A friendly group helping gamers in the Aylesbury area get together on a
-  regular basis. They meet every Wednesday evening with games kicking off at
-  7pm sharp, though doors often open at 5:30pm for chat, takeaways and filler
-  games. A very social crowd of mixed ages and genders with a huge selection of
-  games from the current hotness to older classics — no need to bring your own.
-  Hot and cold drinks are included. Free parking available out front and back.
+  Established friendly group of board gamers that meet weekly at Haydon Hill Community Centre every
+  Wednesday evening. We tend to start the evening with something light around 6pm with the heavier
+  games coming out around 7. First session is free with subs on subsequent visits to cover costs
+  (hall/tea/coffee) currently the princely sum of £2.
 ---

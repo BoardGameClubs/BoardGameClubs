@@ -17,7 +17,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  A friendly group who play lots of games, meeting on the last Tuesday of the month.
-  Feel free to bring games but there's also a library of games available. Food is
-  served at 8pm for £5.
+  A friendly group who play lots of games, meeting on the last Tuesday of the month. Feel free to
+  bring games but there's also a library of games available. Food is served at 8pm for £5. There's
+  also an RPG night on the second Tuesday of the month.
 ---

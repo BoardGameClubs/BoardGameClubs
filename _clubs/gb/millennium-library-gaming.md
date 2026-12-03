@@ -16,5 +16,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Free twice a month gaming on the ground floor of the library, near the returns desk. A range of games, and always with options for those new to modern board gaming. Games will always be taught by those bringing them and no prior knowledge is assumed or required.
+  Drop-in and play some board games for free in the Millennium Library. Come and have a game on every
+  2nd and last Saturday of the month. A range of games, always with options for those new to modern
+  board gaming — games are always taught by those bringing them and no prior knowledge is assumed or
+  required. Free, no need to book.
 ---

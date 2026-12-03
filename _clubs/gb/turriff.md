@@ -14,8 +14,11 @@ cost: "Free"
 image: ""
 website: ""
 facebook: ""
-discord: ""
+discord: "https://discord.gg/49FDUS4Tvz"
 bgg: ""
 description: >-
-  WEEKLY Board Games/Dungeons & Dragons/Anime/Table top/card games Decide on the night what everyone wants to play on a weekly basis. Oak Bar in Turriff We also play video games. You can join our chat.
+  WEEKLY Board Games / Dungeons & Dragons / Anime / Table top / card games. Decide on the night what
+  everyone wants to play on a weekly basis. Oak Bar in Turriff. We also play video games. Every
+  Wednesday night from 18:30 to 22:30 at the Royal Oak, 16 Deveron Street, Turriff. Bring any board
+  game if you want to play. Everyone welcome.
 ---

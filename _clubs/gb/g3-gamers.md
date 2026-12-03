@@ -16,5 +16,8 @@ facebook: "https://www.facebook.com/G3Gamers"
 discord: ""
 bgg: ""
 description: >-
-  Welcome to Glasgow Gamers Group (G3) where we play a range of games from sci-fi to fantasy, tabletop to boardgames and everything in-between. We have an ample supply of terrain and mats for games so all you have to do is bring yourself and whatever you are playing.
+  Welcome to Glasgow Gamers Group (G3) where we play a range of games from sci-fi to fantasy, tabletop
+  to boardgames and everything in-between. Each Tuesday evening, from 6pm until 10pm, you can find us
+  gaming away! Whether you are looking for boardgames, Warhammer, historical, sci-fi, D&D or
+  Moonstone, we've got you! We even have a boardgames library.
 ---

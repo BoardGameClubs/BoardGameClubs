@@ -11,10 +11,15 @@ location:
   lng: 0.14685
 cost: "£5"
 image: ""
-website: ""
+website: "https://morat.co.uk/"
 facebook: ""
-discord: ""
+discord: "https://discord.gg/YQ9Nfmj7mg"
 bgg: ""
+meetup: "https://www.meetup.com/morat-games-cambridge-board-gaming-group/"
 description: >-
-  Fancy an evening of board gaming in Cambridge? We have large tables for gaming, a board games library, and plenty of people with a passion for board games. There are plenty of games on offer provided by our members, but if you have a great collection then please consider bringing a few games along.
+  A group for Cambridge board gaming enthusiasts. We run regular heavy euro board game nights roughly
+  every two weeks where you can play the latest games with other board game fans. We have large tables
+  for gaming, a board games library, and people with a passion for the heavier side of board games.
+  The night starts at 6pm and we start to pack up at 10.30pm for 11pm lockup. We ask for £5 to cover
+  costs (we take cards). Free parking is available at the centre.
 ---

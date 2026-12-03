@@ -12,10 +12,11 @@ location:
 cost: "Free"
 age_restriction: ""
 image: ""
-website: ""
+website: "https://longrest.co.uk/"
 facebook: "https://www.facebook.com/groups/1481744438776561"
 discord: ""
 bgg: ""
+instagram: "https://www.instagram.com/longrest_gaming/"
 description: >-
   Board game evenings at Longrest Boardgame Bar + Cafe in Stoke-on-Trent.
   Meets Mondays and Thursdays.

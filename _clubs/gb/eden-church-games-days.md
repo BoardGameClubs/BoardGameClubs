@@ -16,5 +16,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Since 2019 we have been welcoming local gamers both young and old to the Eden Centre for a free games day once a month. There's always a huge range of games available to play, from the simple to very heavy. Come any time 10am-4pm.
+  On the second Saturday of every month, join us for our Board Games Day. It's a brilliant opportunity
+  for young and old, families and individuals, to come together and have fun. From simple to cerebral,
+  silly to serious, there are so many games to choose from and something to suit every taste. You can
+  bring your own, or learn new games from other people.
 ---

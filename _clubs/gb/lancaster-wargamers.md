@@ -12,8 +12,8 @@ location:
   lng: -2.79089
 cost: "Free"
 image: ""
-website: ""
-facebook: ""
+website: "http://lancasterwargamers.blogspot.com/p/how-to-find-us.html"
+facebook: "https://www.facebook.com/groups/1755782111341353/"
 discord: ""
 bgg: ""
 description: >-

@@ -13,13 +13,15 @@ location:
 cost: "Free"
 age_restriction: ""
 image: ""
-website: ""
+website: "https://www.derbyonboardgames.co.uk/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/DerbyOnBoardGames/"
 discord: ""
 bgg: ""
 description: >-
-  Umbrella group for all groups local to Derby and nearby. Monday nights are free and regular at
-  Horse and Groom. We also do around four all-day events per year at Westend Community Centre, £5
-  per adult.
+  The home of playing board games in Derby! DoBG meets in a range of venues with a huge range of games
+  for people to access. We are a family-friendly group - everyone is welcome regardless of age, gaming
+  knowledge and skill level; bring your favourite games, or none at all and join in the fun! Monday
+  nights are free and regular at the Horse and Groom. We also do around four all-day events per year
+  at West End Community Centre, £5 per adult.
 ---

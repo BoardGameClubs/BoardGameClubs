@@ -17,8 +17,8 @@ facebook: "https://www.facebook.com/groups/HastingsBoardGames/"
 discord: ""
 bgg: ""
 description: >-
-  A friendly evening of board games, from light quick-fire games to heavy
-  strategy. Newcomers and those new to board games are welcome, they'll
-  find you a table to sit at. Bring along any games you'd like to play
-  and are willing to teach others. Everyone is welcome.
+  Hastings & St Leonards Board Games Night is one of the largest, and we like to think the
+  friendliest, board game groups in East Sussex. Join us for an evening of board games — whether
+  you're interested in light quick-fire games or heavy strategy — every Monday from 6.30pm until 11pm,
+  usually at the White Rock Hotel.
 ---

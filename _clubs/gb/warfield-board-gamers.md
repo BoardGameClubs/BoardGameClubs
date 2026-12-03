@@ -13,11 +13,13 @@ cost: "Free"
 age_restriction: ""
 image: ""
 website: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/568927049921546/"
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/2841"
 description: >-
-  Warfield Board Gamers meet at The Gaming Hub, hosted at Bracknell Methodist
-  Church. Sessions run Wednesdays and Fridays, 7pm to 11pm. Contact
-  bracknellgaming@gmail.com for payment info and further details.
+  Gaming club based in Bracknell, Berkshire meeting regularly at the Bracknell Methodist Church Hall.
+  All types of games played, new members very welcome. First night is free and then £4 per night
+  thereafter. Weekly club nights are: Wednesday (19.00-23.00) mainly board games, Friday (19.00-23.00)
+  mainly Magic the Gathering, Saturday (13.00-23.00) mainly RPGs, Sunday (19.00-23.00) mix of MtG,
+  RPGs and board games.
 ---

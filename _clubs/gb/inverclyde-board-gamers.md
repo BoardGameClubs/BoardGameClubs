@@ -18,5 +18,8 @@ facebook: "https://facebook.com/groups/463475286610739/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4614"
 description: >-
-  A small and friendly group, playing board games throughout Inverclyde. Our current meetups include sessions in Port Glasgow, Gourock and Wemyss Bay at various times throughout the month. Check out the Facebook page for details. Bring along with you games, or play someone else's, and have fun!
+  A friendly, welcoming game group for playing all forms of board games, war games, card games and
+  probably the odd role-playing game in the Inverclyde area. Open to new members at all times. Our
+  current regular meet up is the third Thursday of the month but we schedule additional meet ups as
+  and when! See the Facebook group for details on dates and times.
 ---

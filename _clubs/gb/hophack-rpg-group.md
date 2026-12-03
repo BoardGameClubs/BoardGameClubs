@@ -17,5 +17,8 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Hophack usually offers 1-3 rpgs in the Hopsun tap room. Circa 30 plus members but on average 8-16 attend. We offer: classic D&D eg T1 Village of Hommlet Dungeon Crawl classics Call of Cthulhu- classic era, Delta Green and Elizabethan adventures.
+  Hop Hack is a role-playing games group that meet once a month at the Hop Sun to play games like
+  Dungeons and Dragons, Hellfrost, ALIENS and Call of Cthulhu. They meet between 2pm and 6pm on a
+  Saturday once a month and new players are always welcome — you do not need to have played any of the
+  games before!
 ---

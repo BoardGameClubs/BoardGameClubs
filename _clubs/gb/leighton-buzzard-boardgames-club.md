@@ -14,7 +14,7 @@ image: ""
 website: "https://Lbboardgames.org.uk"
 facebook: ""
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/view/3425"
 description: >-
   We meet on the second Saturday each month in the local community Hall for a full day's gaming with free tea, coffee, biscuits, and parking. We play all modern board games and welcome new people and games alike. We have a website and Facebook page to help get in touch with us.
 ---
