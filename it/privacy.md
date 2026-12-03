@@ -58,7 +58,7 @@ La mappa usa tile di [CARTO](https://carto.com/) e dati di [OpenStreetMap](https
 
 ### Font e script incorporati
 
-Il sito carica un piccolo numero di asset di terze parti direttamente dai CDN (Google Fonts per la tipografia, unpkg per le librerie di mappa e icone). Il browser fa richieste HTTP standard a questi servizi quando carica la pagina.
+Font, libreria della mappa e icone sono serviti direttamente da questo sito, quindi il caricamento di una pagina non invia richieste a CDN di font o script.
 
 ## Minori
 

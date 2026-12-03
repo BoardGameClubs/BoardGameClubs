@@ -1,0 +1,32 @@
+{% comment %}Placed right after #detail-map on club and event pages. Requests the
+banner map's tiles from the document so they download alongside leaflet.js
+rather than after it. Mirrors the setView(zoom 16) + panBy() in the layouts'
+map script; the tile URL is defined here and used by that script too.{% endcomment %}
+<script>
+  window.GameClubTileUrl = "https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"{% if site.carto_api_key and site.carto_api_key != "" %} +
+    "?key=" + encodeURIComponent({{ site.carto_api_key | jsonify }}){% endif %};
+  window.GameClubDetailMapOffset = window.innerWidth < 768 ? 12 : 22;
+  (function () {
+    try {
+      var el = document.getElementById("detail-map");
+      var w = el.clientWidth, h = el.clientHeight, z = 16, n = Math.pow(2, z);
+      if (!w || !h) return;
+      var lat = {{ page.location.lat }}, lng = {{ page.location.lng }};
+      var sin = Math.sin(lat * Math.PI / 180);
+      var cx = Math.floor(256 * n * (lng / 360 + 0.5));
+      var cy = Math.floor(256 * n * (0.5 - Math.log((1 + sin) / (1 - sin)) / (4 * Math.PI)) + window.GameClubDetailMapOffset);
+      var retina = (window.devicePixelRatio || 1) > 1 ? "@2x" : "";
+      var imgs = [];
+      for (var y = Math.floor((cy - h / 2) / 256); y <= Math.ceil((cy + h / 2) / 256) - 1; y++) {
+        for (var x = Math.floor((cx - w / 2) / 256); x <= Math.ceil((cx + w / 2) / 256) - 1; x++) {
+          var img = new Image();
+          img.crossOrigin = "";
+          img.fetchPriority = "high";
+          img.src = window.GameClubTileUrl.replace("{z}", z).replace("{x}", x).replace("{y}", y).replace("{r}", retina);
+          imgs.push(img);
+        }
+      }
+      window.GameClubTilePrefetch = imgs;
+    } catch (e) {}
+  })();
+</script>

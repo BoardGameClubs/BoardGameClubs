@@ -7,10 +7,11 @@ $color-primary-dark: #ffffff;   // white — header bar, footer background
 $color-primary-light: #6b6259;  // warm slate — secondary text, hover states
 $color-accent: #dd6b20;         // pumpkin — CTA buttons, key accents
 $color-accent-light: #ed8936;   // pumpkin light — hover states, warm highlights
+$color-accent-text: #bb5a1b;    // pumpkin dark, for accent-coloured small text (4.5:1 on white)
 $color-bg: #ffffff;             // white — page background
 $color-surface: #ffffff;        // white — cards, sidebar
 $color-text: #2a2622;           // warm off-black — primary body text
-$color-text-light: #a39a91;     // warm light grey — secondary text, metadata
+$color-text-light: #78716b;     // warm grey for secondary text, metadata (4.5:1 on white and #fafafa)
 $color-border: #e4e4e7;         // zinc 200 — borders, dividers
 $color-tag: #f4f4f5;            // zinc 100 — default tag background
 $color-tag-day: #334155;        // slate 700 — day tag background

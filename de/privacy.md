@@ -58,7 +58,7 @@ Die Karte verwendet Kartenkacheln von [CARTO](https://carto.com/) und Daten von 
 
 ### Eingebettete Schriften und Skripte
 
-Die Website lädt eine kleine Anzahl Drittanbieter-Assets direkt von CDNs (Google Fonts für Typografie, unpkg für Karten- und Icon-Bibliotheken). Dein Browser stellt beim Laden der Seite Standard-HTTP-Anfragen an diese Dienste.
+Schriften, die Kartenbibliothek und Icons werden direkt von dieser Website ausgeliefert. Beim Laden einer Seite gehen also keine Anfragen an Schrift- oder Skript-CDNs.
 
 ## Kinder
 

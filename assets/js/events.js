@@ -222,6 +222,9 @@
     return cal.events.filter(function (x) { return x.s <= day && x.e >= day; });
   }
 
+  // Matches the phone breakpoint in _events.scss ($bp-md - 1px).
+  var phoneQuery = window.matchMedia("(max-width: 767px)");
+
   function renderCalendar() {
     var el = document.getElementById("events-calendar");
     if (!el) return;
@@ -251,6 +254,7 @@
     var dow = new Date(first * 864e5).getUTCDay();
     var gridStart = first - (sundayStart ? dow : (dow + 6) % 7);
     var weeks = Math.ceil((last - gridStart + 1) / 7);
+    var compact = phoneQuery.matches;
 
     var html =
       '<div class="cal-head">' +
@@ -297,10 +301,13 @@
         if (x.e < today) cls += " cal-bar-past";
         if (x.s < ws) cls += " cal-bar-cont-l";
         if (x.e > we) cls += " cal-bar-cont-r";
-        bars +=
-          '<a class="' + cls + '" href="' + escapeHtml(localiseUrl(x.ev.url)) + '" title="' + escapeHtml(x.ev.name) + '"' +
-          ' style="grid-column:' + (c0 + 1) + " / span " + (c1 - c0 + 1) + ";grid-row:" + (lane + 2) + '">' +
-          escapeHtml(x.ev.name) + "</a>";
+        var place = ' style="grid-column:' + (c0 + 1) + " / span " + (c1 - c0 + 1) + ";grid-row:" + (lane + 2) + '"';
+        // Phone bars are 4px strips under the day buttons, which open a panel
+        // listing that day's events, so they stay out of the tab order.
+        bars += compact
+          ? '<span class="' + cls + '" aria-hidden="true"' + place + "></span>"
+          : '<a class="' + cls + '" href="' + escapeHtml(localiseUrl(x.ev.url)) + '" title="' + escapeHtml(x.ev.name) + '"' +
+            place + ">" + escapeHtml(x.ev.name) + "</a>";
       });
 
       html += '<div class="cal-week">';
@@ -363,6 +370,9 @@
   function initCalendarGrid() {
     var el = document.getElementById("events-calendar");
     if (!el) return;
+    var onBreakpoint = function () { if (cal.events.length) renderCalendar(); };
+    if (phoneQuery.addEventListener) phoneQuery.addEventListener("change", onBreakpoint);
+    else if (phoneQuery.addListener) phoneQuery.addListener(onBreakpoint);
     el.addEventListener("click", function (e) {
       var t = e.target.closest ? e.target : null;
       if (!t) return;

@@ -58,7 +58,7 @@ Mapa korzysta z kafelków [CARTO](https://carto.com/) i danych [OpenStreetMap](h
 
 ### Osadzone czcionki i skrypty
 
-Strona ładuje niewielką liczbę zasobów zewnętrznych bezpośrednio z CDN-ów (Google Fonts dla typografii, unpkg dla bibliotek mapy i ikon). Twoja przeglądarka wysyła do tych usług standardowe żądania HTTP podczas ładowania strony.
+Czcionki, biblioteka mapy i ikony są serwowane bezpośrednio z tej strony, więc wczytanie strony nie wysyła żądań do żadnych CDN-ów z czcionkami ani skryptami.
 
 ## Dzieci
 

@@ -58,7 +58,7 @@ El mapa usa teselas de [CARTO](https://carto.com/) y datos de [OpenStreetMap](ht
 
 ### Fuentes y scripts incrustados
 
-El sitio carga un pequeño número de recursos de terceros directamente desde CDNs (Google Fonts para tipografía, unpkg para librerías de mapa e iconos). Tu navegador hace peticiones HTTP estándar a esos servicios al cargar la página.
+Las fuentes, la librería del mapa y los iconos se sirven desde el propio sitio, así que cargar una página no envía peticiones a ningún CDN de fuentes o scripts.
 
 ## Menores
 

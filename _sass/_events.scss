@@ -31,6 +31,12 @@
   padding: 2rem 0;
 }
 
+// The calendar and list arrive after a fetch; holding the footer below the
+// fold until then stops it jumping down the screen (layout shift).
+.events-page:has(.events-loading) {
+  min-height: 100vh;
+}
+
 // ─── Month grid calendar ───
 
 .events-cal {
@@ -136,7 +142,7 @@
 .cal-week {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
-  grid-template-rows: 1.9rem repeat(3, 1.4rem) 1.25rem;
+  grid-template-rows: 1.9rem repeat(3, 1.5rem) 1.25rem;
   row-gap: 2px;
 
   & + & {
@@ -233,7 +239,7 @@ button.cal-day {
   color: color.adjust($color-accent, $lightness: -14%);
   font-size: 0.72rem;
   font-weight: 600;
-  line-height: 1.4rem;
+  line-height: 1.5rem;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;

@@ -58,7 +58,7 @@ The map is rendered using map tiles from [CARTO](https://carto.com/) and data fr
 
 ### Embedded fonts and scripts
 
-The site loads a small number of third-party assets directly from CDNs (Google Fonts for typography, unpkg for map and icon libraries). Your browser will make standard HTTP requests to these services when loading the page.
+Fonts, the map library and icons are served from this site itself, so loading a page doesn't send requests to any font or script CDN.
 
 ## Children
 

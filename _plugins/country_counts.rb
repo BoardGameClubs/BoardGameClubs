@@ -7,6 +7,11 @@
 # site.data["event_counts"] per country and site.data["event_count"] overall,
 # for the footer and the README badge. Liquid can't compare dates cleanly, so
 # the filtering lives here.
+#
+# Also records each country's club bounding box into
+# site.data["country_club_bounds"], so the home map can open already framed on
+# the clubs. Framing only after api/clubs.json arrives loaded a second set of
+# tiles and delayed the page's largest paint.
 
 module GameClub
   class CountryCounts < Jekyll::Generator
@@ -15,12 +20,25 @@ module GameClub
 
     def generate(site)
       counts = Hash.new(0)
+      bounds = {}
       site.collections["clubs"].docs.each do |doc|
         next unless doc.data["language"] == "en"
         code = doc.data["country"]
-        counts[code] += 1 if code
+        next unless code
+        counts[code] += 1
+        loc = doc.data["location"] || {}
+        lat = loc["lat"]
+        lng = loc["lng"]
+        next if lat.nil? || lng.nil?
+        b = bounds[code] ||= { "n" => 0, "south" => lat, "west" => lng, "north" => lat, "east" => lng }
+        b["n"] += 1
+        b["south"] = lat if lat < b["south"]
+        b["north"] = lat if lat > b["north"]
+        b["west"] = lng if lng < b["west"]
+        b["east"] = lng if lng > b["east"]
       end
       site.data["country_counts"] = counts
+      site.data["country_club_bounds"] = bounds
       Jekyll.logger.info "CountryCounts:", "tallied #{counts.values.sum} clubs across #{counts.size} countries"
 
       today = site.time.to_date

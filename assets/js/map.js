@@ -102,9 +102,19 @@
     });
   }
 
+  var pinIconCache = {};
+
+  function pinIconFor(club) {
+    var types = club.type || ["Board Games"];
+    var key = typeIcons[types[0]] ? types[0] : "Board Games";
+    if (!pinIconCache[key]) pinIconCache[key] = createPinIcon(getTypeColor(club), getTypeIcon(club));
+    return pinIconCache[key];
+  }
+
   var GameClubMap = {
     map: null,
     markers: null,
+    tiles: null,
     markerMap: {},
     userMarker: null,
 
@@ -113,30 +123,34 @@
       var center = profile.map_center || [53.8, -1.58];
       var zoom = profile.map_zoom || 9;
 
-      this.map = L.map("map", { worldCopyJump: true }).setView(center, zoom);
-
-      var tileUrl = "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png";
-      if (window.GameClubCartoKey) {
-        tileUrl += "?key=" + encodeURIComponent(window.GameClubCartoKey);
+      this.map = L.map("map", { worldCopyJump: true });
+      // Open on the same framing fitToBounds() gives the country's clubs once
+      // they load, so that later fit doesn't move the map and refetch tiles.
+      var b = window.GameClubClubBounds && window.GameClubClubBounds[profile.code];
+      if (b && b.n >= 3) {
+        this.map.fitBounds([[b.south, b.west], [b.north, b.east]], { padding: [30, 30] });
+      } else {
+        this.map.setView(center, zoom);
       }
-      L.tileLayer(tileUrl, {
+
+      // One tile host (preconnected in head.html) beats four: HTTP/2 multiplexes
+      // tiles over a single connection instead of opening one per subdomain.
+      // The URL template lives in home.html, which prefetches the first tiles.
+      this.tiles = L.tileLayer(window.GameClubTileUrl, {
         attribution:
           '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
         maxZoom: 19,
-        subdomains: "abcd",
+        crossOrigin: true
       }).addTo(this.map);
 
       this.markers = L.markerClusterGroup({
         maxClusterRadius: 40,
         spiderfyOnMaxZoom: true,
         showCoverageOnHover: false,
+        chunkedLoading: true,
       });
 
       this.map.addLayer(this.markers);
-
-      this.map.on("popupopen", function () {
-        if (window.lucide) lucide.createIcons();
-      });
 
       return this;
     },
@@ -164,68 +178,75 @@
 
     addClubs: function (clubs) {
       var self = this;
+      var layers = [];
       this.markers.clearLayers();
       this.markerMap = {};
 
       clubs.forEach(function (club) {
         if (!club.location.lat || !club.location.lng) return;
 
-        var isEvent = club._kind === "event";
+        var marker = L.marker([club.location.lat, club.location.lng], {
+          icon: pinIconFor(club),
+          title: club.name
+        }).bindPopup(function () { return self.popupHtml(club); });
 
-        var popupIcon = "";
-        if (club.image) {
-          var baseurl = window.GameClub ? window.GameClub.baseurl : "";
-          var imgSrc = club.image.indexOf("://") !== -1
-            ? self.escapeHtml(club.image)
-            : baseurl + "/assets/images/" + (isEvent ? "events" : "clubs") + "/" + encodeURIComponent(club.image);
-          popupIcon = '<div class="popup-icon-wrap"><img src="' + imgSrc + '" alt="" onload="window.GameClub.applyImgBg(this)"></div>';
-        } else if (!isEvent) {
-          popupIcon = initialsTile(club.name, "popup-icon-wrap popup-icon-initials");
-        } else {
-          popupIcon = '<div class="popup-icon-wrap popup-icon-placeholder">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-            getTypeIcon(club) + "</svg></div>";
-        }
-
-        var daysText;
-        if (isEvent) {
-          daysText = window.GameClubEvents && window.GameClubEvents.formatDateRange
-            ? window.GameClubEvents.formatDateRange(club.start_date, club.end_date, false)
-            : (club.end_date && club.end_date !== club.start_date
-                ? club.start_date + " - " + club.end_date
-                : club.start_date);
-        } else {
-          daysText = club.days.join(", ");
-          if (club.frequency && club.frequency !== "Weekly") {
-            daysText += " · " + club.frequency;
-          }
-        }
-        var daysLine = '<div class="popup-days"><i data-lucide="calendar"></i><span>' + self.escapeHtml(daysText) + '</span></div>';
-
-        var clubHref = window.GameClubApp && window.GameClubApp.localiseClubUrl
-          ? window.GameClubApp.localiseClubUrl(club.url)
-          : club.url;
-        var popupContent =
-          '<a class="popup-card" href="' + clubHref + '" data-club-country="' + self.escapeHtml(club.country || "") + '">' +
-          '<div class="popup-body">' +
-          popupIcon +
-          '<div class="popup-content">' +
-          '<div class="popup-name">' +
-          self.escapeHtml(club.name) +
-          "</div>" +
-          daysLine +
-          "</div>" +
-          "</div>" +
-          "</a>";
-
-        var pinIcon = createPinIcon(getTypeColor(club), getTypeIcon(club));
-        var marker = L.marker([club.location.lat, club.location.lng], { icon: pinIcon }).bindPopup(
-          popupContent
-        );
-
-        self.markers.addLayer(marker);
+        layers.push(marker);
         self.markerMap[club.slug] = marker;
       });
+
+      this.markers.addLayers(layers);
+    },
+
+    popupHtml: function (club) {
+      var self = this;
+      var isEvent = club._kind === "event";
+
+      var popupIcon = "";
+      if (club.image) {
+        var baseurl = window.GameClub ? window.GameClub.baseurl : "";
+        var imgSrc = club.image.indexOf("://") !== -1
+          ? self.escapeHtml(club.image)
+          : baseurl + "/assets/images/" + (isEvent ? "events" : "clubs") + "/" + encodeURIComponent(club.image);
+        popupIcon = '<div class="popup-icon-wrap"><img src="' + imgSrc + '" alt="" onload="window.GameClub.applyImgBg(this)"></div>';
+      } else if (!isEvent) {
+        popupIcon = initialsTile(club.name, "popup-icon-wrap popup-icon-initials");
+      } else {
+        popupIcon = '<div class="popup-icon-wrap popup-icon-placeholder">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+          getTypeIcon(club) + "</svg></div>";
+      }
+
+      var daysText;
+      if (isEvent) {
+        daysText = window.GameClubEvents && window.GameClubEvents.formatDateRange
+          ? window.GameClubEvents.formatDateRange(club.start_date, club.end_date, false)
+          : (club.end_date && club.end_date !== club.start_date
+              ? club.start_date + " - " + club.end_date
+              : club.start_date);
+      } else {
+        daysText = club.days.join(", ");
+        if (club.frequency && club.frequency !== "Weekly") {
+          daysText += " · " + club.frequency;
+        }
+      }
+      var daysLine = '<div class="popup-days">' + window.GameClubIcons.svg("calendar") + '<span>' + self.escapeHtml(daysText) + '</span></div>';
+
+      var clubHref = window.GameClubApp && window.GameClubApp.localiseClubUrl
+        ? window.GameClubApp.localiseClubUrl(club.url)
+        : club.url;
+      var popupContent =
+        '<a class="popup-card" href="' + clubHref + '" data-club-country="' + self.escapeHtml(club.country || "") + '">' +
+        '<div class="popup-body">' +
+        popupIcon +
+        '<div class="popup-content">' +
+        '<div class="popup-name">' +
+        self.escapeHtml(club.name) +
+        "</div>" +
+        daysLine +
+        "</div>" +
+        "</div>" +
+        "</a>";
+      return popupContent;
     },
 
     fitToMarkers: function () {
@@ -297,9 +318,8 @@
 
     escapeHtml: function (text) {
       if (!text) return "";
-      var div = document.createElement("div");
-      div.appendChild(document.createTextNode(text));
-      return div.innerHTML;
+      return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
     },
 
     invalidateSize: function () {

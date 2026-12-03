@@ -1,8 +1,14 @@
 ---
 ---
 
+@use "fonts";
 @use "variables";
 @use "base";
 @use "layout";
 @use "components";
 @use "events";
+// Leaflet's stylesheets came after main.css when they loaded from unpkg, so
+// they stay last here to keep the same cascade.
+@use "vendor/leaflet";
+@use "vendor/markercluster";
+@use "vendor/markercluster-default";

@@ -107,7 +107,10 @@
       defaultCountryCode: {{ country.code | jsonify }}
     };
     window.GameClubCartoKey = {{ site.carto_api_key | default: "" | jsonify }};
+    window.GameClubTileUrl = "https://a.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png" +
+      (window.GameClubCartoKey ? "?key=" + encodeURIComponent(window.GameClubCartoKey) : "");
     window.GameClubCountries = {{ site.data.countries | jsonify }};
+    window.GameClubClubBounds = {{ site.data.country_club_bounds | default: nil | jsonify }};
     window.GameClubI18n = {
       no_results:               {{ i18n.no_results[lang] | jsonify }},
       no_results_title:         {{ i18n.no_results_title[lang] | jsonify }},
@@ -159,19 +162,76 @@
       } catch (e) {}
     };
   </script>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-          crossorigin=""></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
-  <script src="{{ '/assets/js/country-selector.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="{{ '/assets/js/events.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="{{ '/assets/js/map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="{{ '/assets/js/search.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="{{ '/assets/js/location.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="{{ '/assets/js/drawer.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="{{ '/assets/js/app.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-  <script src="https://unpkg.com/lucide@0.293.0"></script>
-  <script>lucide.createIcons();</script>
+  <script>
+    // Start the map's first tiles from the document instead of after Leaflet
+    // and app.js have downloaded and run. Mirrors country-selector.js's
+    // resolveInitial() and the fitBounds() framing in map.js init(), so the
+    // tiles Leaflet then asks for come straight from the memory cache. A
+    // wrong guess (e.g. IP detection later moving the visitor) only wastes
+    // a few tile requests.
+    (function () {
+      try {
+        var cfg = window.GameClub, countries = window.GameClubCountries, allBounds = window.GameClubClubBounds;
+        var params = new URLSearchParams(location.search);
+        if (!allBounds || params.get("map") || params.get("lat")) return;
+        var known = function (c) {
+          c = (c || "").toUpperCase();
+          if (c === "UK") c = "GB";
+          for (var k in countries) if (countries[k] && countries[k].code === c) return c;
+          return null;
+        };
+        var code = known(params.get("country"));
+        if (!code && cfg.language === "en") code = known(localStorage.getItem("gameclub.country"));
+        var b = allBounds[code || cfg.defaultCountryCode];
+        var el = document.getElementById("map");
+        var w = el.clientWidth, h = el.clientHeight;
+        if (!b || b.n < 3 || !w || !h) return;
+
+        var project = function (lat, lng, z) {
+          var s = 256 * Math.pow(2, z);
+          var sin = Math.sin(Math.max(Math.min(lat, 85.0511287798), -85.0511287798) * Math.PI / 180);
+          return [s * (lng / 360 + 0.5), s * (0.5 - Math.log((1 + sin) / (1 - sin)) / (4 * Math.PI))];
+        };
+        // Leaflet's getBoundsZoom() with 30px padding and zoomSnap 1.
+        var nw = project(b.north, b.west, 0), se = project(b.south, b.east, 0);
+        var scale = Math.min((w - 60) / (se[0] - nw[0]), (h - 60) / (se[1] - nw[1]));
+        var zoom = Math.max(0, Math.floor(Math.round(Math.log(scale) / Math.LN2 * 100) / 100));
+        if (!isFinite(zoom)) return;
+        zoom = Math.min(zoom, 19);
+
+        var sw = project(b.south, b.west, zoom), ne = project(b.north, b.east, zoom);
+        var cx = Math.floor((sw[0] + ne[0]) / 2), cy = Math.floor((sw[1] + ne[1]) / 2);
+        var x0 = Math.floor((cx - w / 2) / 256), x1 = Math.ceil((cx + w / 2) / 256) - 1;
+        var y0 = Math.floor((cy - h / 2) / 256), y1 = Math.ceil((cy + h / 2) / 256) - 1;
+        var n = Math.pow(2, zoom);
+        if ((x1 - x0 + 1) * (y1 - y0 + 1) > 48) return;
+
+        var retina = (window.devicePixelRatio || 1) > 1 ? "@2x" : "";
+        var imgs = [];
+        for (var y = Math.max(y0, 0); y <= Math.min(y1, n - 1); y++) {
+          for (var x = x0; x <= x1; x++) {
+            var img = new Image();
+            img.crossOrigin = "";
+            img.fetchPriority = "high";
+            img.src = window.GameClubTileUrl.replace("{z}", zoom).replace("{x}", ((x % n) + n) % n)
+              .replace("{y}", y).replace("{r}", retina);
+            imgs.push(img);
+          }
+        }
+        window.GameClubTilePrefetch = imgs;
+      } catch (e) {}
+    })();
+  </script>
+  <script defer src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/vendor/leaflet/leaflet.markercluster.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/icons.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/country-selector.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/events.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/search.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/location.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/drawer.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="{{ '/assets/js/app.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script data-goatcounter="https://boardgameclubsuk.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>

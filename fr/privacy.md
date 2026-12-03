@@ -58,7 +58,7 @@ La carte utilise des tuiles de [CARTO](https://carto.com/) et des données d'[Op
 
 ### Polices et scripts embarqués
 
-Le site charge un petit nombre de ressources tierces directement depuis des CDN (Google Fonts pour la typographie, unpkg pour les bibliothèques de carte et d'icônes). Ton navigateur fait des requêtes HTTP standard vers ces services en chargeant la page.
+Les polices, la bibliothèque de carte et les icônes sont servies par le site lui-même : charger une page n'envoie donc aucune requête à un CDN de polices ou de scripts.
 
 ## Enfants
 

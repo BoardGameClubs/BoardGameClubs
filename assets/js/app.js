@@ -21,6 +21,8 @@
   // Set when a map viewport was restored from the URL: the next fit-to-country
   // in update() must not stomp the restored view.
   var suppressNextFit = false;
+  var CARD_BATCH = 40;
+  var cardObserver = null;
 
   function getActiveCountry() {
     if (window.GameClubCountry) return window.GameClubCountry.getActive();
@@ -56,15 +58,28 @@
     return fetch(baseurl + path).then(function (res) { return res.json(); });
   }
 
+  // The map's first tiles are the page's largest paint, and on a slow
+  // connection ~190KB of JSON downloading alongside them holds that paint
+  // back. Wait for them, but never more than a second.
+  function afterFirstTiles() {
+    return new Promise(function (resolve) {
+      map.tiles.once("load", resolve);
+      setTimeout(resolve, 1000);
+    });
+  }
+
   function init() {
     activeCountry = getActiveCountry();
     map = window.GameClubMap.init(activeCountry);
 
-    Promise.all([
-      fetchJson("/api/clubs.json"),
-      // A missing or broken events feed must never take the club map down.
-      fetchJson("/api/events.json").catch(function () { return []; })
-    ])
+    afterFirstTiles()
+      .then(function () {
+        return Promise.all([
+          fetchJson("/api/clubs.json"),
+          // A missing or broken events feed must never take the club map down.
+          fetchJson("/api/events.json").catch(function () { return []; })
+        ]);
+      })
       .then(function (results) {
         ALL_CLUBS = results[0];
         ALL_EVENTS = window.GameClubSearch.normaliseEvents(results[1]);
@@ -331,6 +346,10 @@
     if (!container) return;
 
     if (clubs.length === 0) {
+      if (cardObserver) {
+        cardObserver.disconnect();
+        cardObserver = null;
+      }
       var profileEmpty = getActiveCountry() || {};
       var countryEmpty = search.allClubs.length === 0;
       var title, hint, iconName;
@@ -368,81 +387,118 @@
 
     var profile = getActiveCountry() || {};
     var unitLabel = profile.unit_label || "mi";
+    var rendered = 0;
 
-    var html = clubs
-      .map(function (club) {
-        var distanceBadge = "";
-        if (club._distance !== undefined) {
-          distanceBadge =
-            '<span class="club-distance">' +
-            club._distance.toFixed(1) + " " + escapeHtml(unitLabel) +
-            "</span>";
-        }
-
-        var icon = "";
-        if (club.image) {
-          var imgSrc = club.image.indexOf("://") !== -1
-            ? escapeHtml(club.image)
-            : baseurl + "/assets/images/clubs/" + encodeURIComponent(club.image);
-          icon = '<div class="club-icon-wrap"><img src="' + imgSrc + '" alt="" loading="lazy" onload="window.GameClub.applyImgBg(this)"></div>';
-        } else {
-          icon = window.GameClubMap.initialsTile(club.name, "club-icon-wrap club-icon-initials");
-        }
-
-        var venue = club.location && club.location.name
-          ? '<div class="club-venue"><i data-lucide="map-pin"></i><span>' + escapeHtml(club.location.name) + "</span></div>"
-          : "";
-
-        var daysText = club.days.join(", ");
-        if (club.frequency && club.frequency !== "Weekly") {
-          daysText += " · " + club.frequency;
-        }
-        var daysLine = '<div class="club-days"><i data-lucide="calendar"></i><span>' + escapeHtml(daysText) + "</span></div>";
-
-        var meta = '<div class="club-card-meta">' + venue + daysLine + "</div>";
-
-        return (
-          '<a class="club-card" href="' +
-          escapeHtml(localiseClubUrl(club.url)) +
-          '" data-club-country="' + escapeHtml(club.country || "") + '">' +
-          '<div class="club-card-body">' +
-          icon +
-          '<div class="club-card-content">' +
-          '<div class="club-card-header">' +
-          '<div class="club-name">' +
-          escapeHtml(club.name) +
-          "</div>" +
-          distanceBadge +
-          "</div>" +
-          meta +
-          "</div>" +
-          "</div>" +
-          '<i data-lucide="chevron-right" class="club-card-chevron"></i>' +
-          "</a>"
-        );
-      })
-      .join("");
-
-    if (search.allClubs.length > 0) {
-      var countryKeyTail = "country_" + String(profile.code || "").toLowerCase();
-      var countryNameTail = i18n[countryKeyTail] || profile.code || "";
-      var tailTitle = (i18n.add_club_tail_title || "Know another club in %COUNTRY%?")
-                        .replace("%COUNTRY%", countryNameTail);
-      var tailHint = i18n.add_club_tail_hint || "Help grow the directory.";
-      var tailContributeUrl = baseurl + langPrefixForCurrentPage() + "/contribute/";
-
-      html +=
-        '<a class="club-card club-card-add" href="' + tailContributeUrl + '">' +
-          '<div class="club-card-add-icon"><i data-lucide="plus"></i></div>' +
-          '<div class="club-card-add-text">' +
-            '<div class="club-card-add-title">' + escapeHtml(tailTitle) + '</div>' +
-            '<div class="club-card-add-hint">' + escapeHtml(tailHint) + '</div>' +
-          '</div>' +
-        '</a>';
+    function nextBatch() {
+      var batch = clubs.slice(rendered, rendered + CARD_BATCH);
+      rendered += batch.length;
+      var html = batch.map(function (club) { return cardHtml(club, unitLabel); }).join("");
+      if (rendered >= clubs.length && search.allClubs.length > 0) html += addClubTailHtml(profile);
+      return html;
     }
 
+    if (cardObserver) {
+      cardObserver.disconnect();
+      cardObserver = null;
+    }
+
+    var html = nextBatch();
+    if (!("IntersectionObserver" in window)) {
+      while (rendered < clubs.length) html += nextBatch();
+    }
     container.innerHTML = html;
-    if (window.lucide) lucide.createIcons();
+    if (rendered >= clubs.length) return;
+
+    // Cards past the first batch render as the sentinel nears the bottom of
+    // the scrolling sidebar, which keeps the initial DOM small.
+    var sentinel = document.createElement("div");
+    sentinel.className = "club-list-sentinel";
+    sentinel.setAttribute("aria-hidden", "true");
+    container.appendChild(sentinel);
+    cardObserver = new IntersectionObserver(function (entries) {
+      if (!entries[entries.length - 1].isIntersecting) return;
+      sentinel.insertAdjacentHTML("beforebegin", nextBatch());
+      if (rendered >= clubs.length) {
+        cardObserver.disconnect();
+        cardObserver = null;
+        container.removeChild(sentinel);
+      } else {
+        // Re-observe so a sentinel still inside the margin fires again.
+        cardObserver.unobserve(sentinel);
+        cardObserver.observe(sentinel);
+      }
+    }, { root: document.getElementById("sidebar"), rootMargin: "800px 0px" });
+    cardObserver.observe(sentinel);
+  }
+
+  function cardHtml(club, unitLabel) {
+    var icons = window.GameClubIcons;
+    var distanceBadge = "";
+    if (club._distance !== undefined) {
+      distanceBadge =
+        '<span class="club-distance">' +
+        club._distance.toFixed(1) + " " + escapeHtml(unitLabel) +
+        "</span>";
+    }
+
+    var icon = "";
+    if (club.image) {
+      var imgSrc = club.image.indexOf("://") !== -1
+        ? escapeHtml(club.image)
+        : baseurl + "/assets/images/clubs/" + encodeURIComponent(club.image);
+      icon = '<div class="club-icon-wrap"><img src="' + imgSrc + '" alt="" loading="lazy" onload="window.GameClub.applyImgBg(this)"></div>';
+    } else {
+      icon = window.GameClubMap.initialsTile(club.name, "club-icon-wrap club-icon-initials");
+    }
+
+    var venue = club.location && club.location.name
+      ? '<div class="club-venue">' + icons.svg("map-pin") + "<span>" + escapeHtml(club.location.name) + "</span></div>"
+      : "";
+
+    var daysText = club.days.join(", ");
+    if (club.frequency && club.frequency !== "Weekly") {
+      daysText += " · " + club.frequency;
+    }
+    var daysLine = '<div class="club-days">' + icons.svg("calendar") + "<span>" + escapeHtml(daysText) + "</span></div>";
+
+    var meta = '<div class="club-card-meta">' + venue + daysLine + "</div>";
+
+    return (
+      '<a class="club-card" href="' +
+      escapeHtml(localiseClubUrl(club.url)) +
+      '" data-club-country="' + escapeHtml(club.country || "") + '">' +
+      '<div class="club-card-body">' +
+      icon +
+      '<div class="club-card-content">' +
+      '<div class="club-card-header">' +
+      '<div class="club-name">' +
+      escapeHtml(club.name) +
+      "</div>" +
+      distanceBadge +
+      "</div>" +
+      meta +
+      "</div>" +
+      "</div>" +
+      icons.svg("chevron-right", "club-card-chevron") +
+      "</a>"
+    );
+  }
+
+  function addClubTailHtml(profile) {
+    var countryKeyTail = "country_" + String(profile.code || "").toLowerCase();
+    var countryNameTail = i18n[countryKeyTail] || profile.code || "";
+    var tailTitle = (i18n.add_club_tail_title || "Know another club in %COUNTRY%?")
+                      .replace("%COUNTRY%", countryNameTail);
+    var tailHint = i18n.add_club_tail_hint || "Help grow the directory.";
+    var tailContributeUrl = baseurl + langPrefixForCurrentPage() + "/contribute/";
+
+    return '<a class="club-card club-card-add" href="' + tailContributeUrl + '">' +
+        '<div class="club-card-add-icon">' + window.GameClubIcons.svg("plus") + '</div>' +
+        '<div class="club-card-add-text">' +
+          '<div class="club-card-add-title">' + escapeHtml(tailTitle) + '</div>' +
+          '<div class="club-card-add-hint">' + escapeHtml(tailHint) + '</div>' +
+        '</div>' +
+      '</a>';
   }
 
   function updateResultCount(shown, total) {
@@ -629,9 +685,8 @@
 
   function escapeHtml(text) {
     if (!text) return "";
-    var div = document.createElement("div");
-    div.appendChild(document.createTextNode(text));
-    return div.innerHTML;
+    return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
   window.GameClubApp = { localiseClubUrl: localiseClubUrl };
