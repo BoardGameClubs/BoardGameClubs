@@ -11,7 +11,7 @@ location:
   lng: -0.8459907
 cost: "£2 (First Session Free)"
 age_restriction: ""
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/c/8/4/3/600_485811267.jpeg"
 website: ""
 meetup: "https://www.meetup.com/Aylesbury-Board-Games-Meetup-Group/"
 facebook: ""

@@ -10,8 +10,8 @@ location:
   address: "5 Brooke Close, Rushden NN10 9YE... Just behind Orbit Tyres"
   lat: 52.28827
   lng: -0.59984
-cost: "Free"
-image: ""
+cost: "£2.50 members, £3.50 non-members"
+image: "https://phoenixgaming.wordpress.com/wp-content/uploads/2007/08/phoenix.jpg"
 website: "https://phoenixgaming.wordpress.com/"
 facebook: "https://www.facebook.com/groups/phoneixgamingclub"
 discord: ""

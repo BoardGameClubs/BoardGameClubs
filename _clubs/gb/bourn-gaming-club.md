@@ -4,14 +4,14 @@ name: "Bourn Gaming Club"
 type: ["Wargames", "TCG", "RPG"]
 days: ["Wednesday"]
 time: "7:00pm"
-frequency: "Weekly"
+frequency: "Fortnightly"
 location:
   name: "Bourn Jubilee Recreation Ground Pavilion"
   address: "Bourn Jubilee Recreation Ground Pavilion, Cambridge, CB23 2SH"
   lat: 52.15001
   lng: 0.05799
-cost: "Free"
-image: ""
+cost: "£3"
+image: "https://bourngamingclub.wordpress.com/wp-content/uploads/2019/10/cropped-bgc_logo.png"
 website: "https://bourngamingclub.wordpress.com/"
 facebook: ""
 discord: ""

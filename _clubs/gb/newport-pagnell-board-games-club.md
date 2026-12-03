@@ -1,16 +1,16 @@
 ---
 country: "GB"
 name: "Newport Pagnell Board Games Club"
-days: ["Various"]
-time: "6:00pm - 6:30pm"
+days: ["Thursday"]
+time: "6:30pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "Ousebank House, 1 Ousebank Street"
   address: "Ousebank House, 1 Ousebank Street, Newport Pagnell, MK16 8AN"
   lat: 52.08771
   lng: -0.71993
-cost: "Free"
-image: ""
+cost: "£2.50 members, £3 non-members"
+image: "newport-pagnell-board-games-club.jpg"
 website: "https://www.newportpagnell-boardgames.org.uk"
 facebook: ""
 discord: ""

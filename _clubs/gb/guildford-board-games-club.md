@@ -2,15 +2,15 @@
 country: "GB"
 name: "Guildford Board Games Club"
 days: ["Tuesday", "Saturday"]
-time: "6:30pm - 7:00pm"
+time: "7:00pm - 10:00pm"
 frequency: "Weekly"
 location:
   name: "The Guildford Institute, Ward Street"
   address: "The Guildford Institute, Ward Street, Guildford, GU1 4LH"
   lat: 51.23741
   lng: -0.57214
-cost: "Free"
-image: ""
+cost: "£5 per session"
+image: "https://secure.meetupstatic.com/photos/event/a/a/9/d/clean_533923677.webp"
 website: ""
 facebook: ""
 discord: ""

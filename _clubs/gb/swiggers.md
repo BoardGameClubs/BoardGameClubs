@@ -2,7 +2,7 @@
 country: "GB"
 name: "Swiggers"
 days: ["Wednesday"]
-time: ""
+time: "6:00pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "The Shipwright's Arms, 88 Tooley Street"
@@ -10,7 +10,7 @@ location:
   lat: 51.5046
   lng: -0.08354
 cost: "Free"
-image: ""
+image: "https://pevans.co.uk/Swiggers/2025-07-09-1.jpg"
 website: "https://www.pevans.co.uk/Swiggers/index.html#Top"
 facebook: ""
 discord: ""

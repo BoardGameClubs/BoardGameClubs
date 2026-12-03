@@ -2,7 +2,7 @@
 country: "GB"
 name: "Rugby on Board"
 days: ["Tuesday"]
-time: "7:00pm - 10:00pm"
+time: "7:30pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "The Raglan Arms"

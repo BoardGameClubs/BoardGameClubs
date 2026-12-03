@@ -3,7 +3,7 @@ country: "GB"
 name: "Yatton Board Game Club"
 days: ["Various"]
 time: ""
-frequency: "Weekly"
+frequency: "Monthly"
 location:
   name: "The Market Inn"
   address: "The Market Inn, Yatton, BS49 4AL"

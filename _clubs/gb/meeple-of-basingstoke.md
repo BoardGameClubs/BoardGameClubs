@@ -9,9 +9,9 @@ location:
   address: "Christ Church Chineham, BASINGSTOKE, RG24 8LT"
   lat: 51.288433723559805
   lng: -1.0590755939483645
-cost: "Free"
-image: ""
-website: "http://boardgamers.wixsite.com/meepleofbasingstoke"
+cost: "£10"
+image: "https://linktr.ee/og/image/meepleofbasingstoke.jpg"
+website: "http://meepleofbasingstoke.com"
 facebook: "https://www.facebook.com/MeepleOfBasingstoke"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/4054"

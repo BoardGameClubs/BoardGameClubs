@@ -12,7 +12,7 @@ location:
   lng: -0.6644243
 cost: "£10"
 age_restriction: ""
-image: ""
+image: "https://www.tringwargamesclub.org/wp/wp-content/uploads/2022/01/TWC-Logo-1.png"
 website: "https://www.tringwargamesclub.org/"
 meetup: ""
 facebook: ""

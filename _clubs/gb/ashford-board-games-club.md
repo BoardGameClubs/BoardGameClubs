@@ -2,7 +2,7 @@
 country: "GB"
 name: "Ashford Board Games Club"
 days: ["Sunday"]
-time: "7:00pm - 10:50pm"
+time: "7:00pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "The Rose Inn, Faversham Road, Ashford"
@@ -10,7 +10,7 @@ location:
   lat: 51.171866260703446
   lng: 0.8847963809967042
 cost: "Free"
-image: ""
+image: "https://contrafusion.co.uk/images/FB-2.jpg"
 website: "https://contrafusion.co.uk/AshfordBoardGamesClub.html"
 facebook: "https://www.facebook.com/groups/31085029201/"
 discord: ""

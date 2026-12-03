@@ -2,15 +2,15 @@
 country: "GB"
 name: "Board in the Village"
 days: ["Wednesday"]
-time: ""
+time: "7:00pm"
 frequency: "Weekly"
 location:
-  name: "St. James' Church"
-  address: "Thornton Road, Thornton, Bradford"
+  name: "He Brews Cafe"
+  address: "He Brews Cafe, Thornton, Bradford, BD13 3AB"
   lat: 53.790852
   lng: -1.8413476
-cost: "Free"
-age_restriction: ""
+cost: "£1 per week (regulars)"
+age_restriction: "18+"
 website: "https://www.boardinthevillage.co.uk/"
 facebook: "https://www.facebook.com/BoardInTheVilllage"
 description: >-

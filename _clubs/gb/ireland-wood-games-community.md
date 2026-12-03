@@ -12,7 +12,7 @@ location:
   lng: -1.6038
 cost: "Free"
 age_restriction: "16+"
-website: ""
+website: "https://www.stpaulsirelandwood.org/getinvolved"
 facebook: "https://www.facebook.com/groups/242662616421670"
 description: >-
   Ireland Wood Games Community is a friendly and welcoming group for those that like to come together

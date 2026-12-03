@@ -2,7 +2,7 @@
 country: "GB"
 name: "Snowdonia Dragons"
 days: ["Thursday"]
-time: "6:00pm"
+time: "6:00pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "Split Willow"

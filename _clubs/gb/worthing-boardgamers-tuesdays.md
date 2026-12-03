@@ -9,7 +9,7 @@ location:
   address: "Unit 8, Montague Quarter, Worthing, BN11 1YJ"
   lat: 50.8110
   lng: -0.3713
-cost: "Free"
+cost: "£5 (includes a soft drink)"
 age_restriction: ""
 image: ""
 website: ""

@@ -4,14 +4,14 @@ name: "Hophack RPG Group"
 type: ["RPG"]
 days: ["Saturday"]
 time: "2:00pm - 6:00pm"
-frequency: "Weekly"
+frequency: "Monthly"
 location:
   name: "The Hopsun, Heathen House, triangle road"
   address: "The Hopsun, Heathen House, triangle road, Haywards heath, RH16 4HW"
   lat: 50.993788
   lng: -0.099690
 cost: "Free"
-image: ""
+image: "https://static.wixstatic.com/media/402916_e2cd259b179848b39a197f1db648c5d5~mv2.png/v1/fill/w_800,h_800,al_c/402916_e2cd259b179848b39a197f1db648c5d5~mv2.png"
 website: "https://Www.thehopsuntap.co.uk"
 facebook: ""
 discord: ""

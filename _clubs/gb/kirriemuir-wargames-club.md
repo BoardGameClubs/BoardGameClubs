@@ -11,7 +11,7 @@ location:
   lat: 56.67485850051497
   lng: -3.004972636699677
 cost: "Free"
-image: ""
+image: "https://www.kirriemuirwargames.co.uk/static/img/banner1.png"
 website: "https://www.kirriemuirwargames.co.uk/"
 facebook: "https://www.facebook.com/Kirriemuirwargames/"
 discord: ""

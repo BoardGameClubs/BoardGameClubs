@@ -9,7 +9,7 @@ location:
   address: "Shepherd's Lane, Bracknell, RG42 2DD"
   lat: 51.4235
   lng: -0.7545
-cost: "Free"
+cost: "£4 (first night free)"
 age_restriction: ""
 image: ""
 website: ""
@@ -22,4 +22,6 @@ description: >-
   thereafter. Weekly club nights are: Wednesday (19.00-23.00) mainly board games, Friday (19.00-23.00)
   mainly Magic the Gathering, Saturday (13.00-23.00) mainly RPGs, Sunday (19.00-23.00) mix of MtG,
   RPGs and board games.
+meetup: "https://www.meetup.com/warfield-board-gamers-meetup-group/"
+
 ---

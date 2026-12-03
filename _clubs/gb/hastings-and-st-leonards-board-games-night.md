@@ -2,14 +2,14 @@
 country: "GB"
 name: "Hastings and St Leonard's Board Games Night"
 days: ["Monday"]
-time: "6:30pm - late"
+time: "6:30pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "White Rock Hotel"
   address: "White Rock Road, Hastings, TN34 1JU"
   lat: 50.8538
   lng: 0.5730
-cost: ""
+cost: "Free"
 age_restriction: ""
 image: ""
 website: ""

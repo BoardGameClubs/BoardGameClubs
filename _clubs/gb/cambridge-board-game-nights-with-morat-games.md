@@ -1,16 +1,16 @@
 ---
 country: "GB"
 name: "Cambridge board game nights with Morat Games"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "6:00pm - 11:00pm"
 frequency: "Fortnightly"
 location:
-  name: "Brown's Field Community Centre"
-  address: "Brown's Field Community Centre, Cambridge, CB4 1RU"
+  name: "Akeman Community Centre"
+  address: "82 Akeman St, Arbury, Cambridge, CB4 3HG"
   lat: 52.22595
   lng: 0.14685
 cost: "£5"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/2/e/c/600_513240748.jpeg"
 website: "https://morat.co.uk/"
 facebook: ""
 discord: "https://discord.gg/YQ9Nfmj7mg"

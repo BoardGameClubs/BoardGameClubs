@@ -10,7 +10,7 @@ location:
   lat: 51.28487775403996
   lng: -0.7548685112457548
 cost: "Free"
-image: ""
+image: "https://farnborough.carrd.co/assets/images/card.jpg?v=e0efde68"
 website: "https://farnborough.carrd.co"
 meetup: "https://www.meetup.com/farnborough-board-games-club/"
 facebook: "https://www.facebook.com/groups/farnboroughboardgames/"

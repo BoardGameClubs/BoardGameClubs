@@ -10,7 +10,7 @@ location:
   lat: 52.63073
   lng: 1.29555
 cost: "Free"
-image: ""
+image: "norwich-board-gamers-nobog.jpg"
 website: "http://norwichboardgamers.blogspot.com/"
 facebook: "https://www.facebook.com/groups/nobog"
 discord: ""
@@ -22,4 +22,6 @@ description: >-
   7.30pm. There is no need to bring a game as the regulars will bring a selection of their own, though
   you're welcome to bring anything you'd like to play. We are an informal group and there is no
   admission or membership fee.
+instagram: "https://www.instagram.com/norwich_board_gamers/"
+
 ---

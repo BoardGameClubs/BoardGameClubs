@@ -10,7 +10,7 @@ location:
   lat: 51.73892
   lng: 0.46079
 cost: "Free"
-image: ""
+image: "https://cdn.evbuc.com/images/1052072233/261213973302/1/original.20250612-204455?w=940&auto=format,compress&q=75&sharp=10&rect=0,914,1066,533&s=a8b4a94d84597f0c175afa374d8cb946"
 website: ""
 facebook: ""
 discord: ""

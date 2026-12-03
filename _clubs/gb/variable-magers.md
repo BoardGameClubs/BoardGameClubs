@@ -6,7 +6,7 @@ time: "7:30pm"
 frequency: "Weekly"
 location:
   name: "Heaton Mersey Conservative Club, Heaton Mersey"
-  address: "Heaton Mersey Conservative Club, Heaton Mersey, Stockport, SK4 3BS"
+  address: "444 Didsbury Rd, Heaton Mersey, Stockport, SK4 3BS"
   lat: 53.41277418002949
   lng: -2.204368114471436
 cost: "£2.50"

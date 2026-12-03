@@ -2,14 +2,14 @@
 country: "GB"
 name: "Ely Games Day"
 days: ["Saturday"]
-time: ""
+time: "12:00pm - 6:00pm"
 frequency: "Monthly"
 location:
   name: "Queen Adelaide Village Hall"
   address: "Queen Adelaide Village Hall, Ely, CB7 4TZ"
   lat: 52.40866
   lng: 0.29612
-cost: "£10"
+cost: "£10 (first visit free)"
 image: ""
 website: "https://ely.gamesday.org.uk"
 facebook: "https://www.facebook.com/groups/102525896452910"

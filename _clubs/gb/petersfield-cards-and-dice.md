@@ -9,8 +9,8 @@ location:
   address: "Winton House, Petersfield, GU32 3JL"
   lat: 51.0039
   lng: -0.93558
-cost: "Free"
-image: ""
+cost: "£3"
+image: "https://secure.meetupstatic.com/photos/event/9/1/3/d/highres_433957181.jpeg"
 website: ""
 facebook: ""
 discord: ""

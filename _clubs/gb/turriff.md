@@ -3,10 +3,10 @@ country: "GB"
 name: "turriff"
 type: ["Board Games", "RPG"]
 days: ["Wednesday"]
-time: ""
+time: "6:30pm - 10:30pm"
 frequency: "Weekly"
 location:
-  name: "16 Deveron St"
+  name: "Royal Oak"
   address: "16 Deveron St, Turriff AB53 4BU"
   lat: 57.53881
   lng: -2.4677

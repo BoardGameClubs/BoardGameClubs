@@ -2,14 +2,14 @@
 country: "GB"
 name: "Games @ Julia's Tearooms"
 days: ["Tuesday"]
-time: "6:30pm - late"
+time: "6:00pm - late"
 frequency: "Monthly"
 location:
   name: "Julia's Tearooms"
   address: "16-18 High Street, Ely, CB7 4JU"
   lat: 52.3993719
   lng: 0.2635234
-cost: "£3"
+cost: "£2"
 age_restriction: ""
 image: ""
 website: ""

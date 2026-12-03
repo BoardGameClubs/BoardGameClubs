@@ -2,7 +2,7 @@
 country: "GB"
 name: "Eden Church Games Days"
 days: ["Saturday"]
-time: ""
+time: "10:00am - 4:00pm"
 frequency: "Monthly"
 location:
   name: "The Eden Centre"

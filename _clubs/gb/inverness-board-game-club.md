@@ -2,7 +2,7 @@
 country: "GB"
 name: "Inverness Board Game Club"
 type: ["Board Games"]
-days: ["Thursday", "Various"]
+days: ["Thursday"]
 time: "7:00pm"
 frequency: "Weekly"
 location:
@@ -12,7 +12,7 @@ location:
   lng: -4.2309147
 cost: "Free"
 age_restriction: ""
-image: ""
+image: "https://cdn.evbuc.com/images/1184847337/215640628459/1/original.20260518-135616?crop=focalpoint&fit=crop&w=940&auto=format,compress&q=75&sharp=10&fp-x=0.5&fp-y=0.5"
 website: ""
 meetup: ""
 facebook: "https://www.facebook.com/groups/1744644022768045"
