@@ -94,7 +94,6 @@ names follow the page language; the Liquid text is the English fallback.{% endco
   </div>
   {% endif %}
 
-  <h2 class="club-links-heading">{{ i18n.label_links[lang] }}</h2>
   <div class="club-links-box">
     <div class="club-links">
       {% if page.tickets and page.tickets != "" %}
@@ -148,10 +147,6 @@ names follow the page language; the Liquid text is the English fallback.{% endco
     <div class="detail-item">
       <dt><span class="detail-icon"><i data-lucide="map-pin"></i></span>{{ i18n.label_venue[lang] }}</dt>
       <dd>{{ page.location.name }}</dd>
-    </div>
-    <div class="detail-item">
-      <dt><span class="detail-icon"><i data-lucide="compass"></i></span>{{ i18n.label_address[lang] }}</dt>
-      <dd><a href="https://www.google.com/maps/dir/?api=1&destination={{ directions_dest }}" target="_blank" rel="noopener" class="club-address-link">{{ page.location.address }}</a></dd>
     </div>
   </dl>
 

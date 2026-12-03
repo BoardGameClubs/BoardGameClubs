@@ -697,13 +697,6 @@ label_venue:
   fr: "Lieu"
   es: "Local"
   pl: "Miejsce"
-label_address:
-  en: "Address"
-  de: "Adresse"
-  it: "Indirizzo"
-  fr: "Adresse"
-  es: "Dirección"
-  pl: "Adres"
 label_day:
   en: "Day"
   de: "Tag"
@@ -778,14 +771,6 @@ report_club:
   fr: "Signaler un problème"
   es: "Reportar un problema"
   pl: "Zgłoś problem"
-
-label_links:
-  en: "Links"
-  de: "Links"
-  it: "Link"
-  fr: "Liens"
-  es: "Enlaces"
-  pl: "Linki"
 
 label_details:
   en: "Details"

@@ -947,7 +947,7 @@
     font-size: 0.45em;
     font-weight: 400;
     line-height: 1.5;
-    color: $color-text-light;
+    color: $color-primary-light;
     margin-top: 0.2rem;
     letter-spacing: 0.01em;
     text-wrap: balance;
@@ -962,9 +962,9 @@
   }
 
   .club-address-link {
-    color: inherit;
+    color: $color-text;
     text-decoration: underline;
-    text-decoration-color: rgba($color-text-light, 0.4);
+    text-decoration-color: rgba($color-text-light, 0.6);
     text-underline-offset: 0.15em;
     transition: color 0.15s, text-decoration-color 0.15s;
 
@@ -1067,16 +1067,7 @@
 
   // A table of rows: icon + label on the left, value on the right.
   .detail-info {
-    margin: 0.75rem 0 0;
-    padding: 0 1.5rem;
-    background: $color-surface;
-    border: 1px solid $color-border;
-    border-radius: $border-radius;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-
-    @media (max-width: $bp-md - 1) {
-      padding: 0 1rem;
-    }
+    margin: 0.5rem 0 0;
 
     .detail-item {
       display: grid;
@@ -1176,23 +1167,7 @@
   }
 
   .club-links-box {
-    margin-top: 0.75rem;
-    padding: 1.25rem 1.5rem;
-    background: $color-surface;
-    border: 1px solid $color-border;
-    border-radius: $border-radius;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-
-    // Mobile: the link rows fill the card edge to edge, so no inner border.
-    @media (max-width: $bp-md - 1) {
-      padding: 0;
-      overflow: hidden;
-
-      .club-links {
-        border: none;
-        border-radius: 0;
-      }
-    }
+    margin-top: 1.75rem;
   }
 
   .club-links {
