@@ -10,8 +10,8 @@ location:
   lat: 49.90514100000001
   lng: 10.9052947
 cost: "Free"
-image: ""
-website: ""
+image: "https://katago-ev.de/assets/images/katago-logo.png"
+website: "https://katago-ev.de/"
 facebook: ""
 discord: ""
 bgg: ""

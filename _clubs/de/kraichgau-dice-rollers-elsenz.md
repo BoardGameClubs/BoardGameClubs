@@ -3,7 +3,7 @@ country: "DE"
 name: "Kraichgau Dice Rollers (Elsenz)"
 days: ["Saturday"]
 time: "13:00 - 22:00 Uhr"
-frequency: "Weekly"
+frequency: "Monthly"
 location:
   name: "Eppingen-Elsenz"
   address: "75031 Eppingen-Elsenz"

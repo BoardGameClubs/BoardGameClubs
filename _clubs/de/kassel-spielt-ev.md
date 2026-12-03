@@ -6,12 +6,12 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Kassel"
-  address: "An der Fulda 6, 34125 Kassel"
+  address: "An der Fuldabrücke 6, 34125 Kassel"
   lat: 51.2515107
   lng: 9.4918827
 cost: "Free"
-image: ""
-website: ""
+image: "http://Kassel-spielt.de/press/wp-content/uploads/2015/03/Kassel-spiel-transparent.png"
+website: "https://kassel-spielt.de/"
 facebook: ""
 discord: ""
 bgg: ""

@@ -16,5 +16,6 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Jeden Montag ab 20:00 Uhr in der Kaufbeurer Straße 21, 87437 Kempten
+  Wie gewohnt treffen wir uns jeden Montag um 20.00 Uhr im Café Zimmermann. Eine Anmeldung oder Vorkenntnisse sind nicht
+  nötig – kommt einfach vorbei.
 ---

@@ -2,7 +2,7 @@
 country: "DE"
 name: "Holzkirchner Brettspieltreff"
 days: ["Monday"]
-time: "18:30 Uhr"
+time: "18:30 - 21:00"
 frequency: "Weekly"
 location:
   name: "Holzkirchen"
@@ -11,7 +11,7 @@ location:
   lng: 11.6886436
 cost: ""
 image: ""
-website: "http://www.holzkirchner-brettspieltreff.de/"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

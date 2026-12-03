@@ -6,12 +6,12 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Pforzheim"
-  address: "75175 Pforzheim"
+  address: "Blumenstraße 16, 75172 Pforzheim"
   lat: 48.88593849999999
   lng: 8.7208104
 cost: ""
 image: ""
-website: "http://www.ludothek-pforzheim.de/n3842012/n.html"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

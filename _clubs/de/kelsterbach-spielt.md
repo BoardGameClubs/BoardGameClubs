@@ -11,7 +11,7 @@ location:
   lng: 8.5051082
 cost: "Free"
 image: ""
-website: ""
+website: "https://kelsterbach-spielt.de/"
 facebook: ""
 discord: ""
 bgg: ""
