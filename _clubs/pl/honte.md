@@ -7,16 +7,18 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Honte"
-  address: "Kopernika, Poznań"
+  address: "ul. Mikołaja Kopernika 4 lok. IIA, 61-880 Poznań"
   lat: 52.4026534
   lng: 16.932829
 cost: "Free"
 image: ""
-website: "http://honte.pl"
+website: "https://poznan.go.art.pl/"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1276"
 description: >-
-  Klub gry Go i innych gier planszowych w Poznaniu. Szczegóły aktualnych spotkań na stronie klubu.
+  Jesteśmy klubem, który zrzesza Poznaniaków grających w Go. Spotykamy się regularnie dla rozrywki oraz
+  doskonalenia swoich umiejętności gry. Jeżeli grasz w Go, dopiero poznałeś(aś) zasady albo nawet nic o niej nie
+  wiesz - zapraszamy - przyjdź do klubu.
 ---

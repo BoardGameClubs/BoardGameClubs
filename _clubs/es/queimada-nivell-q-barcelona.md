@@ -11,7 +11,7 @@ location:
   lat: 41.4094428
   lng: 2.1808765
 cost: "Free"
-image: ""
+image: "http://eldracdelqueimada.com/wp-content/uploads/2025/07/LOGO-QUEIMADA_X1.png"
 website: "http://www.eldracdelqueimada.com/"
 meetup: ""
 facebook: ""

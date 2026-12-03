@@ -2,15 +2,15 @@
 country: "ES"
 name: "Club Runa"
 type: ["Board Games"]
-days: ["Friday"]
-time: ""
+days: ["Tuesday", "Friday"]
+time: "from 16:30"
 frequency: "Weekly"
 location:
   name: "Albergue de San Fermín"
-  address: "Avenida de los Fueros, Madrid"
+  address: "Avenida de los Fueros 36, Madrid"
   lat: 40.3703304
   lng: -3.6907401
-cost: "Free"
+cost: "24 €/year (2 €/month + 3 € joining fee first year)"
 image: ""
 website: ""
 meetup: ""

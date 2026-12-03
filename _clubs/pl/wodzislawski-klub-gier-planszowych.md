@@ -2,7 +2,7 @@
 country: "PL"
 name: "Wodzisławski Klub Gier Planszowych"
 type: ["Board Games"]
-days: ["Various"]
+days: ["Friday"]
 time: ""
 frequency: "Weekly"
 location:
@@ -18,5 +18,6 @@ facebook: "https://www.facebook.com/wkgppl/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3040"
 description: >-
-  Klub gier planszowych pierwotnie działający przy WCK w Wodzisławiu Śląskim — obecnie spotykamy się w Radlinie. Aktualny harmonogram na Facebooku.
+  Teraz spotykamy się w każdy piątek OSP Radlinie… a także od czasu do czasu, głównie w soboty, w Domu Kultury w
+  Radlinie, w Zameczku w Czernicy oraz w Grajcarni w Jastrzębiu.
 ---

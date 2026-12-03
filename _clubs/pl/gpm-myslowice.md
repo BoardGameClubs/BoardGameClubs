@@ -2,8 +2,8 @@
 country: "PL"
 name: "GPM - Gry Planszowe Mysłowice"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Wednesday"]
+time: "17:30"
 frequency: "Weekly"
 location:
   name: "GPM Mysłowice"

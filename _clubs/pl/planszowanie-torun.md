@@ -11,7 +11,7 @@ location:
   lat: 53.0200682
   lng: 18.6176574
 cost: "Free"
-image: ""
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEip68X634PxqveaGE3FjtoXuEagd7soLSALDcQHmex7GvcLwM0JD2C_xp4R1tYFS0Ca96w78_5M90X447hzyZTx7ZVHhkInVspF5iKdEN4WZg_Rp6nXNGNinmcJnZXNM0wXTgyh5LoY2AY/s511/Projekt+bez+tytu%C5%82u.png"
 website: "http://planszowanie-torun.blogspot.com"
 meetup: ""
 facebook: ""

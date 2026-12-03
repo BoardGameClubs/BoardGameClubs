@@ -2,17 +2,17 @@
 country: "PL"
 name: "Gramajda"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Monday"]
+time: "18:00-24:00"
 frequency: "Weekly"
 location:
-  name: "Gramajda"
+  name: "klub Alibi"
   address: "Al. Niepodległości 8 (entrance from Taylora), Poznań"
   lat: 52.4049557
   lng: 16.9194814
 cost: "Free"
 image: ""
-website: ""
+website: "https://gramajda.pl/"
 meetup: ""
 facebook: ""
 discord: ""

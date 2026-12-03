@@ -11,10 +11,11 @@ location:
   lat: 41.1886424
   lng: -8.5922727
 cost: "Free"
-image: ""
+image: "https://boardgamersporto.com/logo.webp"
 website: "https://boardgamersporto.com"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/BoardgamersPorto"
+instagram: "https://www.instagram.com/boardgamersporto/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/922"
 description: |
