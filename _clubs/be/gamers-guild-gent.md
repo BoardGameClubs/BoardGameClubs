@@ -1,9 +1,9 @@
 ---
 country: "BE"
 name: "Gamers Guild Gent"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Wednesday", "Sunday"]
+time: "18:00 (Wednesday), 14:00 (Sunday)"
+frequency: "Twice weekly"
 location:
   name: "Gent"
   address: "Worlds' End Comics & Games Bar Ketelvest 51, 9000, Gent"
@@ -11,10 +11,12 @@ location:
   lng: 3.7232168
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/GamersGuildGent/?locale=nl_NL"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/GamersGuildGent/?locale=nl_NL"
 discord: ""
 bgg: ""
 description: >-
-  Gamers Guild Gent is a board game club in Gent, Belgium.
+  De Gamers' Guild Gent zijn een hechte groep enthousiaste wargamers, boardgamers, roleplay gamers, en
+  cardgamers, verenigd door hun gemeenschappelijke interesse in games, geschiedenis, en alternatieve
+  geschiedenissen. De club komt officieel wekelijks twee maal samen.
 ---

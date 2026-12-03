@@ -1,9 +1,9 @@
 ---
 country: "BE"
 name: "Goed Geluk Munkzwalm"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:00-24:00"
+frequency: "Monthly (3rd Friday, September-May)"
 location:
   name: "Zwalm"
   address: "Muziekcafe de Giraf Stationsstraat 2, Zwalm"
