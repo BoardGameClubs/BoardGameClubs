@@ -11,7 +11,7 @@ location:
   lng: 8.342926499999999
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.jugendarbeit-melle.de/portal/seiten/b-zehn-angebote-919001124-20301.html"
 facebook: ""
 discord: ""
 bgg: ""

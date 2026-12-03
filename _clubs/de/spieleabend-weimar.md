@@ -10,7 +10,7 @@ location:
   lat: 50.9936113
   lng: 11.3203362
 cost: ""
-image: ""
+image: "https://www.efg-weimar.de/images/images/dabei_sein/Spieleabend_web_Fig_840x210.jpg"
 website: "https://www.efg-weimar.de/index.php?option=com_content&view=article&id=132:spielerbend&catid=9:dabei-sein&Itemid=145"
 facebook: ""
 discord: ""

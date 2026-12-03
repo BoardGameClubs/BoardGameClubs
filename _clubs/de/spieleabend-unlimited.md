@@ -1,8 +1,8 @@
 ---
 country: "DE"
 name: "Spieleabend Unlimited"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "19:30"
 frequency: "Monthly"
 location:
   name: "Niebüll-Koogsreihe"
@@ -11,7 +11,7 @@ location:
   lng: 8.8255696
 cost: "Free"
 image: ""
-website: ""
+website: "https://ggnf.de/termine.html"
 facebook: ""
 discord: ""
 bgg: ""

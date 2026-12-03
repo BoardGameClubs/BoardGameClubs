@@ -11,7 +11,7 @@ location:
   lng: 9.5838138
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.alt-garbsen.de/"
 facebook: ""
 discord: ""
 bgg: ""

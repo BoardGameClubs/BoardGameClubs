@@ -2,7 +2,7 @@
 country: "DE"
 name: "Spielen bei Luther"
 days: ["Various"]
-time: ""
+time: "Fridays 18:30-24:00, mostly one Friday per month, summer break Jul/Aug"
 frequency: "Monthly"
 location:
   name: "Martin-Luther-Haus"
@@ -11,7 +11,7 @@ location:
   lng: 8.73556
 cost: "Free"
 image: ""
-website: ""
+website: "https://spielen-bei-luther.jimdofree.com/"
 facebook: ""
 discord: ""
 bgg: ""

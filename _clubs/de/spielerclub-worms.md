@@ -9,10 +9,10 @@ location:
   address: "67547 Worms"
   lat: 49.6290294
   lng: 8.3703118
-cost: ""
+cost: "EUR 5 per evening, children EUR 2.50"
 image: ""
 website: "https://www.facebook.com/SpielerclubWorms/"
-facebook: ""
+facebook: "https://www.facebook.com/SpielerclubWorms/"
 discord: ""
 bgg: ""
 description: >-

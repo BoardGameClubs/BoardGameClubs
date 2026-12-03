@@ -9,9 +9,9 @@ location:
   address: "Seewiesen, 94486 Osterhofen"
   lat: 48.6999722
   lng: 13.0190205
-cost: "Free"
-image: ""
-website: ""
+cost: "EUR 1 contribution for non-members"
+image: "https://www.spiel-verein.de/wp-content/uploads/2024/05/spielvereint-osterhofen-ev-logo-4c_mit-rand2.jpg"
+website: "https://www.spiel-verein.de/"
 facebook: ""
 discord: ""
 bgg: ""

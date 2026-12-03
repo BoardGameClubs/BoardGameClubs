@@ -11,7 +11,7 @@ location:
   lng: 12.6038686
 cost: "Free"
 image: ""
-website: ""
+website: "https://spielraum-waldenburg.de/"
 facebook: ""
 discord: ""
 bgg: ""
