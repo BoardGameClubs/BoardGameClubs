@@ -12,7 +12,7 @@ location:
   lng: -9.1393366
 cost: "Free"
 image: ""
-website: "http://www.grupoblisboa.com"
+website: ""
 meetup: ""
 facebook: ""
 discord: ""

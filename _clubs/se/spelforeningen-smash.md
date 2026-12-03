@@ -2,21 +2,22 @@
 country: "SE"
 name: "Spelföreningen SMASH"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "18:00-21:45"
 frequency: "Weekly"
 location:
-  name: "Södertörns Högskola"
-  address: "Södertörns Högskola, Huddinge"
-  lat: 59.2193685
-  lng: 17.9434032
-cost: "Free"
+  name: "Folkes (Folkets Hus Huddinge)"
+  address: "Folkes (Folkets Hus Huddinge), Sjödalstorget 1, 141 47 Huddinge"
+  lat: 59.23539
+  lng: 17.98129
+cost: "Free to attend; optional membership 100 kr/year individual / 250 kr/year household"
 image: ""
-website: ""
+website: "https://linktr.ee/SpelforeningenSMASH"
 meetup: ""
 facebook: "https://www.facebook.com/SpelforeningenSMASH"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1695"
 description: >-
-  SMASH är en spelförening som startades av en grupp spelglada studenter vid Södertörns Högskola. Vi arrangerar regelbundna spelhäng vid Södertörns Högskola där alla som är intresserade är varmt välkomna att delta. Besök gärna vår facebook-sida för info om spelträffar och annat.
+  SMASH är en brädspelsförening med säte i centrala Huddinge. Hos oss är alla välkomna, såväl nybörjare som
+  brädspelsrävar och sprudlande entusiaster som söker någonstans att spela.
 ---

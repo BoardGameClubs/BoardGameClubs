@@ -6,13 +6,13 @@ days: ["Friday", "Saturday"]
 time: "Fridays 21:30, first Saturday of the month 15:00"
 frequency: "Weekly"
 location:
-  name: "Escola Básica de Marvila"
-  address: "Rua Caminho das Barrutes, Marvila, 2410-192 Leiria"
-  lat: 39.6937055
-  lng: -8.8047644
+  name: "Bairro dos Anjos"
+  address: "Parque do Avião, Leiria"
+  lat: 39.74514
+  lng: -8.80438
 cost: "Free"
 image: ""
-website: ""
+website: "https://www.asteriscos.org"
 meetup: ""
 facebook: "https://www.facebook.com/groups/boardgamersleiria/"
 discord: ""
