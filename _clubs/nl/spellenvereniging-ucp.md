@@ -1,20 +1,21 @@
 ---
 country: "NL"
 name: "Spellenvereniging UCP"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "19:30 - 01:00"
 frequency: "Weekly"
 location:
   name: "Leeuwarden"
-  address: "Buurthuis Rengerspark Singelstraat 22, 8917 BK, Leeuwarden"
+  address: "Kurioskerk, Julianalaan 38, 8932 AA Leeuwarden"
   lat: 53.2085206
   lng: 5.79187
-cost: "Free"
-image: ""
+cost: "First 3 evenings free, then €3.50 per visit or €40/year membership (€25 youth to 16)"
+image: "https://www.ucpleeuwarden.nl/wp-content/themes/ucp-leeuwarden/assets/img/UCP_logo%20zwart%20transparant.png"
 website: "https://www.ucpleeuwarden.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Spellenvereniging UCP is a board game club in Leeuwarden, the Netherlands.
+  UCP is dé spellenvereniging van Friesland waar iedere vrijdagavond bord- en kaartspellen en
+  miniature wargaming worden gespeeld.
 ---

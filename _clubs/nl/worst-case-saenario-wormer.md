@@ -1,7 +1,7 @@
 ---
 country: "NL"
 name: "Worst Case Saenario, Wormer"
-days: ["Various"]
+days: ["Friday"]
 time: ""
 frequency: "Weekly"
 location:
@@ -11,10 +11,11 @@ location:
   lng: 4.8019605
 cost: "Free"
 image: ""
-website: "https://warhammerveer.proboards.com"
+website: "https://wcszaanstreek.jimdofree.com/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Worst Case Saenario, Wormer is a board game club in Wormer, the Netherlands.
+  Now it is purely a board game club where new games and golden oldies are played every Friday
+  evening.
 ---

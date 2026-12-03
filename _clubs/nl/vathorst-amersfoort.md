@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "Vathorst Amersfoort"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Wednesday"]
+time: "19:30 - 22:30"
+frequency: "Fortnightly"
 location:
   name: "Amersfoort"
   address: "Oceaan 12, 3825 WC, Amersfoort"
@@ -15,6 +15,9 @@ website: "https://www.facebook.com/spellenclubvathorst"
 facebook: ""
 discord: ""
 bgg: ""
+instagram: "https://www.instagram.com/spellenclub_vathorst/"
 description: >-
-  Vathorst Amersfoort is a board game club in Amersfoort, the Netherlands.
+  A friendly games night in De Bron, Amersfoort, every 2nd and 4th Wednesday of the month,
+  19:30-22:30. Board and card games are provided (Koning Bordspel plus the club's own collection);
+  bring your own game too. Coffee and tea are free.
 ---

@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "The Settlers Lelystad"
-days: ["Various"]
+days: ["Friday"]
 time: ""
-frequency: "Weekly"
+frequency: "Fortnightly"
 location:
   name: "Lelystad"
   address: "IJsclub Lelystad Toeloop 17, 8223 PB, Lelystad"

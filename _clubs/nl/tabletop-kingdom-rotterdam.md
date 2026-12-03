@@ -10,11 +10,12 @@ location:
   lat: 51.9247845
   lng: 4.473738
 cost: "Free"
-image: ""
-website: "http://tabletopkingdom.nl/de-winkel/"
+image: "https://tabletopkingdom.nl/logo.jpg"
+website: "https://tabletopkingdom.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Tabletop Kingdom Rotterdam is a board game club in Rotterdam, the Netherlands.
+  Tabletop Kingdom is a games shop selling board games, TCGs and miniature games, and organising many
+  events in its shops.
 ---

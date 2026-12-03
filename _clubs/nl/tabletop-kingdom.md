@@ -10,11 +10,12 @@ location:
   lat: 52.3789462
   lng: 4.6338374
 cost: "Free"
-image: ""
+image: "https://tabletopkingdom.nl/logo.jpg"
 website: "https://tabletopkingdom.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Tabletop Kingdom Haarlem is a board game club in Haarlem, the Netherlands.
+  Tabletop Kingdom is a games shop selling board games, TCGs and miniature games, and organising many
+  events in its shops.
 ---

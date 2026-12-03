@@ -11,7 +11,7 @@ location:
   lng: 4.2897869
 cost: "Free"
 image: ""
-website: "https://www.bordspelwereld.nl"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "Zomerlust Tilburg"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Monday"]
+time: "19:30"
+frequency: "Monthly"
 location:
   name: "Tilburg"
   address: "Café Zomerlust Oisterwijksebaan 15, 5018 TG, Tilburg"
@@ -11,10 +11,11 @@ location:
   lng: 5.1103272
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/events/1077181856574209/1077181859907542/?acontext=%7B%22event_action_history%22%3A[%7B%22surface%22%3A%22page%22%7D]%7D"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Zomerlust Tilburg is a board game club in Tilburg, the Netherlands.
+  Elke eerste maandag van de maand organiseren spelhelden Cor Jacobs en van de Wielen bij hun stamcafé
+  Zomerlust aan de Oisterwijksebaan al 10 jaar een gezellige drukke spellenavond.
 ---

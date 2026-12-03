@@ -10,11 +10,13 @@ location:
   lat: 52.6314224
   lng: 4.7420873
 cost: "Free"
-image: ""
-website: "https://www.facebook.com/despellentorenalkmaar"
-facebook: ""
+image: "https://irp-cdn.multiscreensite.com/721ecbbe/dms3rep/multi/Spellentoren-382x386.gif"
+website: "https://www.despellentoren.nl/"
+facebook: "https://www.facebook.com/despellentorenalkmaar"
 discord: ""
 bgg: ""
 description: >-
-  Spellentoren Alkmaar is a board game club in Alkmaar, the Netherlands.
+  De Spellentoren is Alkmaar's board game shop, with weekly events, tournaments and play sessions, a
+  boardgame room (€5 entry) to try games before buying, and a monthly Spellencafé on the third Friday
+  of the month.
 ---

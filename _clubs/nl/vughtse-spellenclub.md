@@ -3,7 +3,7 @@ country: "NL"
 name: "Vughtse Spellenclub"
 type: ["Board Games"]
 days: ["Tuesday"]
-time: ""
+time: "19:30 - 23:00"
 frequency: "Fortnightly"
 location:
   name: "Vughtse Spellenclub"
@@ -11,11 +11,12 @@ location:
   lat: 51.6453101
   lng: 5.2840723
 cost: "Free"
-image: ""
+image: "https://vughtsespellenclub.nl/wp-content/uploads/2025/06/cropped-Zeszijdige-dobbelsteen-met-letters-_VS.png"
 website: "https://www.vughtsespellenclub.nl"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Vughtse Spellenclub is a board game club in Vught, the Netherlands.
+  The Vughtse Spellenclub meets two to three times a month on Tuesday evenings in Vught to play board
+  games. Everyone is welcome; just drop in, no sign-up needed.
 ---
