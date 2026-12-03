@@ -115,10 +115,12 @@
     map: null,
     markers: null,
     tiles: null,
+    firstTiles: null,
     markerMap: {},
     userMarker: null,
 
     init: function (countryProfile) {
+      if (this.map) return this;
       var profile = countryProfile || (window.GameClubCountry && window.GameClubCountry.getActive()) || {};
       var center = profile.map_center || [53.8, -1.58];
       var zoom = profile.map_zoom || 9;
@@ -142,6 +144,14 @@
         maxZoom: 19,
         crossOrigin: true
       }).addTo(this.map);
+
+      // Resolves once the first view's tiles have loaded (or after a second).
+      // Recorded here because they can finish before app.js runs.
+      var tiles = this.tiles;
+      this.firstTiles = new Promise(function (resolve) {
+        tiles.once("load", resolve);
+        setTimeout(resolve, 1000);
+      });
 
       this.markers = L.markerClusterGroup({
         maxClusterRadius: 40,
@@ -330,6 +340,12 @@
   };
 
   window.GameClubMap = GameClubMap;
+
+  // Start the map as soon as Leaflet and the active country are known
+  // (home.html loads this right after them) instead of after every deferred
+  // script: one slow script download must not hold back the map's first
+  // paint. app.js's init() call then reuses this instance.
+  if (document.getElementById("map") && window.L) GameClubMap.init();
   window.GameClubMap.createPinIcon = createPinIcon;
   window.GameClubMap.typeColors = typeColors;
   window.GameClubMap.typeIcons = typeIcons;

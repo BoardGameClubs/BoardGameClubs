@@ -58,21 +58,14 @@
     return fetch(baseurl + path).then(function (res) { return res.json(); });
   }
 
-  // The map's first tiles are the page's largest paint, and on a slow
-  // connection ~190KB of JSON downloading alongside them holds that paint
-  // back. Wait for them, but never more than a second.
-  function afterFirstTiles() {
-    return new Promise(function (resolve) {
-      map.tiles.once("load", resolve);
-      setTimeout(resolve, 1000);
-    });
-  }
-
   function init() {
     activeCountry = getActiveCountry();
     map = window.GameClubMap.init(activeCountry);
 
-    afterFirstTiles()
+    // The map's first tiles are the page's largest paint, and on a slow
+    // connection ~190KB of JSON downloading alongside them holds that paint
+    // back, so the fetch waits for them (map.js caps the wait at a second).
+    map.firstTiles
       .then(function () {
         return Promise.all([
           fetchJson("/api/clubs.json"),
