@@ -11,8 +11,8 @@ location:
   lng: 3.6081419
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/groups/SpellenhoekZeeland/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/groups/SpellenhoekZeeland/"
 discord: ""
 bgg: ""
 description: >-

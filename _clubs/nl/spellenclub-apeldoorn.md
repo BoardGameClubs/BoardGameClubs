@@ -11,8 +11,8 @@ location:
   lng: 5.9681839
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/spellenclubapeldoorn"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/spellenclubapeldoorn"
 discord: ""
 bgg: ""
 description: >-
