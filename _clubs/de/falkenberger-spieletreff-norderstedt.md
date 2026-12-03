@@ -10,7 +10,7 @@ location:
   lat: 53.7054611
   lng: 10.0085361
 cost: ""
-image: ""
+image: "https://www.kirche-harksheide.de/images/Spieletreff/NorderstedtSpielt2026/2026_Plakat_SpielefestRev1-web.jpg"
 website: "https://www.kirche-harksheide.de/gemeindeleben/spieletreff"
 facebook: ""
 discord: ""

@@ -10,9 +10,9 @@ location:
   lat: 50.1972561
   lng: 10.9667084
 cost: ""
-image: ""
+image: "https://fis-ev.de/wp-content/uploads/2026/09/19-09-26_Stadt-Land-spielt_16-1024x682.jpg"
 website: "https://www.fis-ev.de/"
-facebook: ""
+facebook: "https://www.facebook.com/coburgspielt"
 discord: ""
 bgg: ""
 description: >-

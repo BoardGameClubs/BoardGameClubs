@@ -2,7 +2,7 @@
 country: "DE"
 name: "Hameln Spielt!"
 days: ["Tuesday"]
-time: "ab 19:00 Uhr"
+time: "19:00 - 23:00"
 frequency: "Weekly"
 location:
   name: "Lasertag Hameln"
@@ -10,7 +10,7 @@ location:
   lat: 52.0903623
   lng: 9.3516655
 cost: ""
-image: ""
+image: "https://lasertag-hameln.de/wp-content/uploads/Hameln-Spielt-01-e1519673374201-768x433.jpeg"
 website: "https://lasertag-hameln.de/hameln-spielt/"
 facebook: ""
 discord: ""

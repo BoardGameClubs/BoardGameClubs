@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "http://www.harzgamer.de/"
-facebook: ""
+facebook: "https://www.facebook.com/harzgamerev"
 discord: ""
 bgg: ""
 description: >-

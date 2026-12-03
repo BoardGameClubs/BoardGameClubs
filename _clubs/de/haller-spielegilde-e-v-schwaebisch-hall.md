@@ -12,7 +12,7 @@ location:
 cost: ""
 image: ""
 website: "https://www.hallerspielegilde.de/"
-facebook: ""
+facebook: "https://www.facebook.com/haller.spielegilde"
 discord: ""
 bgg: ""
 description: >-

@@ -11,8 +11,8 @@ location:
   lng: 11.6949987
 cost: ""
 image: ""
-website: "https://www.facebook.com/FreisingerSpieletreff/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/FreisingerSpieletreff/"
 discord: ""
 bgg: ""
 description: >-
