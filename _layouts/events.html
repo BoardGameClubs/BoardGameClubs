@@ -20,11 +20,13 @@ prepositions vary per country and language ("the United States").{% endcomment %
 
   {{ content }}
 
+  {% comment %}The placeholder sits above the calendar, which takes its place,
+  so the arriving content doesn't push a visible element down the page.{% endcomment %}
+  <p class="events-loading" id="events-loading">{{ i18n.events_loading[lang] }}</p>
+
   <section id="events-calendar" class="events-cal" aria-label="{{ i18n.events_cal_label[lang] | escape }}" hidden></section>
 
-  <div id="events-list" class="events-list" aria-live="polite">
-    <p class="events-loading">{{ i18n.events_loading[lang] }}</p>
-  </div>
+  <div id="events-list" class="events-list" aria-live="polite"></div>
 </div>
 
 <script>

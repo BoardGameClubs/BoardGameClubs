@@ -455,6 +455,11 @@
     if (window.lucide) lucide.createIcons();
   }
 
+  function removeLoading() {
+    var el = document.getElementById("events-loading");
+    if (el && el.parentNode) el.parentNode.removeChild(el);
+  }
+
   function initCalendar() {
     var container = document.getElementById("events-list");
     if (!container) return;
@@ -474,6 +479,7 @@
       .then(function (res) { return res.json(); })
       .then(function (events) {
         ALL_EVENTS = events || [];
+        removeLoading();
         render(getActiveCode());
         if (window.GameClubCountry && window.GameClubCountry.onChange) {
           window.GameClubCountry.onChange(function (profile) {
@@ -486,6 +492,7 @@
       })
       .catch(function (err) {
         console.error("Failed to load events:", err);
+        removeLoading();
         container.innerHTML = renderEmpty(getActiveCode());
         if (window.lucide) lucide.createIcons();
       });

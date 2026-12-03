@@ -4,7 +4,8 @@
 {% assign default_country_key = page.default_country | default: "GB" | downcase %}
 {% assign country = site.data.countries[default_country_key] %}
 {% assign i18n = site.data.i18n %}
-{% assign clubs_in_country = site.clubs | where: "country", country.code %}
+{% comment %}site.clubs also holds every club's five language clones; keep only this page's language so the no-JS list has one card per club, linking to the right URL.{% endcomment %}
+{% assign clubs_in_country = site.clubs | where: "country", country.code | where: "language", lang %}
 {% case lang %}
   {% when "de" %}{% assign html_lang = "de-DE" %}{% assign brand_home = "/de/" %}
   {% when "it" %}{% assign html_lang = "it-IT" %}{% assign brand_home = "/it/" %}

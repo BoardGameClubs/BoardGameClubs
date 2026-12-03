@@ -145,11 +145,14 @@
         crossOrigin: true
       }).addTo(this.map);
 
-      // Resolves once the first view's tiles have loaded (or after a second).
-      // Recorded here because they can finish before app.js runs.
+      // Resolves once the first view's tiles have loaded and been painted (or
+      // after a second). Recorded here because they can finish before app.js
+      // runs. The two frames let the tiles paint before anything else starts.
       var tiles = this.tiles;
       this.firstTiles = new Promise(function (resolve) {
-        tiles.once("load", resolve);
+        tiles.once("load", function () {
+          requestAnimationFrame(function () { requestAnimationFrame(resolve); });
+        });
         setTimeout(resolve, 1000);
       });
 

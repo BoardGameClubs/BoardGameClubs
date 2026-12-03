@@ -869,7 +869,6 @@ body:has(.home-layout) {
   max-width: 720px;
   margin: 0 auto;
   padding: 2.5rem 1rem;
-  animation: fadeSlideIn 0.5s ease both;
 
   @media (max-width: $bp-md - 1) {
     padding-top: 1.5rem;
