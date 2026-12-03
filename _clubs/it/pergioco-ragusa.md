@@ -2,17 +2,18 @@
 country: "IT"
 name: "peRGioco"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Sunday"]
+time: "17:00-23:00"
 frequency: "Weekly"
 location:
   name: "peRGioco"
-  address: "Ragusa"
-  lat: 36.9239306
-  lng: 14.7198951
+  address: "Via Zama 103 - Presso Il Girasole, Ragusa"
+  lat: 36.91192
+  lng: 14.72328
 cost: "Free"
 image: ""
 website: ""
+instagram: "https://www.instagram.com/pergiocoets"
 meetup: ""
 facebook: "https://www.facebook.com/groups/2034075990154731/"
 discord: ""

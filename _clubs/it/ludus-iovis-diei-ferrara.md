@@ -2,21 +2,24 @@
 country: "IT"
 name: "Ludus Iovis Diei"
 type: ["Board Games"]
-days: ["Monday", "Thursday"]
-time: "Evenings"
+days: ["Wednesday", "Thursday", "Friday"]
+time: "21:00-01:00"
 frequency: "Weekly"
 location:
   name: "Ludus Iovis Diei"
-  address: "Via Bentivoglio 215, 44100 Ferrara"
-  lat: 44.8603843
-  lng: 11.6079704
+  address: "Via Giuseppe Bongiovanni 42, 44122 Ferrara"
+  lat: 44.84905
+  lng: 11.59705
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.ludusfe.it/files/logoAPS-1.png"
+website: "https://www.ludusfe.it/"
+instagram: "https://www.instagram.com/ludus_fe"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/ludusFE"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/948"
 description: >-
-  Associazione ludica senza scopo di lucro nata a Ferrara nel 2007 dal desiderio di promuovere il "gioco intelligente" in ogni sua forma. Le attività principali del club sono giochi da tavolo, di ruolo, di carte e di miniature. Ci trovate nella nostra sede in Via Bentivoglio 215 a Ferrara ogni lunedì e giovedì sera.
+  Il Ludus è un club dedicato ai giochi da tavolo e di ruolo. Presso la nostra sede troverete una collezione di
+  oltre mille boardgame e decine di manuali, in un luogo interamente dedicato ai giocatori! (Source:
+  https://www.ludusfe.it/)
 ---
