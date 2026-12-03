@@ -10,9 +10,7 @@
 {% endcase %}
 <header class="site-header">
   <div class="header-inner">
-    <a href="{{ brand_home | relative_url }}" class="site-brand">
-      <img src="{{ '/assets/logo.svg' | relative_url }}" alt="BoardGameClubs.org" class="site-logo" width="238" height="30">
-    </a>
+    {% include site-brand.html lang=lang home=brand_home %}
     {% include nav-links.html lang=lang %}
   </div>
 </header>

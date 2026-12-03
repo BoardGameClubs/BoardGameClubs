@@ -1,0 +1,11 @@
+{% assign i18n = site.data.i18n %}
+{% assign canonical_clubs = site.clubs | where: "language", "en" %}
+{% assign club_count = canonical_clubs | size %}
+{% assign event_count = site.data.event_count | default: 0 %}
+{% assign events_home = include.home | append: "events/" %}
+<div class="site-brand-wrap">
+  <a href="{{ include.home | relative_url }}" class="site-brand">
+    <img src="{{ '/assets/logo.svg' | relative_url }}" alt="BoardGameClubs.org" class="site-logo" width="238" height="30">
+  </a>
+  <p class="site-stats"><a href="{{ include.home | relative_url }}">{{ i18n.stats_club_count[include.lang] | replace: "%COUNT%", club_count }}</a> &middot; <a href="{{ events_home | relative_url }}">{{ i18n.stats_event_count[include.lang] | replace: "%COUNT%", event_count }}</a></p>
+</div>

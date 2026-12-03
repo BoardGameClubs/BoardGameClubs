@@ -315,7 +315,7 @@ footer_language:
   es: "Idioma:"
   pl: "Język:"
 
-footer_club_count:
+stats_club_count:
   en: "%COUNT% clubs listed"
   de: "%COUNT% Clubs gelistet"
   it: "%COUNT% club elencati"
@@ -323,7 +323,7 @@ footer_club_count:
   es: "%COUNT% clubes listados"
   pl: "%COUNT% klubów na liście"
 
-footer_event_count:
+stats_event_count:
   en: "%COUNT% upcoming events"
   de: "%COUNT% kommende Events"
   it: "%COUNT% eventi in programma"
