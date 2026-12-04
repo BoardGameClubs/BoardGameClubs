@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "De Bonte Spellenavond Enkhuizen"
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "19:30"
 frequency: "Weekly"
 location:
   name: "Enkhuizen"
@@ -11,8 +11,8 @@ location:
   lng: 5.2883695
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/groups/1774773242736286"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/groups/1774773242736286"
 discord: ""
 bgg: ""
 description: >-

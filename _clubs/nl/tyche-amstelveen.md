@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "Tyche Amstelveen"
-days: ["Various"]
-time: ""
+days: ["Monday"]
+time: "19:00 - 22:45"
 frequency: "Weekly"
 location:
   name: "Amstelveen"
@@ -16,5 +16,6 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Tyche Amstelveen is a board game club in Amstelveen, the Netherlands.
+  Tyche is a non-commercial board game club based in Amstelveen. We play almost every Monday evening
+  in the teachers' lounge of the Herman Wesselink College (HWC).
 ---

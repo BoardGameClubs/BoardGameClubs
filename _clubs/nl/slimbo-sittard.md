@@ -1,7 +1,7 @@
 ---
 country: "NL"
 name: "Slimbo Sittard"
-days: ["Various"]
+days: ["Saturday"]
 time: ""
 frequency: "Weekly"
 location:
@@ -9,12 +9,13 @@ location:
   address: "Sittard"
   lat: 51.009573
   lng: 5.8447384
-cost: "Free"
-image: ""
+cost: "Free (no contribution; bring drinks/snacks)"
+image: "https://www.slimbo.nl/images/logo.slimbo.png"
 website: "https://www.slimbo.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Slimbo Sittard is a board game club in Sittard, the Netherlands.
+  Slimbo started in 2003 and consists of a group of around 150 enthusiastic board game players from
+  Zuid-Limburg. We meet regularly on Saturday (sometimes Friday or Sunday) evenings to play games.
 ---

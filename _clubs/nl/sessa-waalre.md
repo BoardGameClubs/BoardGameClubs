@@ -1,20 +1,21 @@
 ---
 country: "NL"
 name: "Sessa Waalre"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "19:45 - 23:45"
 frequency: "Weekly"
 location:
   name: "Waalre"
-  address: "Restaurant de Oude Toren Oude Torenstraat 6, 5581 BJ, Waalre"
+  address: "Energiecentrum de Volmolen, Volmolen 4, 5561 VH Riethoven"
   lat: 51.3874278
   lng: 5.4392478
-cost: "Free"
-image: ""
+cost: "€22 per year / €2 per evening (first evening free)"
+image: "https://www.sessa.nl/wp-content/uploads/c05aa1dd-1cd4-433d-8b36-e61383efbb12.jpg"
 website: "https://www.sessa.nl/"
 facebook: ""
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/1599"
 description: >-
-  Sessa Waalre is a board game club in Waalre, the Netherlands.
+  Sessa is a board game association from Waalre with about 50 members: everyone is welcome, and modern
+  board games from Catan onwards are played almost every Friday evening.
 ---

@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "Spellenclub Sas van Gent"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:00 - 23:00"
+frequency: "Monthly"
 location:
   name: "Sas van Gent"
   address: "De Ouwe Brug Oostkade 12, 4551 CL, Sas van Gent"
@@ -16,5 +16,5 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Spellenclub Sas van Gent is a board game club in Sas van Gent, the Netherlands.
+  Spelavonden iedere 2e vrijdag van de maand van 19u tot 23u in De ouwe Brug. Iedereen welkom.
 ---

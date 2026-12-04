@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "Meeple People Nuenen"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "20:00"
 frequency: "Weekly"
 location:
   name: "Nuenen"
@@ -10,11 +10,13 @@ location:
   lat: 51.4653397
   lng: 5.545897
 cost: "Free"
-image: ""
+image: "https://themeeplepeople.nl/assets/images/meeplepeople-logo-black.png"
 website: "https://themeeplepeople.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Meeple People Nuenen is a board game club in Nuenen, the Netherlands.
+  Wij zijn een gezellige vereniging voor volwassenen van alle leeftijden die van bordspellen houden.
+  Wees welkom op een van onze spellenavonden! Deze zijn elke vrijdagavond om 20:00 in Sporthal de
+  Hongerman.
 ---

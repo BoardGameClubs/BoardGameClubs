@@ -11,8 +11,8 @@ location:
   lng: 4.8111164
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/derondestenen/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/derondestenen/"
 discord: ""
 bgg: ""
 description: >-

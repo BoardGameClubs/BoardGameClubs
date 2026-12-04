@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "Bordspelcafé Borne"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Monday", "Wednesday"]
+time: "13:30 / 19:30"
+frequency: "Monthly"
 location:
   name: "Borne"
   address: "Marktstraat 23, 7622 CP, Borne"
@@ -16,5 +16,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Bordspelcafé Borne is a board game club in Borne, the Netherlands.
+  Iedere laatste maandagmiddag (13.30 uur) en iedere laatste woensdagavond (19.30 uur) van de maand is
+  er het Bordspelcafé. Hier kan je in een ongedwongen sfeer een leuk spel spelen, zoals Wingspan,
+  Catan, Clever en 30 Seconds.
 ---

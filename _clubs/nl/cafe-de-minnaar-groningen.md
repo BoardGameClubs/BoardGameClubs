@@ -16,5 +16,6 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Café de Minnaar Groningen is a board game club in Groningen, the Netherlands.
+  In deze knusse sfeer kan je genieten van een goed gesprek, de gezellige en ontspannen sfeer of een
+  van de spelletjes uit onze rijk gevulde spelletjeskast.
 ---

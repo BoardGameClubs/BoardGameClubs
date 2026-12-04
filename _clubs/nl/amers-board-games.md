@@ -11,10 +11,11 @@ location:
   lng: 5.3841947
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/AmersBOARDgames/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/AmersBOARDgames/"
 discord: ""
 bgg: ""
 description: >-
-  Amers-board Games is a board game club in Amersfoort, the Netherlands.
+  Spellenclub Amers-BOARD Games. Een plek voor iedereen om vrijuit spelletjes te kunnen leren en
+  spelen.
 ---

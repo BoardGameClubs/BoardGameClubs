@@ -10,11 +10,12 @@ location:
   lat: 51.4492288
   lng: 5.484935
 cost: "Free"
-image: ""
+image: "https://kotkt.nl/images/Knights%20vaandel%20met%20draak.png"
 website: "https://kotkt.nl"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  ESRG Knights Eindhoven is a board game club in Eindhoven, the Netherlands.
+  Het Eindhovens Studenten Rollenspel Genootschap Knights of the Kitchen Table, of gewoon de Knights,
+  is de studenten bordspellen- en rollenspelvereniging van Eindhoven.
 ---

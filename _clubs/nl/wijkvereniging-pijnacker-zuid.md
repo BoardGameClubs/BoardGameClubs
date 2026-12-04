@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "Wijkvereniging Pijnacker Zuid"
-days: ["Various"]
-time: ""
+days: ["Friday"]
+time: "19:30"
 frequency: "Weekly"
 location:
   name: "Pijnacker"
@@ -11,10 +11,10 @@ location:
   lng: 4.4420032
 cost: "Free"
 image: ""
-website: "https://wa.me/31624645787"
+website: "https://pijnacker-zuid.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Wijkvereniging Pijnacker Zuid is a board game club in Pijnacker, the Netherlands.
+  Een gezellige bordspelavond van Wijkvereniging Pijnacker-Zuid waarop iedereen welkom is.
 ---

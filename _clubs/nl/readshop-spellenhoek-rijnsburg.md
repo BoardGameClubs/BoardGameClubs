@@ -1,9 +1,9 @@
 ---
 country: "NL"
 name: "Readshop Spellenhoek Rijnsburg"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Thursday"]
+time: "19:30"
+frequency: "Monthly"
 location:
   name: "Rijnsburg"
   address: "Anjelierenstraat 3, 2231 GT, Rijnsburg"
@@ -11,10 +11,11 @@ location:
   lng: 4.4376547
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/SpellenHoek/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/SpellenHoek/"
 discord: ""
 bgg: ""
 description: >-
-  Readshop Spellenhoek Rijnsburg is a board game club in Rijnsburg, the Netherlands.
+  Readshop Rijnsburg organises a cosy board game evening on the first Thursday of every month from
+  19:30, with demonstrators explaining a variety of games.
 ---

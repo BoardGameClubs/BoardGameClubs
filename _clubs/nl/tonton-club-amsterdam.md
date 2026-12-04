@@ -10,11 +10,12 @@ location:
   lat: 52.3860447
   lng: 4.8635418
 cost: "Free"
-image: ""
+image: "https://tontonclub.nl/wp-content/uploads/2026/05/fun-to-play-scaled.webp"
 website: "https://tontonclub.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  TonTon Club Amsterdam is a board game club in Amsterdam, the Netherlands.
+  Since September 2013 the TonTon Club at the Westergasfabriek has been Amsterdam's arcade bar, with
+  retro arcades, board games and a Japanese-inspired bar and restaurant — a playground for adults.
 ---

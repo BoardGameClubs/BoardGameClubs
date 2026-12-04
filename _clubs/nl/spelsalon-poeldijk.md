@@ -1,8 +1,8 @@
 ---
 country: "NL"
 name: "Spelsalon Poeldijk"
-days: ["Various"]
-time: ""
+days: ["Tuesday"]
+time: "20:00 - 23:30"
 frequency: "Weekly"
 location:
   name: "Poeldijk"

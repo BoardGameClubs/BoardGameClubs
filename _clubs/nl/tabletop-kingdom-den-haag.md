@@ -10,11 +10,12 @@ location:
   lat: 52.0791048
   lng: 4.3119736
 cost: "Free"
-image: ""
-website: "http://tabletopkingdom.nl/de-winkel/"
+image: "https://tabletopkingdom.nl/logo.jpg"
+website: "https://tabletopkingdom.nl/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Tabletop Kingdom Den Haag is a board game club in Den Haag, the Netherlands.
+  Tabletop Kingdom is a games shop selling board games, TCGs and miniature games, and organising many
+  events in its shops.
 ---

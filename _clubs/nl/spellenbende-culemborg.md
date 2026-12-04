@@ -16,5 +16,7 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Spellenbende Culemborg is a board game club in Culemborg, the Netherlands.
+  De Spellenbende is the board game association of Culemborg and surroundings, founded to bring people
+  who love (board) games in the Culemborg area into contact with each other; members organise
+  afternoons/evenings at each other's homes and keep in touch mainly via a WhatsApp group.
 ---

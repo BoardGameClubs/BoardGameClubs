@@ -11,10 +11,11 @@ location:
   lng: 4.7810908
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/brdgmsbreda/about"
-facebook: ""
+website: "https://www.brdgms.nl/"
+facebook: "https://www.facebook.com/brdgmsbreda/"
 discord: ""
 bgg: ""
 description: >-
-  BRDGMS Breda is a board game club in Breda, the Netherlands.
+  Zin in een gezellige tijd met vrienden? Bij BRDGMS in Breda ben je aan het juiste adres! In onze
+  grote spellenkasten staan meer dan 50+ boardgames en ze zijn allemaal gratis te spelen.
 ---

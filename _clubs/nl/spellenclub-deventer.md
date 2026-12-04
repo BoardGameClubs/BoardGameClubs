@@ -1,20 +1,22 @@
 ---
 country: "NL"
 name: "Spellenclub Deventer"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Wednesday"]
+time: "19:45"
+frequency: "Fortnightly"
 location:
   name: "Schalkhaar"
-  address: "Oerdijk 83, 7433 PA, Schalkhaar"
+  address: "Wijkraad de Bekkumer 'De Uithoek', Ramelestraat 4, Deventer"
   lat: 52.2669992
   lng: 6.2094622
-cost: "Free"
+cost: "€2 entry"
 image: ""
 website: "http://spellenclubdeventer.nl/"
 facebook: ""
 discord: ""
-bgg: ""
+bgg: "https://boardgamegeek.com/guild/3296"
 description: >-
-  Spellenclub Deventer is a board game club in Schalkhaar, the Netherlands.
+  The way to play board and card games with each other in Deventer in a relaxed setting, with
+  particular attention to expert games such as Dune: Imperium, Everdell, Wingspan and Blood Rage; not
+  knowing the rules is no obstacle, we explain them to each other.
 ---

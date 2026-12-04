@@ -11,10 +11,11 @@ location:
   lng: 4.2499642
 cost: "Free"
 image: ""
-website: "https://www.spelspul.nl"
+website: "https://www.speelbordspellen.nl/spelen/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Speel De Lier is a board game club in De Lier, the Netherlands.
+  Spelletjes spelen doe je bij SPEEL! de Lier: in the shop you can play all kinds of games, for young
+  and old, with staff happy to explain a game.
 ---

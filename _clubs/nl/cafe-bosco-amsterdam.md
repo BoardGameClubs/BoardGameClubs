@@ -15,6 +15,7 @@ website: "https://www.cafebosco.nl"
 facebook: ""
 discord: ""
 bgg: ""
+instagram: "https://www.instagram.com/boscoamsterdam/"
 description: >-
   Café Bosco Amsterdam is a board game club in Amsterdam, the Netherlands.
 ---
