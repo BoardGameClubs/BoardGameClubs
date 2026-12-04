@@ -10,7 +10,7 @@ location:
   lat: 51.3201834
   lng: 4.9490671
 cost: "€2.50 per evening"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDnNlIs89Nye-kIeX0pW7DZxyIM66oJkaAzGL8Id9tPwB4EPDdPjYTeCm2r8rvLcv5BFH6RWr2IKqXQsg5wCCA9KT9qJVrgV697xJ04VWmk-H69CRoWZoKz2jT3Uw2mvh5LoaUIkfBEN8/s1600-r/Logo.gif"
+image: "bengereng-turnhout.png"
 website: "https://bengereng.blogspot.com/"
 facebook: ""
 discord: ""

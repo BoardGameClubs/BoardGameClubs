@@ -11,7 +11,7 @@ location:
   lat: -37.807831
   lng: 144.9542788
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/4/1/2/0/600_454096672.jpeg"
+image: "eurogames-royal-standard.jpg"
 website: ""
 meetup: "https://www.meetup.com/Boardgames-group-party-and-strategy-games/"
 facebook: ""

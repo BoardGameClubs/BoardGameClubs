@@ -11,7 +11,7 @@ location:
   lat: 47.4991201
   lng: 8.7193726
 cost: "Free"
-image: "https://www.alea-winterthur.ch/images/img/logo/logo.svg"
+image: "alea-winterthur.svg"
 website: "https://www.alea-winterthur.ch/"
 meetup: ""
 facebook: ""

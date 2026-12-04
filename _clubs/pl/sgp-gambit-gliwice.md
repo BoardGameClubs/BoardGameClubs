@@ -11,7 +11,7 @@ location:
   lat: 50.2969853
   lng: 18.6735569
 cost: "Free"
-image: "https://gambitgliwice.znadplanszy.pl/wp-content/uploads/sites/87/2019/04/sgp-gambit-liwice-logo.png"
+image: "sgp-gambit-gliwice.png"
 website: "https://gambitgliwice.znadplanszy.pl/"
 meetup: ""
 facebook: "https://www.facebook.com/stowarzyszeniegierplanszowychgambit/"

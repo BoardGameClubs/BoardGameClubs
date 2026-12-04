@@ -11,7 +11,7 @@ location:
   lat: 45.4200572
   lng: -75.7003397
 cost: "$3.00/session"
-image: "https://www.kanataboardgamers.ca/uploads/5/2/5/3/52532301/img-7036.jpg"
+image: "kanata-board-gamers.jpg"
 website: "https://www.kanataboardgamers.ca/"
 meetup: ""
 facebook: ""

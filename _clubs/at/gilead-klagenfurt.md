@@ -11,7 +11,7 @@ location:
   lat: 46.6299271
   lng: 14.3101891
 cost: "€30/year membership, 3 free trial visits"
-image: "https://gilead-verein.at/img/gilead-logo-600.png"
+image: "gilead-klagenfurt.png"
 website: "https://www.gilead-verein.at/"
 facebook: ""
 discord: ""

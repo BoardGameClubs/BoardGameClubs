@@ -11,7 +11,7 @@ location:
   lat: -27.4899794
   lng: 153.0351172
 cost: "Free"
-image: "https://lxgbrisbane.com/wp-content/uploads/2016/06/LXGLogo.png"
+image: "lxg-brisbane.png"
 website: "https://lxgbrisbane.com/"
 meetup: "https://www.meetup.com/the-league-of-extraordinary-gamers-lxg/"
 facebook: ""

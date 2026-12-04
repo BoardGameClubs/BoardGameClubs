@@ -10,7 +10,7 @@ location:
   lat: 51.546286
   lng: 5.0417348
 cost: "€2.00"
-image: "https://verenigingaanz.nl/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-23-at-19.13.24-1500x630.jpeg"
+image: "bordspellenvereniging-aan-z-tilburg.jpg"
 website: "https://verenigingaanz.nl/"
 facebook: "http://www.facebook.com/verenigingaanz"
 discord: ""

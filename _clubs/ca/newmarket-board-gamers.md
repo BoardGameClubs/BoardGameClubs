@@ -11,7 +11,7 @@ location:
   lat: 44.0737554
   lng: -79.4848403
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/6/1/e/4/600_507445060.jpeg"
+image: "newmarket-board-gamers.jpg"
 website: ""
 meetup: "https://www.meetup.com/newmarket-board-gamers/"
 facebook: ""

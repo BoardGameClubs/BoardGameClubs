@@ -7,10 +7,10 @@ frequency: "Weekly"
 location:
   name: "Groningen"
   address: "Sonde 2000, Eikenlaan 288-1, 9741 EW Groningen"
-  lat: 53.2247709
-  lng: 6.5860037
+  lat: 53.2310737
+  lng: 6.5482625
 cost: "Free"
-image: "https://www.rabenhaupt.org/wp-content/uploads/2016/09/logo-rab-web-1.jpg"
+image: "spellenvereniging-rabenhaupt.jpg"
 website: "https://www.rabenhaupt.org/"
 facebook: ""
 discord: ""

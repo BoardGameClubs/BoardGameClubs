@@ -10,7 +10,7 @@ location:
   lat: 51.0216099
   lng: 3.6667574
 cost: "Free"
-image: "https://speltafel.wordpress.com/wp-content/uploads/2021/02/speltafel-250.jpg"
+image: "speltafel-gent.jpg"
 website: "https://speltafel.wordpress.com/"
 facebook: ""
 discord: ""

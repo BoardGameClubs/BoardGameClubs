@@ -10,7 +10,7 @@ location:
   lat: 51.2198978
   lng: 3.6135815
 cost: "€2"
-image: "https://graph.facebook.com/spelrijke/picture?type=large"
+image: "spelrijke-kaprijke.jpg"
 website: "https://www.spelrijke.be"
 facebook: "https://www.facebook.com/spelrijke"
 discord: ""

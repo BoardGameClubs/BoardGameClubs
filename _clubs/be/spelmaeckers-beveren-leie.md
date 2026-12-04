@@ -10,7 +10,7 @@ location:
   lat: 50.8756345
   lng: 3.3416988
 cost: "€1"
-image: "https://despelmaeckers.be/images/event-logo.png"
+image: "spelmaeckers-beveren-leie.png"
 website: "https://despelmaeckers.be"
 facebook: ""
 discord: ""

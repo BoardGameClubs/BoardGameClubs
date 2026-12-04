@@ -10,7 +10,7 @@ location:
   lat: 51.9247845
   lng: 4.473738
 cost: "Free"
-image: "https://tabletopkingdom.nl/logo.jpg"
+image: "tabletop-kingdom-rotterdam.jpg"
 website: "https://tabletopkingdom.nl/"
 facebook: ""
 discord: ""

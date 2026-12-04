@@ -6,11 +6,11 @@ time: "19:00 - 23:00"
 frequency: "Weekly"
 location:
   name: "Leiden"
-  address: "Rosmolen 6, 2317 SJ, Leiden"
+  address: "Rosmolen 6, 2317 SK, Leiden"
   lat: 52.1770854
-  lng: 4.5022326
+  lng: 4.5048129
 cost: "Free"
-image: "https://spelgroepphoenix.nl/wp-content/uploads/2020/08/cropped-Phoenix_logo_diap.png"
+image: "phoenix-leiden.png"
 website: "https://spelgroepphoenix.nl/"
 facebook: ""
 discord: ""

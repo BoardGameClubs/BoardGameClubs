@@ -10,7 +10,7 @@ location:
   lat: 51.009573
   lng: 5.8447384
 cost: "Free (no contribution; bring drinks/snacks)"
-image: "https://www.slimbo.nl/images/logo.slimbo.png"
+image: "slimbo-sittard.png"
 website: "https://www.slimbo.nl/"
 facebook: ""
 discord: ""

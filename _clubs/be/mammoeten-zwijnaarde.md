@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Zwijnaarde"
   address: "OC Zwijnaarde 'de Nieuwe Melac', Dorpsstraat 31, 9052 Zwijnaarde"
-  lat: 50.9986881
-  lng: 3.7064673
+  lat: 51.0014535
+  lng: 3.7152625
 cost: "€1.50 per evening"
-image: "https://demammoeten.be/wp-content/uploads/2023/11/De-Mammoeten-banner_ludoergosum.png"
+image: "mammoeten-zwijnaarde.png"
 website: "https://demammoeten.be/"
 facebook: "https://www.facebook.com/DeMammoeten"
 discord: ""

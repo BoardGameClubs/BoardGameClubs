@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "Honte"
   address: "ul. Mikołaja Kopernika 4 lok. IIA, 61-880 Poznań"
-  lat: 52.4026534
-  lng: 16.932829
+  lat: 52.4027632
+  lng: 16.9325741
 cost: "Free"
 image: ""
 website: "https://poznan.go.art.pl/"

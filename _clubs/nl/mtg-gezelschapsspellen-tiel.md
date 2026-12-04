@@ -10,7 +10,7 @@ location:
   lat: 51.8924193
   lng: 5.3867519
 cost: "Free"
-image: "https://www.oosthonktiel.nl/wp-content/uploads/2018/08/MTG-LOGO.jpg"
+image: "mtg-gezelschapsspellen-tiel.jpg"
 website: "https://www.oosthonktiel.nl/mtg-gezelschapsspellen-tiel/"
 facebook: "https://www.facebook.com/MagicTielGaming/"
 discord: ""

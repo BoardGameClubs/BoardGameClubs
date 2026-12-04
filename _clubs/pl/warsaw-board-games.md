@@ -11,7 +11,7 @@ location:
   lat: 52.23285
   lng: 20.99565
 cost: "20 PLN deposit"
-image: "https://www.wboard.games/icon512.png"
+image: "warsaw-board-games.png"
 website: "https://wboard.games/"
 meetup: ""
 facebook: ""

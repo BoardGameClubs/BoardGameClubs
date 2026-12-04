@@ -11,7 +11,7 @@ location:
   lat: 44.84905
   lng: 11.59705
 cost: "Free"
-image: "https://www.ludusfe.it/files/logoAPS-1.png"
+image: "ludus-iovis-diei-ferrara.png"
 website: "https://www.ludusfe.it/"
 instagram: "https://www.instagram.com/ludus_fe"
 meetup: ""

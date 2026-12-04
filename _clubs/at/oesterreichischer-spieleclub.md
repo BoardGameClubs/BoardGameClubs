@@ -7,10 +7,10 @@ frequency: "Ad-hoc"
 location:
   name: "Anton-Baumgartner-Straße"
   address: "Anton-Baumgartner-Straße 44/b4, 1230 Wien"
-  lat: 48.1524236
-  lng: 16.3132876
+  lat: 48.1519967
+  lng: 16.313039
 cost: "Free"
-image: "https://www.spieleclub.at/wp-content/themes/bootstrap3/images/spieleclub.png"
+image: "oesterreichischer-spieleclub.png"
 website: "https://www.spieleclub.at/"
 facebook: ""
 discord: ""

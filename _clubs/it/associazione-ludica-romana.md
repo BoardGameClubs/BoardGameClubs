@@ -11,7 +11,7 @@ location:
   lat: 41.8887034
   lng: 12.5534095
 cost: "Free"
-image: "https://www.ludicaromana.it/wp-content/uploads/2023/03/Logo-ALR-1.png"
+image: "associazione-ludica-romana.png"
 website: "https://www.ludicaromana.it/"
 instagram: "https://www.instagram.com/associazioneludica/"
 meetup: ""

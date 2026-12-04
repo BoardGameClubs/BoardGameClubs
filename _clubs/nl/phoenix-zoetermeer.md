@@ -10,7 +10,7 @@ location:
   lat: 52.0624909
   lng: 4.5135303
 cost: "Free"
-image: "https://spelgroepphoenix.nl/wp-content/uploads/2020/08/cropped-Phoenix_logo_diap.png"
+image: "phoenix-zoetermeer.png"
 website: "https://spelgroepphoenix.nl/"
 facebook: "https://www.facebook.com/meerspelers"
 discord: ""

@@ -11,7 +11,7 @@ location:
   lat: 42.8357316
   lng: -80.30688700000002
 cost: "Free"
-image: "https://www.norfolkgamegroup.ca/img/logo.png"
+image: "norfolk-game-group.png"
 website: "https://www.norfolkgamegroup.ca/"
 meetup: ""
 facebook: "https://www.facebook.com/share/g/18JUAFmiji/"

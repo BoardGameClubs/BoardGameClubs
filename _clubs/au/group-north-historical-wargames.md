@@ -11,7 +11,7 @@ location:
   lat: -34.7409503
   lng: 138.6423893
 cost: "Free"
-image: "https://www.groupnorth.club/wp-content/uploads/2016/12/cropped-Logo4.jpg"
+image: "group-north-historical-wargames.jpg"
 website: "https://www.groupnorth.club"
 meetup: ""
 facebook: "https://www.facebook.com/Group-North-Historical-Wargames-Society-126156844123043/"

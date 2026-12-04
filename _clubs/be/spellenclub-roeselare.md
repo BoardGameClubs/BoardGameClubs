@@ -10,7 +10,7 @@ location:
   lat: 50.9524006
   lng: 3.1291172
 cost: "Free"
-image: "https://spellenclubroeselare.wordpress.com/wp-content/uploads/2019/05/logo2.jpg"
+image: "spellenclub-roeselare.jpg"
 website: "https://spellenclubroeselare.wordpress.com/"
 facebook: ""
 discord: ""

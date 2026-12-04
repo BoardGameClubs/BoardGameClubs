@@ -10,7 +10,7 @@ location:
   lat: 53.0740989
   lng: 6.667384
 cost: "Free"
-image: "https://magikmetrood.nl/wp-content/uploads/2026/02/PXL_20260121_205347046.MP_-1024x576.jpg"
+image: "mag-ik-met-rood-schipborg.jpg"
 website: "https://magikmetrood.nl/"
 facebook: ""
 discord: ""

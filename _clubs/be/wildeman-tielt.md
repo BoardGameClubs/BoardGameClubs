@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Tielt"
   address: "De Wildeman, Markt 37, 8700, Tielt"
-  lat: 51.0073177
-  lng: 3.3282124
+  lat: 50.9999812
+  lng: 3.326319
 cost: "Free"
-image: "https://graph.facebook.com/SpellenclubDeWildeman/picture?type=large"
+image: "wildeman-tielt.jpg"
 website: "https://www.facebook.com/SpellenclubDeWildeman/"
 facebook: "https://www.facebook.com/SpellenclubDeWildeman/"
 discord: ""

@@ -11,7 +11,7 @@ location:
   lat: 43.6548253
   lng: -79.388447
 cost: "$10 venue fee Saturdays; free Sundays"
-image: "https://secure.meetupstatic.com/photos/event/6/0/4/9/600_501984649.jpeg"
+image: "toronto-heavy-boardgamers.jpg"
 website: ""
 meetup: "https://www.meetup.com/toronto-heavy-boardgamers/"
 facebook: ""

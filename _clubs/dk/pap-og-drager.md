@@ -11,7 +11,7 @@ location:
   lat: 55.566406
   lng: 9.766058
 cost: "Free"
-image: "https://papogdrager.dk/wp-content/uploads/2023/11/cropped-qoBfaWp.png"
+image: "pap-og-drager.png"
 website: "https://papogdrager.dk/"
 meetup: ""
 facebook: ""

@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Landskouter"
   address: "Het IJzeren Hekken, Rooberg 38, 9860, Landskouter"
-  lat: 50.9683873
-  lng: 3.7825523
+  lat: 50.9679065
+  lng: 3.7940803
 cost: "€1.50"
-image: "https://www.destrateeg.be/wp-content/uploads/2023/01/logo_0.png"
+image: "strateeg-landskouter.png"
 instagram: "https://www.instagram.com/de_strateeg_oosterzele/"
 website: "https://www.destrateeg.be/"
 facebook: "https://www.facebook.com/spellenclubdestrateeg"

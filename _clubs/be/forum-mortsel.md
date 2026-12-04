@@ -10,7 +10,7 @@ location:
   lat: 51.179966
   lng: 4.4478047
 cost: "€1.50 per evening (first visit free)"
-image: "https://impro.usercontent.one/appid/oneComWsb/domain/forumfederatie.be/media/forumfederatie.be/onewebmedia/Mortsel-logo-green.jpg"
+image: "forum-mortsel.jpg"
 website: "http://www.forummortsel.be/"
 facebook: ""
 discord: ""

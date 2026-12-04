@@ -11,7 +11,7 @@ location:
   lat: 50.238232
   lng: 4.020321
 cost: "3 trial sessions free, then €10/year membership"
-image: "https://www.ville-ferrierelapetite.fr/wp-content/uploads/2021/03/16113013-V2-750x379.jpg"
+image: "le-de-la-carte-et-le-meeple.jpg"
 website: "http://ledelacarteetlemeeple.e-monsite.com/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/1795243640760800"

@@ -7,10 +7,10 @@ frequency: "Weekly"
 location:
   name: "Waalre"
   address: "Energiecentrum de Volmolen, Volmolen 4, 5561 VH Riethoven"
-  lat: 51.3874278
-  lng: 5.4392478
+  lat: 51.3809558
+  lng: 5.42327
 cost: "€22 per year / €2 per evening (first evening free)"
-image: "https://www.sessa.nl/wp-content/uploads/c05aa1dd-1cd4-433d-8b36-e61383efbb12.jpg"
+image: "sessa-waalre.jpg"
 website: "https://www.sessa.nl/"
 facebook: ""
 discord: ""

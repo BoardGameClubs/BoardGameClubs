@@ -11,7 +11,7 @@ location:
   lat: 45.5018869
   lng: -73.56739189999999
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/a/6/3/f/600_469302559.jpeg"
+image: "montreal-lgbtq-board-game-group.jpg"
 website: ""
 meetup: "https://www.meetup.com/lgbt-board-game-night/"
 facebook: ""

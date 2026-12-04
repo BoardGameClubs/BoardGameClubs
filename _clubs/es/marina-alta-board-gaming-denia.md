@@ -11,7 +11,7 @@ location:
   lat: 38.8389127
   lng: 0.1076852
 cost: "Free"
-image: "https://tablero.org/wp-content/uploads/2026/07/new-image-black-on-white-bigger.jpg"
+image: "marina-alta-board-gaming-denia.jpg"
 website: "https://tablero.org/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/729735204716638/"

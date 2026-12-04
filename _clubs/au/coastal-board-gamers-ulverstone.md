@@ -11,7 +11,7 @@ location:
   lat: -41.158474
   lng: 146.17058
 cost: "Free"
-image: "https://www.coastalboardgamers.org.au/wp-content/uploads/2022/07/Logo-1.png"
+image: "coastal-board-gamers-ulverstone.png"
 website: "https://www.coastalboardgamers.org.au"
 meetup: ""
 facebook: "https://www.facebook.com/CoastalBoardGamers"

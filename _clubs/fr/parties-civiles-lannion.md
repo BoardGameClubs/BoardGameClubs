@@ -8,10 +8,10 @@ frequency: "Weekly"
 location:
   name: "Maison de Quartier de Servel"
   address: "8-12 Rue du Calvaire, 22300 Lannion"
-  lat: 48.732084
-  lng: -3.459144
+  lat: 48.7460137
+  lng: -3.4900485
 cost: "Free"
-image: "http://parties-civiles-asso.fr/files/images/logo150.png"
+image: "parties-civiles-lannion.png"
 website: "http://parties-civiles-asso.fr"
 meetup: ""
 facebook: "https://www.facebook.com/partiesciviles/"

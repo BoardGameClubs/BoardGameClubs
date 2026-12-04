@@ -10,7 +10,7 @@ location:
   lat: 51.4492288
   lng: 5.484935
 cost: "Free"
-image: "https://kotkt.nl/images/Knights%20vaandel%20met%20draak.png"
+image: "esrg-knights-eindhoven.png"
 website: "https://kotkt.nl"
 facebook: ""
 discord: ""

@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "Central Coast Leagues Club"
   address: "1 Dane Dr, Gosford NSW 2250"
-  lat: -33.4280162
-  lng: 151.3399634
+  lat: -33.4279774
+  lng: 151.3397391
 cost: "$10/year membership, first two sessions free"
 image: ""
 website: "https://www.centralcoastboardgames.club/"

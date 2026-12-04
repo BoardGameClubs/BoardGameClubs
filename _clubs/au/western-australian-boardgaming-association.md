@@ -11,7 +11,7 @@ location:
   lat: -31.96216
   lng: 115.77643
 cost: "$5, free first visit"
-image: "https://wabainc.com/wp-content/uploads/2017/08/LOGO-HORZ-250-900-400x200.png"
+image: "western-australian-boardgaming-association.png"
 website: "https://wabainc.com/"
 meetup: "https://www.meetup.com/boardgaming-western-australia/"
 facebook: ""

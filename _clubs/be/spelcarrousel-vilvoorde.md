@@ -1,5 +1,5 @@
 ---
-country: "NL"
+country: "BE"
 name: "Spelcarrousel Vilvoorde"
 days: ["Friday"]
 time: "20:15"
@@ -8,9 +8,9 @@ location:
   name: "Vilvoorde"
   address: "JH Far, Gevaertstraat 22, 1800 Vilvoorde"
   lat: 50.9364504
-  lng: 4.4318157
+  lng: 4.434396
 cost: "€1 per evening (membership free)"
-image: "https://www.spelcarrousel.be/images/Spelcarrousel.png"
+image: "spelcarrousel-vilvoorde.jpg"
 website: "https://www.spelcarrousel.be/"
 facebook: "https://www.facebook.com/groups/223392368860"
 discord: ""

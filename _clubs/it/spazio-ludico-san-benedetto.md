@@ -11,7 +11,7 @@ location:
   lat: 42.94121
   lng: 13.88397
 cost: "Small annual membership fee"
-image: "https://www.spazioludico.it/img/aboard/spazio_ludico.png?v=3"
+image: "spazio-ludico-san-benedetto.png"
 website: "https://www.spazioludico.it/"
 meetup: ""
 facebook: "https://www.facebook.com/spazioludicoaps"

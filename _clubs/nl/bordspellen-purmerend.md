@@ -10,7 +10,7 @@ location:
   lat: 52.4930129
   lng: 4.9634661
 cost: "Free"
-image: "https://bordspellenpurmerend.nl/wp-content/uploads/2025/07/purmerend-dobbelsteen-wit.png"
+image: "bordspellen-purmerend.png"
 website: "https://bordspellenpurmerend.nl/"
 facebook: ""
 discord: ""

@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "Foyer Emile Deslandes"
   address: "Foyer Emile Deslandes, rue de Trèves, 57970 Koenigsmacker"
-  lat: 49.39641899999999
-  lng: 6.279959
+  lat: 49.4030446
+  lng: 6.2956854
 cost: "Free"
 image: ""
 website: "http://erj.xooit.com/index.php"

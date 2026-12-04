@@ -11,7 +11,7 @@ location:
   lat: 43.6548253
   lng: -79.388447
 cost: "Free"
-image: "https://www.torontoboardgamers.ca/uploads/1/2/2/8/122832583/logo-transp.png"
+image: "torontoboardgamers.png"
 website: "https://www.torontoboardgamers.ca/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/546845088823759"

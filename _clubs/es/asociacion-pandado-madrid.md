@@ -7,9 +7,9 @@ time: "17:30"
 frequency: "Weekly"
 location:
   name: "Júpiter Juegos Madrid"
-  address: "Madrid"
-  lat: 40.41672790000001
-  lng: -3.7032905
+  address: "Calle de Manuel Silvela 8, 28010 Madrid"
+  lat: 40.4292735
+  lng: -3.6984561
 cost: "Free"
 image: ""
 website: ""

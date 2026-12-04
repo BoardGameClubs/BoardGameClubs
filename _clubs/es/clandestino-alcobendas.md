@@ -11,7 +11,7 @@ location:
   lat: 40.5386438
   lng: -3.6320754
 cost: "Free"
-image: "https://clandestinoasc.wordpress.com/wp-content/uploads/2024/02/cropped-logo-bueno.png"
+image: "clandestino-alcobendas.png"
 website: "https://clandestinoasc.wordpress.com/"
 meetup: "https://www.meetup.com/clandestino/"
 facebook: ""

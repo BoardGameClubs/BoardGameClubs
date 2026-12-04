@@ -10,7 +10,7 @@ location:
   lat: 51.0991674
   lng: 3.9877162
 cost: "€2"
-image: "https://winningmovez.be/img/app/icon-512.png"
+image: "winning-movez-lokeren.png"
 instagram: "https://www.instagram.com/winningmovez/"
 website: "https://www.winningmovez.be/"
 facebook: "https://www.facebook.com/WinningMovez/"

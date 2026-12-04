@@ -10,7 +10,7 @@ location:
   lat: 51.577089
   lng: 4.7328243
 cost: "Free"
-image: "https://spellenverenigingbreda.nl/wp-content/uploads/elementor/thumbs/spellenvereniging-breda-ismg-logo-EW_transp02-pwmyzhho7s5rj4n4qtkqzkhxcjogq3hpl2jq7el0uy.png"
+image: "ik-speel-met-groen-breda.png"
 website: "https://spellenverenigingbreda.nl/"
 facebook: ""
 discord: ""

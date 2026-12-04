@@ -10,7 +10,7 @@ location:
   lat: 51.0457544
   lng: 4.7216394
 cost: "€3 (first visit free)"
-image: "https://cdn.snake-eyes.be/img/logo/256x256/logo_full.png"
+image: "snake-eyes-heist-op-den-berg.png"
 instagram: "https://www.instagram.com/snake_eyes_spellenclub"
 website: "https://snake-eyes.be/"
 facebook: "https://www.facebook.com/SnakeEyesSpellenclub"

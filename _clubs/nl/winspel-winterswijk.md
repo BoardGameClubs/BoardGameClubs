@@ -10,7 +10,7 @@ location:
   lat: 51.9675738
   lng: 6.7273527
 cost: "First visit free, then €3 per afternoon"
-image: "https://www.winspel.com/wp-content/uploads/2017/07/banner_winspel-3.jpg"
+image: "winspel-winterswijk.jpg"
 website: "https://www.winspel.com/"
 facebook: "https://www.facebook.com/winspel"
 discord: ""

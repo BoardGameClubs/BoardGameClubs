@@ -11,7 +11,7 @@ location:
   lat: 41.43233559999999
   lng: 2.1602851
 cost: "Free"
-image: "https://jugarxhorta.com/wp-content/uploads/2022/08/logo-jxh-marge-horitzontal.png?w=972"
+image: "jugar-x-horta-barcelona.png"
 website: "https://www.jugarxhorta.com/"
 meetup: ""
 facebook: ""

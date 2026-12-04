@@ -10,7 +10,7 @@ location:
   lat: 53.0796678
   lng: 6.9607338
 cost: "Free"
-image: "https://primary.jwwb.nl/public/k/i/d/temp-nkjqvdfolwmtotolbtpg/rondom-t-bord-1-high-r9wt36.png?enable-io=true&enable=upscale&width=1200"
+image: "bordspellen-nieuwe-pekela.png"
 website: "https://bordspellennieuwepekela.jouwweb.nl/"
 facebook: "https://www.facebook.com/bordspellennieuwepekela/"
 discord: ""

@@ -8,10 +8,10 @@ frequency: "Weekly"
 location:
   name: "Circolo Arci Play Musinè"
   address: "Via Val della Torre 264, 10040 Caselette (TO)"
-  lat: 45.1200675
-  lng: 7.4887056
+  lat: 45.1200413
+  lng: 7.4883904
 cost: "ARCI membership €11/year"
-image: "https://play.musine.it/_astro/musy-saluto.-IyAW1nM_66hcI.webp"
+image: "play-musine-caselette.png"
 website: "http://play.musine.it/"
 instagram: "https://www.instagram.com/play_musine/"
 meetup: ""

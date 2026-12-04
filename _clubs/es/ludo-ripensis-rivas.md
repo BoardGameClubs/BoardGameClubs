@@ -11,7 +11,7 @@ location:
   lat: 40.3725916
   lng: -3.52562
 cost: "Free"
-image: "https://ludoripensisorg.wordpress.com/wp-content/uploads/2018/10/cropped-icono_ludoripensis.png?w=200"
+image: "ludo-ripensis-rivas.png"
 website: "https://ludoripensisorg.wordpress.com/"
 meetup: ""
 facebook: ""

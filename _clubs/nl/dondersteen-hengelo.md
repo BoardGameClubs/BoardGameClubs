@@ -10,7 +10,7 @@ location:
   lat: 52.2666663
   lng: 6.7925122
 cost: "Free"
-image: "https://de-dondersteen.nl/cdn/shop/files/Spellenavond_3.jpg?v=1782807419"
+image: "dondersteen-hengelo.jpg"
 website: "https://de-dondersteen.nl/"
 facebook: ""
 discord: ""

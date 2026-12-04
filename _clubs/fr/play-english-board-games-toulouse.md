@@ -7,9 +7,9 @@ time: "Tue/Thu 19:30 - 21:30 (alternating)"
 frequency: "Weekly"
 location:
   name: "BlastoDice"
-  address: "52 Avenue Honoré Serres, Toulouse"
-  lat: 43.6048462
-  lng: 1.442848
+  address: "52 Avenue Honoré Serres, 31000 Toulouse"
+  lat: 43.6151567
+  lng: 1.4377859
 cost: "€2 per session (Blastodice game-access fee)"
 image: ""
 website: ""

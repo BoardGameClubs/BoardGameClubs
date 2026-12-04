@@ -11,7 +11,7 @@ location:
   lat: 51.6453101
   lng: 5.2840723
 cost: "Free"
-image: "https://vughtsespellenclub.nl/wp-content/uploads/2025/06/cropped-Zeszijdige-dobbelsteen-met-letters-_VS.png"
+image: "vughtse-spellenclub.png"
 website: "https://www.vughtsespellenclub.nl"
 facebook: ""
 discord: ""

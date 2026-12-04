@@ -10,7 +10,7 @@ location:
   lat: 51.0749416
   lng: 4.2762796
 cost: "Free"
-image: "https://www.uitinpuurssintamands.be/files/uploads/images/nieuws/PSSST%20sept-okt%202022/spellenklein.jpg"
+image: "spellenclub-klein-brabant.jpg"
 website: ""
 facebook: "https://www.facebook.com/groups/211317942827561"
 discord: ""

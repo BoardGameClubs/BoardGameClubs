@@ -7,8 +7,8 @@ frequency: "Weekly"
 location:
   name: "OMICRON"
   address: "Oberes Ried 1, 6833 Klaus, Vorarlberg"
-  lat: 47.28538469999999
-  lng: 9.6812608
+  lat: 47.3092045
+  lng: 9.6300281
 cost: "Free"
 image: ""
 website: ""

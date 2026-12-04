@@ -7,9 +7,9 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Cafetería California (Bar de Carlos)"
-  address: "Calle Juan XXIII 9, Torrelavega"
-  lat: 43.3488503
-  lng: -4.050150500000001
+  address: "Calle Juan XXIII 9, 39300 Torrelavega"
+  lat: 43.3539214
+  lng: -4.0463062
 cost: "Free"
 image: ""
 website: ""

@@ -8,10 +8,10 @@ frequency: "Fortnightly"
 location:
   name: "Woonona Baptist Church"
   address: "477 Princes Hwy, Woonona NSW 2517"
-  lat: -34.3455474
-  lng: 150.9045301
+  lat: -34.3455556
+  lng: 150.9045331
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/b/1/7/7/600_489705431.jpeg"
+image: "woonona-board-games.jpg"
 website: ""
 meetup: "https://www.meetup.com/en-AU/Woonona-Board-and-Card-Games/"
 facebook: ""

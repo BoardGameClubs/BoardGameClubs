@@ -11,7 +11,7 @@ location:
   lat: 36.6938485
   lng: -4.4546201
 cost: "Free"
-image: "https://lexludimalacitana.es/images/banners/Logo%20Lexludi%20v2%20web.png"
+image: ""
 website: "https://www.lexludimalacitana.es"
 meetup: ""
 facebook: ""

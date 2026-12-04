@@ -10,7 +10,7 @@ location:
   lat: 50.8749579
   lng: 3.4228122
 cost: "€1.50 per evening"
-image: "http://www.spellenclubincognito.be/wp-content/uploads/2026/01/Logo-Incognito-lijntje-blauw.png"
+image: "incognito-waregem.png"
 website: "http://www.spellenclubincognito.be"
 facebook: ""
 discord: ""

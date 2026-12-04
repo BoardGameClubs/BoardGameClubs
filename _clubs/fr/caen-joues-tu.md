@@ -8,10 +8,10 @@ frequency: "Weekly"
 location:
   name: "Centre d'animation La Prairie, salle Chaplin (3e étage)"
   address: "11 avenue Albert Sorel, 14000 Caen"
-  lat: 49.1923387
-  lng: -0.3796444
+  lat: 49.1771222
+  lng: -0.3715127
 cost: "18€ / year (+ centre d'animation membership)"
-image: "https://caenjouestu.wordpress.com/wp-content/uploads/2026/09/cest-la-rentree.png?w=724"
+image: ""
 website: "https://caenjouestu.wordpress.com/"
 meetup: ""
 facebook: ""

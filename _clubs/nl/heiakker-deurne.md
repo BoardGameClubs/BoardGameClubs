@@ -10,7 +10,7 @@ location:
   lat: 51.4656387
   lng: 5.8071351
 cost: "Free"
-image: "https://cdn.myonline.company/4136/media/Bordspellen-2023-1673268782.png"
+image: "heiakker-deurne.jpg"
 website: "https://wijkdeheiakker.nl/nieuws/19627/vanwege-succes-ook-bordspellen-in-2023"
 facebook: ""
 discord: ""

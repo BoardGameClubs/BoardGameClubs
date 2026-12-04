@@ -11,7 +11,7 @@ location:
   lat: 41.1171432
   lng: 16.8718715
 cost: "Free"
-image: "https://b87d065e2c.cbaul-cdnwnd.com/4b09fc031118e4fb66fa2bd57b99eb51/200000002-1dcbc1ec1a/10455367_254877701385520_8246215372021577980_n%20-%20Copia-7.jpg?ph=b87d065e2c"
+image: "congrega-dado-incantato-bari.jpg"
 website: ""
 instagram: "https://www.instagram.com/incantadado/"
 meetup: ""

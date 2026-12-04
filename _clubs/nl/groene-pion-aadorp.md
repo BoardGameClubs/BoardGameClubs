@@ -10,7 +10,7 @@ location:
   lat: 52.3784267
   lng: 6.6240563
 cost: "Free"
-image: "https://groenepion.nl/wp-content/uploads/2026/01/Groene-Pion-logo_transparant-kopie.png"
+image: "groene-pion-aadorp.png"
 website: "https://groenepion.nl/"
 facebook: "https://www.facebook.com/groups/groenepion"
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.9743255
   lng: 4.2558095
 cost: "€1.50"
-image: "https://www.dedobbelier.nl/images/dobbelier_rond.png"
+image: "wijkcentrum-t-anker.png"
 website: "http://www.dedobbelier.nl"
 facebook: ""
 discord: ""

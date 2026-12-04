@@ -10,7 +10,7 @@ location:
   lat: 52.6647502
   lng: 6.7336024
 cost: "First 2 visits free, then €3.50 per visit or €6.50 per month"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicf5I1jwQcEY46eEEm_kLSp4yL3fytoVmfhDv6j-tzr0IpJnxgH3k8yv6cug15ul1qib_VdaJ1SuzGFi4_uF0xQvZMqCtBW26sC-bm_xcHwaMwGbrJtnM1qFrZjIiRQrffRwni8_ixUraA_9NOs67w-e6fYBQ7odgozWz_d-uBnM8HBbmddGKXPAZO2Ss2/w453-h640/261128-poster%20copy%2020.13.04.jpg"
+image: ""
 website: "https://devrolijckegans.blogspot.com/"
 facebook: ""
 discord: ""

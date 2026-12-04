@@ -8,7 +8,7 @@ location:
   name: "Die Giesserei - Haus der Nachhaltigkeit"
   address: "Rainerstraße 5, 4910 Ried im Innkreis"
   lat: 48.2078048
-  lng: 13.4869264
+  lng: 13.4869265
 cost: "Free"
 image: ""
 website: "https://linktr.ee/wuerfelschaenke"

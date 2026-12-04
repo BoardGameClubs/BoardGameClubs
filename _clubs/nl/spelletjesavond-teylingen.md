@@ -10,7 +10,7 @@ location:
   lat: 52.2161426
   lng: 4.5064333
 cost: "Free"
-image: "https://spelletjesavondteylingen.nl/wp-content/uploads/2024/01/cropped-Logo-2023-transparant.png"
+image: "spelletjesavond-teylingen.png"
 website: "https://spelletjesavondteylingen.nl/"
 facebook: ""
 discord: ""

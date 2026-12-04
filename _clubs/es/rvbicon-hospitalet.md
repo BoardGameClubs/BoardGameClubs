@@ -11,7 +11,7 @@ location:
   lat: 41.3662003
   lng: 2.1165249
 cost: "Free"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8ms1cOEamtJQeBtvBKByf6l8Oj-_i5wqJ3FS4e2a9vj6ha_zkqwo1QVEFfy_h4voaQqR75F3d-PxdG7MmEMumtc00CweKazV_76Hsmj1K8Jbj6zT-i7q8LmBQDx5NZMxRkU9e6HiJwRM/s1080/cabecera.jpg"
+image: "rvbicon-hospitalet.jpg"
 website: "https://www.rubicon-lh.org/"
 meetup: ""
 facebook: ""

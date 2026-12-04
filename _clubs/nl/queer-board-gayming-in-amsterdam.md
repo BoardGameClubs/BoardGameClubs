@@ -10,7 +10,7 @@ location:
   lat: 52.3508855
   lng: 4.900637
 cost: "Free"
-image: "https://boardgayming.com/wp-content/uploads/2026/09/QueerBoardGaymingLogo.png"
+image: "queer-board-gayming-in-amsterdam.png"
 website: "https://boardgayming.com/"
 facebook: ""
 discord: ""

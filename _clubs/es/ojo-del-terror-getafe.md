@@ -11,7 +11,7 @@ location:
   lat: 40.3019351
   lng: -3.7306848
 cost: "25 €/year (first visit free)"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBc0mWCZMzadJIiPEGkHGi-bCd6zl9tdpGHxYXXsCsq7FW93Wmb6N6OFd-Sk3831veMquGjyYsd5mogsXHsr0lCjaMWhav-XISBuJpCNSVY8fAkQseXI5aFC2uK2aj_yvE4X2Ohir03Zcc/s1600/imagenes_img_cabecera5.png"
+image: ""
 website: "http://elojodelterror.mforos.com/"
 meetup: ""
 facebook: "https://www.facebook.com/OjoDelTerror/"

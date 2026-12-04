@@ -8,10 +8,10 @@ frequency: "Fortnightly"
 location:
   name: "QuBa Quartierzentrum"
   address: "QuBa Quartierzentrum, Bachlettenstrasse 12, 4054 Basel"
-  lat: 47.5501863
-  lng: 7.580344
+  lat: 47.5501922
+  lng: 7.58033
 cost: "CHF 10/month membership (members may borrow from the games library)"
-image: "https://2c6f85d0fc.cbaul-cdnwnd.com/531998144915fc59694422da22fd55f6/200000027-36ada3794a/BGBlogo_w.jpg?ph=2c6f85d0fc"
+image: "bgb-basel.jpg"
 website: "https://www.boardgamebasel.ch/"
 meetup: ""
 facebook: ""

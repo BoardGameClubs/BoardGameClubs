@@ -10,7 +10,7 @@ location:
   lat: 51.9538279
   lng: 4.5824608
 cost: "Free"
-image: "https://spelgroepphoenix.nl/wp-content/uploads/2020/08/cropped-Phoenix_logo_diap.png"
+image: "phoenix-capelle-aan-den-ijssel.png"
 website: "https://spelgroepphoenix.nl/"
 facebook: ""
 discord: ""

@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "El Club de los Viernes"
   address: "C. Álvar Núñez Cabeza de Vaca 4, 11407 Jerez de la Frontera, Cádiz"
-  lat: "36.6995472"
-  lng: "-6.1359806"
+  lat: 36.6995472
+  lng: -6.1359806
 cost: "Free"
 image: ""
 website: "https://clubdelosviernes.com/"

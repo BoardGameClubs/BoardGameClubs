@@ -11,7 +11,7 @@ location:
   lat: 40.3629463
   lng: -3.6991788
 cost: "15 €/mes"
-image: "https://club-da2.com/logo.png"
+image: "da2-madrid.jpg"
 website: "https://club-da2.com/"
 meetup: ""
 facebook: ""

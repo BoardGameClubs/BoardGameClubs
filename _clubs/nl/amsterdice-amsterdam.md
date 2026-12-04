@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Amsterdam"
   address: "House of Watt, James Wattstraat 73, 1097 DL, Amsterdam"
-  lat: 52.3652348
-  lng: 4.9337126
+  lat: 52.3494502
+  lng: 4.9218804
 cost: "€10"
-image: "https://www.amsterdice.nl/wp-content/uploads/2025/05/AMSTERDICE-logo-SCREEN-300dpi-1.png"
+image: "amsterdice-amsterdam.png"
 website: "https://www.amsterdice.nl/"
 facebook: ""
 discord: ""

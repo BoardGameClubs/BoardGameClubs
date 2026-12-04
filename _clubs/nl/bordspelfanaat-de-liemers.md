@@ -10,7 +10,7 @@ location:
   lat: 51.9459933
   lng: 5.9741451
 cost: "€1"
-image: "https://bordspelfanaat.nl/wp-content/uploads/2023/08/339155063_615028226722331_1676723401027557878_n-e1693490654921-844x1024.jpg"
+image: "bordspelfanaat-de-liemers.jpg"
 website: "https://www.bordspelfanaat.nl/"
 facebook: "https://www.facebook.com/groups/1232825453461716"
 discord: ""

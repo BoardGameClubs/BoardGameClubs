@@ -7,8 +7,8 @@ frequency: "Bimonthly"
 location:
   name: "Ravenstein"
   address: "VidiReo, Van Kesselplaats 2, 5371 AX Ravenstein"
-  lat: 51.7913859
-  lng: 5.6357115
+  lat: 51.7954094
+  lng: 5.6518247
 cost: "Free"
 image: ""
 website: ""

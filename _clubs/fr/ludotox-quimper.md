@@ -8,10 +8,10 @@ frequency: "Weekly"
 location:
   name: "Maison Pour Tous d'Ergué Armel"
   address: "16 avenue Georges Pompidou, 29000 Quimper"
-  lat: 47.9976492
-  lng: -4.0973449
+  lat: 47.9835365
+  lng: -4.0715338
 cost: "Free"
-image: "https://static.wixstatic.com/media/39b5bc_67696f4b7d134820f56570fed128bffa.png/v1/fill/w_226,h_247,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/39b5bc_67696f4b7d134820f56570fed128bffa.png"
+image: "ludotox-quimper.jpg"
 website: "https://ludotox.wixsite.com/start"
 meetup: ""
 facebook: ""

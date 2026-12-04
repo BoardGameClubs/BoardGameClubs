@@ -7,10 +7,10 @@ frequency: "2nd, 4th and 5th Friday of the month"
 location:
   name: "Brugge"
   address: "Wijkcentrum Xaverianen, Xaverianenstraat 13/3, 8200 Sint-Michiels (Brugge)"
-  lat: 51.206487
-  lng: 3.2215566
+  lat: 51.1867637
+  lng: 3.2062139
 cost: "€2.50 per evening (first evening free); €25/year membership"
-image: "https://3a6f426a3f.clvaw-cdnwnd.com/f2d5278eadc80f91a3299fd2846caa88/200000001-456f0456f3/HVW_profielfoto_facebook-instagram.jpeg"
+image: "hof-van-watervliet-brugge.jpg"
 website: "https://www.spellenclubhofvanwatervliet.be/"
 facebook: "https://www.facebook.com/profile.php?id=100064558065480"
 discord: ""

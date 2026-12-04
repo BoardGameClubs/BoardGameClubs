@@ -10,7 +10,7 @@ location:
   lat: 51.4653397
   lng: 5.545897
 cost: "Free"
-image: "https://themeeplepeople.nl/assets/images/meeplepeople-logo-black.png"
+image: "meeple-people-nuenen.png"
 website: "https://themeeplepeople.nl/"
 facebook: ""
 discord: ""

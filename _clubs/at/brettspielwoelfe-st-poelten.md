@@ -10,7 +10,7 @@ location:
   lat: 48.1723307
   lng: 15.6309903
 cost: "Free"
-image: "https://static.wixstatic.com/media/c9ea3a_8fd219f587484a99855f81cf231309e1~mv2.png"
+image: "brettspielwoelfe-st-poelten.png"
 website: "https://www.brettspielwoelfe.com/"
 facebook: ""
 discord: ""

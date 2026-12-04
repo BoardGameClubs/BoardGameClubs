@@ -6,11 +6,11 @@ time: "19:00 - 23:00"
 frequency: "Weekly"
 location:
   name: "Dieren"
-  address: "Grand Café Theothorne, Callunaplein 77, Dieren"
-  lat: 52.0440269
-  lng: 6.1045395
+  address: "Grand Café Theothorne, Callunaplein 77, 6951 CN Dieren"
+  lat: 52.051353
+  lng: 6.101173
 cost: "Free"
-image: "https://www.spellenclubdieren.nl/wp-content/uploads/2022/09/Logo-spellenclubdieren@4x.png"
+image: "spellenclub-dieren.png"
 website: "https://www.spellenclubdieren.nl/"
 facebook: ""
 discord: ""

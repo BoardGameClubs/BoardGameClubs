@@ -11,7 +11,7 @@ location:
   lat: 46.1279548
   lng: 7.1736179
 cost: "Free"
-image: "https://www.sdjsaxon.ch/resources/1458459_386324434842777_1560809217_n.jpg"
+image: "le-seigneur-du-jeu.jpg"
 website: "http://www.sdjsaxon.ch"
 meetup: ""
 facebook: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.317211
   lng: 4.8661107
 cost: "Free"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioyUJqe9cygR8sShIji6saN7McBMivo2xdqxgJG93Lj_vLVd1ZDr3YPZ4kRqnl11feoHqcGJiHD4-TSRIwFEMmXTeBU7VuOJYhQxx0u2AJdq8IMgeNcXf3I-sLCQRe_uQ_R0GZBk_cXkM/s1600/Hoofding+blog.png"
+image: "spelhamels-beerse.png"
 website: "http://spelhamels.blogspot.com/p/contact.html"
 facebook: "https://www.facebook.com/spelhamels"
 discord: ""

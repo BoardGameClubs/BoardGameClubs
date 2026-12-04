@@ -10,7 +10,7 @@ location:
   lat: 52.228039
   lng: 6.8951693
 cost: "Free"
-image: "https://orderofthedice.nl/wp-content/uploads/2024/11/IMG_20240914_183341-scaled-e1757684610194.jpg"
+image: "order-of-the-dice.jpg"
 website: "https://orderofthedice.nl/"
 facebook: ""
 discord: ""

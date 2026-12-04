@@ -10,7 +10,7 @@ location:
   lat: 51.985283
   lng: 5.6610597
 cost: "Free"
-image: "https://wageningenboardgamers.com/wp-content/uploads/2025/07/WBG_Final_Sq.png"
+image: "wageningen-boardgamers.png"
 website: "https://wageningenboardgamers.com"
 facebook: ""
 discord: ""

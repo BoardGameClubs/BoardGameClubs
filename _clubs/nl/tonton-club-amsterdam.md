@@ -10,7 +10,7 @@ location:
   lat: 52.3860447
   lng: 4.8635418
 cost: "Free"
-image: "https://tontonclub.nl/wp-content/uploads/2026/05/fun-to-play-scaled.webp"
+image: "tonton-club-amsterdam.jpg"
 website: "https://tontonclub.nl/"
 facebook: ""
 discord: ""

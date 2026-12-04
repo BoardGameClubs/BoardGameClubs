@@ -11,7 +11,7 @@ location:
   lat: 45.7794323
   lng: 9.0960792
 cost: "Free"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl1hCPIF_hu1nuU5ZzWynQzx7WDbLUdoXNHkwNtWD0XV2Qp1axubT5DVqII1Y1kgZcUfcHOujlisR-LZXoiz1Eyci4ygEsqxSM-KjhnhMSV7RSA3nzEVedoKoLJFcvFp904xo4VL0FyTY/s800/giocatori-di-ruolo-como.jpg"
+image: "ludoteca-di-como.jpg"
 website: "http://ludoteca-como.blogspot.com"
 instagram: "https://www.instagram.com/ludotecadicomo"
 meetup: ""

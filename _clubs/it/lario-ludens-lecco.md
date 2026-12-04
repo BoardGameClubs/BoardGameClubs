@@ -11,7 +11,7 @@ location:
   lat: 45.80787
   lng: 9.42452
 cost: "Free"
-image: "https://files.supersite.aruba.it/media/32916_bf0701b57c92f1d7764eb19609838a04aa9753fd.jpeg/v1/w_481,h_0/508666199_1141318864690432_161938402722303402_n-768x768.jpeg"
+image: "lario-ludens-lecco.jpg"
 website: "https://larioludens.it/"
 instagram: "https://www.instagram.com/larioludens/"
 meetup: ""

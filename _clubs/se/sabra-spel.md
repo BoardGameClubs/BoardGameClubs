@@ -11,7 +11,7 @@ location:
   lat: 57.7826137
   lng: 14.1617876
 cost: "Free"
-image: "https://se-ebas-sverok.s3.eu-north-1.amazonaws.com/F120302-5/F120302-5.jpg"
+image: "sabra-spel.jpg"
 website: "https://ebas.sverok.se/forening/SaBraSpel"
 meetup: ""
 facebook: ""

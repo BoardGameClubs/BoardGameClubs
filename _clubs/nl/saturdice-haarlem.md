@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Haarlem"
   address: "Godfried van Bouillonstraat 70, 2033 NH, Haarlem"
-  lat: 52.3880469
-  lng: 4.6362037
+  lat: 52.374096
+  lng: 4.6516013
 cost: "€3 entrance (cash)"
-image: "https://saturdice.nl/images/saturdiceteam2thumb.jpg"
+image: "saturdice-haarlem.jpg"
 website: "https://saturdice.nl/"
 facebook: ""
 discord: "https://discord.saturdice.nl"

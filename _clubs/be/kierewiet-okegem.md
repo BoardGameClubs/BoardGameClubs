@@ -10,7 +10,7 @@ location:
   lat: 50.8568654
   lng: 4.0529425121188
 cost: "Free"
-image: "https://kierewiet.net/wp-content/uploads/2024/10/Logo-Kierewiet.png"
+image: "kierewiet-okegem.png"
 website: "https://kierewiet.net/"
 facebook: "https://www.facebook.com/SpellenclubKierewiet/"
 discord: ""

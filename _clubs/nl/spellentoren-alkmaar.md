@@ -10,7 +10,7 @@ location:
   lat: 52.6314224
   lng: 4.7420873
 cost: "Free"
-image: "https://irp-cdn.multiscreensite.com/721ecbbe/dms3rep/multi/Spellentoren-382x386.gif"
+image: "spellentoren-alkmaar.png"
 website: "https://www.despellentoren.nl/"
 facebook: "https://www.facebook.com/despellentorenalkmaar"
 discord: ""

@@ -10,7 +10,7 @@ location:
   lat: 51.118086
   lng: 5.2558615
 cost: "Free"
-image: "https://de-witte-ridder.be/wp-content/uploads/2026/02/cropped-WitteRidderLogoKleurHR.png"
+image: "witte-ridder-leopoldsburg.png"
 website: "http://www.de-witte-ridder.be/"
 facebook: "https://www.facebook.com/DeWitteRidderLBG/"
 discord: ""

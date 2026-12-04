@@ -10,7 +10,7 @@ location:
   lat: 51.2555974
   lng: 4.4414831
 cost: "Free"
-image: "https://impro.usercontent.one/appid/oneComWsb/domain/forumfederatie.be/media/forumfederatie.be/onewebmedia/logo%20Forum%20Merksem.png"
+image: "forum-merksem.png"
 website: "https://forumfederatie.be/spellenclubs/provincie-antwerpen/2170-merksem"
 facebook: ""
 discord: ""

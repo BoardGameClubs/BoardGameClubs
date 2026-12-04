@@ -11,7 +11,7 @@ location:
   lat: 41.91128
   lng: 12.44811
 cost: "Free"
-image: "https://www.goblins.net/files/images/tdglogoroma-scudo-50perc.jpg"
+image: "tana-dei-goblin-roma.jpg"
 website: "http://www.goblins.net"
 instagram: "https://www.instagram.com/tdg_roma/"
 meetup: ""

@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Zulte"
   address: "Fiertelhof, Staatsbaan 149, 9870 Zulte"
-  lat: 50.92156
-  lng: 3.4448429
+  lat: 50.9213969
+  lng: 3.4436984
 cost: "Free"
-image: "https://spelosaurus.be/wp-content/uploads/2025/02/spelosaurus_logo_horizontaal_donker_herwerkt.png"
+image: "de-spelosaurus.png"
 website: "https://spelosaurus.be/"
 facebook: "https://www.facebook.com/spelosaurus"
 discord: ""

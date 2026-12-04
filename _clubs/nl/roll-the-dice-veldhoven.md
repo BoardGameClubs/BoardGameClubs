@@ -10,7 +10,7 @@ location:
   lat: 51.4254951
   lng: 5.3849031
 cost: "€2 per evening"
-image: "https://www.rollthedice.nl/wp-content/uploads/2016/04/roll-the-dice.png"
+image: "roll-the-dice-veldhoven.png"
 website: "https://www.rollthedice.nl/"
 facebook: ""
 discord: ""

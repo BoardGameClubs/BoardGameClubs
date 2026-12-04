@@ -10,7 +10,7 @@ location:
   lat: 50.8359893
   lng: 3.3983902
 cost: "€1"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnXBSL7ntNqDNT-2qs3X0WWs7M-gLZl9SW2BrS-SmICtZbkx6xjpvsz3IdGdSgmWO5VEIcZnxpHzQgYcZqsgFMZLWcGvo4TXm4Y9QxxEQItU0Ot4IqkB3gt5yHgvlQczusyJV58BxjwCk"
+image: "pionisten-vichte.jpg"
 website: "https://depionisten.blogspot.com/"
 facebook: ""
 discord: ""

@@ -11,7 +11,7 @@ location:
   lat: 37.3926944
   lng: -5.9953959
 cost: "Free"
-image: "https://queremosjugar.com/wp-content/uploads/2021/08/300x300-298x300-1.png"
+image: "queremos-jugar-sevilla.png"
 website: "https://queremosjugar.com/"
 meetup: ""
 facebook: ""

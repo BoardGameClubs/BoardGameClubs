@@ -10,7 +10,7 @@ location:
   lat: 52.0791048
   lng: 4.3119736
 cost: "Free"
-image: "https://tabletopkingdom.nl/logo.jpg"
+image: "tabletop-kingdom-den-haag.jpg"
 website: "https://tabletopkingdom.nl/"
 facebook: ""
 discord: ""

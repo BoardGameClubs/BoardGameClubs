@@ -10,7 +10,7 @@ location:
   lat: 51.1284639
   lng: 4.3332432
 cost: "Free"
-image: "https://impro.usercontent.one/appid/oneComWsb/domain/forumfederatie.be/media/forumfederatie.be/onewebmedia/logo_de_scheve_meeple_wit.png"
+image: "forum-schelle.png"
 website: ""
 facebook: "https://www.facebook.com/ForumSchelle"
 discord: ""

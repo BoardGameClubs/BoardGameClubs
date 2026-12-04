@@ -7,8 +7,8 @@ frequency: "Monthly"
 location:
   name: "Kontich"
   address: "Bibliotheek Kontich, Sint-Jansplein 8, 2550 Kontich"
-  lat: 51.1296684
-  lng: 4.4509705
+  lat: 51.1341829
+  lng: 4.4465382
 cost: "Free"
 image: ""
 website: "https://www.forumfederatie.be/spellenclubs/provincie-antwerpen/2550-kontich"

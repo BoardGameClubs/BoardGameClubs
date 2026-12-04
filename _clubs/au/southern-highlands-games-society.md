@@ -8,8 +8,8 @@ frequency: "Fortnightly"
 location:
   name: "Scout Hall"
   address: "7 Louisa Street, Mittagong NSW 2575"
-  lat: -34.4469474
-  lng: 150.4536311
+  lat: -34.4469289
+  lng: 150.4536364
 cost: "$10/day, first day free"
 image: ""
 website: ""

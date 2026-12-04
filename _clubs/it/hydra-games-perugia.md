@@ -11,7 +11,7 @@ location:
   lat: 43.11125
   lng: 12.28346
 cost: "Free"
-image: "https://2024.play-modena.it/index.php/assets/Uploads/1519727119_Hidra.PNG"
+image: "hydra-games-perugia.png"
 website: "https://linktr.ee/hydragames"
 instagram: "https://www.instagram.com/hydragamespg/"
 meetup: ""

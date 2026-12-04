@@ -10,7 +10,7 @@ location:
   lat: 47.4122115
   lng: 15.2693321
 cost: "Free"
-image: "https://spielefreunde.at/wp-content/uploads/2024/02/cropped-Spielefreunde-Logo.png"
+image: "spielebegeisterte-bruck.png"
 website: "https://spielefreunde.at"
 facebook: ""
 discord: ""

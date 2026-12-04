@@ -11,7 +11,7 @@ location:
   lat: 55.4035078
   lng: 11.3482029
 cost: "Free"
-image: "https://www.sfoh.dk/assets/sfoh-logo.png"
+image: ""
 website: "https://www.sfoh.dk/"
 meetup: ""
 facebook: ""

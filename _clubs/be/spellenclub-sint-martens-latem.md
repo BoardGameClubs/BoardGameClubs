@@ -10,7 +10,7 @@ location:
   lat: 50.9972633
   lng: 3.6049633
 cost: "€5 per year"
-image: "https://graph.facebook.com/spellenclubSML/picture?type=large"
+image: "spellenclub-sint-martens-latem.jpg"
 website: "https://www.facebook.com/spellenclubSML"
 facebook: "https://www.facebook.com/spellenclubSML"
 discord: ""

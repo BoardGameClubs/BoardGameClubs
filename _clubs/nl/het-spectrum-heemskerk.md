@@ -10,7 +10,7 @@ location:
   lat: 52.5118172
   lng: 4.6709223
 cost: "€1.50"
-image: "https://spelenaandekust.nl/wp-content/uploads/2025/02/logo6-witte-achtergrond.png"
+image: "het-spectrum-heemskerk.png"
 website: "https://www.spelenaandekust.nl/"
 facebook: "https://www.facebook.com/groups/1536371533755462"
 discord: ""

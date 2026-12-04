@@ -11,7 +11,7 @@ location:
   lat: 41.3461265
   lng: 1.6979398
 cost: "Free"
-image: "https://i0.wp.com/jugairesdelpenedes.wordpress.com/wp-content/uploads/2019/09/69670599_2162121940755385_4142882735976873984_o.jpg?fit=1200%2C900&ssl=1"
+image: "jugaires-del-penedes.jpg"
 website: "https://jugairesdelpenedes.wordpress.com/"
 meetup: ""
 facebook: ""

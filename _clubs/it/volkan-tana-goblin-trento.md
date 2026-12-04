@@ -11,7 +11,7 @@ location:
   lat: 46.0650908
   lng: 11.1222735
 cost: "Free"
-image: "https://volkantdg.it/wp-content/uploads/2026/05/1f82a36f726caf03ccde8edb8908be7b-HKOVxE.tmp_.jpg"
+image: "volkan-tana-goblin-trento.jpg"
 website: "http://volkantdg.it"
 instagram: "https://www.instagram.com/volkan_tdg_trento/"
 meetup: ""

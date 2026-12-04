@@ -11,7 +11,7 @@ location:
   lat: -26.6845929
   lng: 153.0550097
 cost: "Free"
-image: "https://theboardgamers.org/wp-content/ata-images/boardgamers_logo_403x149.png"
+image: "the-boardgamers-buderim.png"
 website: "http://theboardgamers.org"
 meetup: ""
 facebook: ""

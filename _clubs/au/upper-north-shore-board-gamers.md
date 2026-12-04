@@ -7,9 +7,9 @@ time: "6:00pm - 2:00am"
 frequency: "Weekly"
 location:
   name: "Hornsby RSL"
-  address: "Hornsby RSL, Hornsby NSW 2077"
-  lat: -33.7024803
-  lng: 151.0969895
+  address: "3 William St, Hornsby NSW 2077"
+  lat: -33.7039068
+  lng: 151.0968799
 cost: "Free"
 image: ""
 website: ""

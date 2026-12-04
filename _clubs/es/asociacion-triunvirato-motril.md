@@ -11,7 +11,7 @@ location:
   lat: 36.7489747
   lng: -3.5180363
 cost: "10 €/mes (cuota de socio)"
-image: "https://triunvirato.org/share-card-20260727f.jpg?v=20260727f"
+image: "asociacion-triunvirato-motril.jpg"
 website: "https://triunvirato.org"
 meetup: ""
 facebook: ""

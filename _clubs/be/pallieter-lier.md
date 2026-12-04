@@ -8,9 +8,9 @@ location:
   name: "Lier"
   address: "La Chasse à la canette, Zimmerplein 12, 2500, Lier"
   lat: 51.1293417
-  lng: 4.5676079
+  lng: 4.5701882
 cost: "Free"
-image: "http://spellenclubpallieter.be/SP_txt%202.jpg"
+image: "pallieter-lier.jpg"
 website: "http://spellenclubpallieter.be"
 facebook: "https://www.facebook.com/spellenclubpallieter"
 discord: ""

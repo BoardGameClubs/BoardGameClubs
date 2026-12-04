@@ -10,7 +10,7 @@ location:
   lat: 51.4262499
   lng: 4.4682317
 cost: "Free"
-image: "https://jurgenneys.be/dobbeltoren/assets/logo.png"
+image: "dobbeltoren-essen.png"
 website: "https://dobbeltoren.be/"
 facebook: "https://www.facebook.com/groups/290471610997147"
 discord: ""

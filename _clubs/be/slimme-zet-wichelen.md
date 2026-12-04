@@ -10,7 +10,7 @@ location:
   lat: 51.0020065
   lng: 3.984335
 cost: "Free"
-image: "https://www.deslimmezet.be/wp-content/uploads/2022/02/197606152_4640583605971236_5857583429224062450_n-1.jpg"
+image: "slimme-zet-wichelen.jpg"
 website: "https://www.deslimmezet.be/"
 facebook: "https://www.facebook.com/deslimmezet"
 discord: ""

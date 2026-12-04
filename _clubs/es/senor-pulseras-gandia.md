@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "Consell dels Joves-Gandía, Alqueria Laborde"
   address: "Camí Fondo / Av. del Grau s/n, Gandia"
-  lat: 38.968032
-  lng: -0.1844671
+  lat: 38.9740275
+  lng: -0.1732301
 cost: "Free"
 image: ""
 website: "https://pulserasrol.es/"

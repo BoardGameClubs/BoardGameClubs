@@ -10,7 +10,7 @@ location:
   lat: 51.0406085
   lng: 3.7057653
 cost: "€2"
-image: "https://www.meeples.be/assets/og-banner.png"
+image: "spellenclub-meeples-gent.png"
 website: "https://www.meeples.be/"
 facebook: "https://www.facebook.com/groups/meeples/"
 discord: ""

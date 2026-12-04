@@ -10,7 +10,7 @@ location:
   lat: 50.7294033
   lng: 4.2949501
 cost: "€2"
-image: "https://www.spelinzicht.be/images/logoKlein.jpg"
+image: "spelinzicht-dworp.jpg"
 website: "https://www.spelinzicht.be/"
 facebook: ""
 discord: ""

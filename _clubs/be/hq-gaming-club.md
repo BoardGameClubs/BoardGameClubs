@@ -11,7 +11,7 @@ location:
   lat: 51.1643415
   lng: 4.1539999
 cost: "€50/year (First 3 Sessions Free)"
-image: "https://hqgames.be/img/gallery/hq-gaming-club-photo-gallery-1.jpg?v=1.0.1"
+image: "hq-gaming-club.jpg"
 website: "https://www.hqgames.be"
 meetup: ""
 facebook: "https://www.facebook.com/HqGamingClub"

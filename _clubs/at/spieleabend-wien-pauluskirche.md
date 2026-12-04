@@ -7,8 +7,8 @@ frequency: "Twice monthly"
 location:
   name: "Pauluskirche"
   address: "Sebastianplatz 4, 1030 Wien"
-  lat: 48.1999644
-  lng: 16.3892829
+  lat: 48.1999639
+  lng: 16.3892769
 cost: "Free"
 image: ""
 website: ""

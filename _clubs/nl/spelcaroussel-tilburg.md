@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Tilburg"
   address: "Professor Verbernelaan 10-14, 5037 AE Tilburg"
-  lat: 51.5696698
-  lng: 5.0459656
+  lat: 51.562307
+  lng: 5.0543442
 cost: "€2 per evening / €15 per year"
-image: "https://www-static.despelcarrousel.nl/wp-content/uploads/2015/06/IMG_3393-1024x768.jpg"
+image: "spelcaroussel-tilburg.jpg"
 website: "https://www.despelcarrousel.nl/"
 facebook: "https://www.facebook.com/Spelcarrousel"
 discord: ""

@@ -11,7 +11,7 @@ location:
   lat: 46.46911
   lng: 11.33194
 cost: "Free"
-image: "https://image.jimcdn.com/app/cms/image/transf/dimension=427x10000:format=png/path/s0957908ec61a4ce1/image/i8925f0d2a22a63ad/version/1790863237/image.png"
+image: ""
 website: "https://www.dinx.it"
 meetup: ""
 facebook: "https://www.facebook.com/DinxSpieleverein"

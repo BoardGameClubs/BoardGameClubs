@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "El Dragón de Madera"
   address: "Calle Pepita Serrador 3, local 6, Granada"
-  lat: "37.1887735"
-  lng: "-3.6274555"
+  lat: 37.1887735
+  lng: -3.6274555
 cost: "Free"
 image: ""
 website: ""

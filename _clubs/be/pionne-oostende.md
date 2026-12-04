@@ -10,7 +10,7 @@ location:
   lat: 51.2108333
   lng: 2.9146419
 cost: "Free"
-image: "https://impro.usercontent.one/appid/oneComWsb/domain/pionne.be/media/pionne.be/onewebmedia/test2.jpg"
+image: "pionne-oostende.jpg"
 website: "https://pionne.be/"
 facebook: "https://www.facebook.com/groups/313777798957619"
 discord: ""

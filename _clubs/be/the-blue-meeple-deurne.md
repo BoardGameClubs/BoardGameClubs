@@ -10,7 +10,7 @@ location:
   lat: 51.2039127
   lng: 4.463114849512
 cost: "Free"
-image: "https://www.thebluemeeple.be/wp-content/uploads/2022/08/Logo_TheBlueMeeple.jpg"
+image: "the-blue-meeple-deurne.jpg"
 website: "https://www.thebluemeeple.be/"
 facebook: ""
 discord: ""

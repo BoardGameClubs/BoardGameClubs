@@ -10,7 +10,7 @@ location:
   lat: 51.9159519
   lng: 4.4389807
 cost: "€12.50"
-image: "https://pioniersvanhetwesten.wordpress.com/wp-content/uploads/2025/10/img-20250705-wa0010-edited.jpg"
+image: "pioniers-van-het-westen-rotterdam.jpg"
 website: "https://pioniersvanhetwesten.wordpress.com/"
 facebook: ""
 discord: ""

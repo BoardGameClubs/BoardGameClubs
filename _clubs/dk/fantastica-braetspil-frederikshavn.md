@@ -11,7 +11,7 @@ location:
   lat: 57.4221368
   lng: 10.5130326
 cost: "Free"
-image: "https://fantastica.dk/wp-content/uploads/2023/01/Fantasica-Logo-1-300x300.png"
+image: "fantastica-braetspil-frederikshavn.png"
 website: "https://fantastica.dk/"
 meetup: ""
 facebook: "https://www.facebook.com/groups/182087539053477/"

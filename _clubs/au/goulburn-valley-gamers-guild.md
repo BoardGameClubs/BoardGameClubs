@@ -11,7 +11,7 @@ location:
   lat: -36.41966
   lng: 145.39208
 cost: "Free"
-image: "https://assets.cdn.filesafe.space/AP4yjczsR8iuLQaVCZj9/media/65ba16350dbca1eaae58a4ef.png"
+image: "goulburn-valley-gamers-guild.png"
 website: "https://gvgg.org.au"
 meetup: ""
 facebook: "https://www.facebook.com/goulburnvalleygamersguild"

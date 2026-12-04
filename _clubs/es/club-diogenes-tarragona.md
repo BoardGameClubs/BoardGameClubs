@@ -11,7 +11,7 @@ location:
   lat: 41.1145121
   lng: 1.2493976
 cost: "Free"
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjS1N6Kg3Pz2p9t3Jl7s9AVwwIeRLOAilWY8Pf6w9ZvfTEkkE8nFU9axY33O8ykIwA8MsijhzgE8YFMh2bRuFQYqJbC0zFKNPUsX2yEvzjUEDl9jtdP4girNyndgOPmkTwZdJP46hb6hf4/s878/header_web_associacio_ludica_i_cultural_club_diogenes_tarragona.png"
+image: "club-diogenes-tarragona.png"
 website: "https://www.clubdiogenestarragona.org/"
 meetup: ""
 facebook: ""

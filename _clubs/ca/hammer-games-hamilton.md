@@ -11,7 +11,7 @@ location:
   lat: 43.2557206
   lng: -79.8711024
 cost: "Free"
-image: "https://www.hammercon.ca/wp-content/uploads/2026/08/cropped-1111.png"
+image: "hammer-games-hamilton.png"
 website: "https://www.hammercon.ca"
 meetup: ""
 facebook: "https://www.facebook.com/groups/hammergames/"

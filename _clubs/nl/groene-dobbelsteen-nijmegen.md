@@ -10,7 +10,7 @@ location:
   lat: 51.8450771
   lng: 5.8357281
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/1/b/1/1/highres_458346929.jpeg"
+image: "groene-dobbelsteen-nijmegen.png"
 website: "https://www.facebook.com/DeGroeneDobbelsteen/?locale=nl_NL"
 facebook: ""
 discord: ""

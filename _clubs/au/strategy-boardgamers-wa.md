@@ -8,8 +8,8 @@ frequency: "Monthly"
 location:
   name: "Rhein Donau Club"
   address: "108-110 North Lake Rd, Myaree WA 6154"
-  lat: -32.0425433
-  lng: 115.8162134
+  lat: -32.0426699
+  lng: 115.8162502
 cost: "Members only, prospective members free for 2-3 visits"
 image: ""
 website: "https://www.rheindonau.com.au/group/strategy-boardgamers-wa/"

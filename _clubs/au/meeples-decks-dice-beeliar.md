@@ -8,10 +8,10 @@ frequency: "Fortnightly"
 location:
   name: "Beeliar Community Centre"
   address: "33 Lakefront Ave, Beeliar WA 6164"
-  lat: -32.13608410000001
-  lng: 115.811645
+  lat: -32.132846
+  lng: 115.8172231
 cost: "$5"
-image: "https://www.meeplesdecksanddice.com.au/uploads/1/3/9/3/139301480/logo-text-only_orig.png"
+image: "meeples-decks-dice-beeliar.png"
 website: "https://www.meeplesdecksanddice.com.au"
 meetup: "https://www.meetup.com/meeples-decks-dice/"
 facebook: ""

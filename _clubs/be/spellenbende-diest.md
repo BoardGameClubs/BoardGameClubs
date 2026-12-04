@@ -10,7 +10,7 @@ location:
   lat: 51.0032637
   lng: 5.0842924
 cost: "Free"
-image: "https://spellenbende.be/img/spellenbende.png"
+image: "spellenbende-diest.png"
 instagram: "http://www.instagram.com/de_spellenbende_diest"
 website: "http://spellenbende.be"
 facebook: "https://www.facebook.com/De-Spellenbende-Diest-1640074736275820/"

@@ -11,7 +11,7 @@ location:
   lat: 40.4475388
   lng: -3.6994515
 cost: "Free"
-image: "https://www.clubdragon.com/wp-content/uploads/2018/09/logo-club-dragon-AZUL-TRANS.png"
+image: "club-dragon-madrid.png"
 website: "http://www.clubdragon.com"
 meetup: ""
 facebook: ""

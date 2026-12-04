@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "Jupiter Castellón"
   address: "Carrer de Segarra Ribes 1, 12005 Castelló de la Plana"
-  lat: "39.9815243"
-  lng: "-0.0350698"
+  lat: 39.9815243
+  lng: -0.0350698
 cost: "Free"
 image: ""
 website: "https://www.jupiterjuegos.com/pagina/jupiter-castellon"

@@ -6,12 +6,12 @@ days: ["Various"]
 time: ""
 frequency: "Fortnightly"
 location:
-  name: "Mission: Fun & Games, St. Albert"
-  address: "Edmonton, Alberta"
-  lat: 53.5461663
-  lng: -113.4937355
+  name: "Mission: Fun & Games"
+  address: "560 St Albert Trail, St. Albert, AB T8N 6A7"
+  lat: 53.6513067
+  lng: -113.6297053
 cost: "Free"
-image: "https://www.ebgl.org/images/ebgl_header.jpg"
+image: "edmonton-board-gaming-league.jpg"
 website: "https://www.ebgl.org/"
 meetup: ""
 facebook: "https://www.facebook.com/Edmonton-Board-Gaming-League-1166405873424318/"

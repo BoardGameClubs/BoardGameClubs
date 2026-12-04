@@ -10,7 +10,7 @@ location:
   lat: 52.1072387
   lng: 5.0101563
 cost: "Free"
-image: "https://www.dobbelix.nl/wp-content/uploads/2019/03/cropped-Dobbelix_2.png"
+image: "dobbelix-vleuten.png"
 website: "https://www.dobbelix.nl/"
 facebook: "https://www.facebook.com/dobbelixvleuten/"
 discord: ""

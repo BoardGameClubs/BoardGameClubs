@@ -11,7 +11,7 @@ location:
   lat: 41.1606988
   lng: -8.6280722
 cost: "Free"
-image: "https://boardgamersporto.com/logo.webp"
+image: "boardgamers-porto.png"
 website: "https://boardgamersporto.com"
 meetup: ""
 facebook: "https://www.facebook.com/BoardgamersPorto"

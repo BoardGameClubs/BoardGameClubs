@@ -10,7 +10,7 @@ location:
   lat: 51.176861
   lng: 4.3455309
 cost: "Free"
-image: "https://gravenhof.antwerpen.be/assets-proxy/104b63b5-08d4-4474-b7cf-0a0640c72308"
+image: "spel-2660-hoboken.jpg"
 website: "https://gravenhof.antwerpen.be/spel-2660"
 facebook: ""
 discord: ""

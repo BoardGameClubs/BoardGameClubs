@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "AMS"
   address: "Calle Martínez Izquierdo 3, 28028 Madrid"
-  lat: 40.4346864
-  lng: -3.6671774
+  lat: 40.432465
+  lng: -3.6719135
 cost: "Free"
 image: ""
 website: ""

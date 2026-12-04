@@ -7,10 +7,10 @@ frequency: "Monthly"
 location:
   name: "Oedelem"
   address: "Het Schepenhuys, Markt 1, 8730 Oedelem"
-  lat: 51.1274736
-  lng: 3.369592
+  lat: 51.169153
+  lng: 3.3387858
 cost: "€2 (first visit free)"
-image: "https://speelanderthalers.be/favicon.png"
+image: "speelanderthalers-beernem.png"
 website: "https://speelanderthalers.be/"
 facebook: "https://www.facebook.com/groups/199627676809214"
 discord: ""

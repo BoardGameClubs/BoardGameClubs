@@ -10,7 +10,7 @@ location:
   lat: 52.0641815
   lng: 5.133733
 cost: "Free"
-image: "https://bordspelgroeplunetten.nl/wp-content/uploads/2020/03/cropped-1fNKTsRz_400x400-1.jpg"
+image: "bordspelgroep-lunetten.jpg"
 website: "https://bordspelgroeplunetten.nl/"
 facebook: "https://www.facebook.com/groups/BordspelgroepLunetten/"
 discord: "https://discord.gg/pkzEMa53jF"

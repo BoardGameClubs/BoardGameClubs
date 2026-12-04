@@ -11,7 +11,7 @@ location:
   lat: 38.4102285
   lng: -0.5163312
 cost: "Free"
-image: "https://i.servimg.com/u/f86/13/86/43/11/logo10.png"
+image: "club-doble-seis-san-vicente.png"
 website: "http://dobleseis.foroactivo.com"
 meetup: ""
 facebook: ""

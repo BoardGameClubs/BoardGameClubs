@@ -11,7 +11,7 @@ location:
   lat: 49.1460392
   lng: -0.485231
 cost: "Free"
-image: "https://mouen.fr/wp-content/uploads/2020/10/AmuzMouen-768x1024.jpg"
+image: "amuz-mouen.jpg"
 website: ""
 meetup: ""
 facebook: "https://www.facebook.com/Amuzmouen/"

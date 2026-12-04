@@ -6,9 +6,9 @@ time: "19:45"
 frequency: "Fortnightly"
 location:
   name: "Schalkhaar"
-  address: "Wijkraad de Bekkumer 'De Uithoek', Ramelestraat 4, Deventer"
-  lat: 52.2669992
-  lng: 6.2094622
+  address: "Wijkraad de Bekkumer 'De Uithoek', Ramelestraat 4, 7416 WV Deventer"
+  lat: 52.259421
+  lng: 6.1801199
 cost: "€2 entry"
 image: ""
 website: "http://spellenclubdeventer.nl/"

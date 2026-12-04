@@ -11,7 +11,7 @@ location:
   lat: 44.5028502
   lng: 11.335177
 cost: "Free"
-image: "https://exhibitors.bolognafiere.it/media/logo/logo_67dc767abddf6.png"
+image: "la-gilda-bologna.png"
 website: "https://linktr.ee/lagilda"
 instagram: "https://www.instagram.com/lagildadelcassero/"
 meetup: ""

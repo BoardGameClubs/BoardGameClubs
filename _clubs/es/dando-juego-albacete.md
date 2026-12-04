@@ -8,8 +8,8 @@ frequency: "Weekly"
 location:
   name: "Dando Juego Albacete"
   address: "C/ Agustina de Aragón 67 (esquina c/ Badajoz), 02006 Albacete"
-  lat: "38.993658"
-  lng: "-1.8747116"
+  lat: 38.993658
+  lng: -1.8747116
 cost: "Free"
 image: ""
 website: "https://dandojuegoab.blogspot.com/"

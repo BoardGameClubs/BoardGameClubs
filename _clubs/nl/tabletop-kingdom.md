@@ -10,7 +10,7 @@ location:
   lat: 52.3789462
   lng: 4.6338374
 cost: "Free"
-image: "https://tabletopkingdom.nl/logo.jpg"
+image: "tabletop-kingdom.jpg"
 website: "https://tabletopkingdom.nl/"
 facebook: ""
 discord: ""

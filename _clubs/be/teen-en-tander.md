@@ -7,8 +7,8 @@ frequency: "Monthly"
 location:
   name: "Torhout"
   address: "Kinderboerderij d'Oude Smelterij, Ieperse Heerweg 5, 8820, Torhout"
-  lat: 51.0676298
-  lng: 3.0988645
+  lat: 51.0538291
+  lng: 3.0954338
 cost: "€1"
 image: ""
 website: "https://www.facebook.com/groups/teenentander/"

@@ -10,7 +10,7 @@ location:
   lat: 51.6644047
   lng: 4.527887
 cost: "Free"
-image: "https://m44brigade.nl/wp-content/uploads/2025/11/M44-DO26-poster-lowlow2026-11-14-722x1024.jpg"
+image: "m44-brigade-klundert.jpg"
 website: "http://m44brigade.nl"
 facebook: ""
 discord: ""

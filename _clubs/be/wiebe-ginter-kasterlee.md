@@ -10,7 +10,7 @@ location:
   lat: 51.2319833
   lng: 4.9768728
 cost: "€2"
-image: "https://graph.facebook.com/wiebeginter/picture?type=large"
+image: "wiebe-ginter-kasterlee.jpg"
 website: "https://wiebeginter.mailchimpsites.com/"
 facebook: "https://www.facebook.com/wiebeginter/"
 discord: ""

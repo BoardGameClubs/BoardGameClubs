@@ -11,7 +11,7 @@ location:
   lat: 47.09706552854943
   lng: 8.36924499689431
 cost: "5 CHF non-members / 7 CHF families, free for members"
-image: "https://usercontent.one/wp/www.spielbar-rontal.ch/wp-content/uploads/2025/02/Transparent-Background_FullTransparent.png"
+image: "spielbar-rontal.png"
 website: "https://www.spielbar-rontal.ch/"
 meetup: ""
 facebook: ""

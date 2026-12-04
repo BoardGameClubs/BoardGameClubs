@@ -11,7 +11,7 @@ location:
   lat: 48.1001923
   lng: 16.4225838
 cost: "Free"
-image: "https://static.wixstatic.com/media/671513_196c10d234934e79a049ddd407963ba6~mv2.jpg"
+image: "rbtk-sportverein-maria-lanzendorf.jpg"
 website: "https://www.rbtkspielverein.at/"
 facebook: ""
 discord: ""

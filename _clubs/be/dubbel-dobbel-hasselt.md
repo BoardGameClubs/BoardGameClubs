@@ -10,7 +10,7 @@ location:
   lat: 50.9008314
   lng: 5.2981916
 cost: "€1"
-image: "https://primary.jwwb.nl/public/z/n/v/temp-tdmgakvgcxjhznvjgjyo/4rm110/a94934e58a3774a513def29c8bb20a48.png"
+image: "dubbel-dobbel-hasselt.png"
 website: "https://www.dubbeldobbel.be/"
 facebook: ""
 discord: ""

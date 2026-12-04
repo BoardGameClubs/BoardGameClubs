@@ -11,7 +11,7 @@ location:
   lat: 45.04742
   lng: 9.69516
 cost: "Free"
-image: "https://www.orizzonteventi.org/wp-content/uploads/2021/07/prima-foto-2.jpg"
+image: "orizzonte-degli-eventi-piacenza.jpg"
 website: "https://www.orizzonteventi.org/"
 instagram: "https://www.instagram.com/orizzontedeglieventiode/"
 meetup: ""

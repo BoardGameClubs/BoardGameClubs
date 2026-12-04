@@ -11,7 +11,7 @@ location:
   lat: 45.5018869
   lng: -73.56739189999999
 cost: "Free"
-image: "https://secure.meetupstatic.com/photos/event/9/e/e/a/600_519100682.jpeg"
+image: "montreal-games-meetup.jpg"
 website: "https://www.montrealgamesmeetup.org"
 meetup: "https://www.meetup.com/montreal-games-meetup/"
 facebook: ""

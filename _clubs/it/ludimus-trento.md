@@ -11,7 +11,7 @@ location:
   lat: 46.0625252
   lng: 11.1250716
 cost: "Free"
-image: "https://ludimus.it/static/img/logo.png"
+image: "ludimus-trento.png"
 website: "https://ludimus.it/"
 instagram: "https://www.instagram.com/ludimus.it"
 meetup: ""

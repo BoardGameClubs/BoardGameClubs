@@ -11,7 +11,7 @@ location:
   lat: 59.8585638
   lng: 17.6389267
 cost: "Free"
-image: "https://sites.google.com/sitesv-images-rt/APXyLQfLXyq4VquPvuPSKBrJGkk98e3e4qB69OfG_3pNADLr2NUwaTra4dnv4GZqlD1M2zKqOwCq2HM53iCrXwSyUjREjki_dB_dbOyEViu164dXG0Gw0xhwlqswHXtoUiRn_gyVyoqjyzy958rQ1542KqYXPUhvXlJz7m7OZIIFzA5Bg_lVl6jgvDqk1QD8ZdZYLxHNPlekR9L6KHu_MHXwFYjWI9qIIohsIw4a1v4X=w1280"
+image: ""
 website: "https://sites.google.com/view/sisa-uppsala"
 meetup: ""
 facebook: ""

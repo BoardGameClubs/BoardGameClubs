@@ -11,7 +11,7 @@ location:
   lat: 41.1512896
   lng: 1.1107657
 cost: "Free"
-image: "https://ajjrr.org/wp-content/uploads/2025/09/ajjrr-largo-NEGRO.png"
+image: "ajjrr-reus.png"
 website: "https://ajjrr.org/"
 meetup: ""
 facebook: ""

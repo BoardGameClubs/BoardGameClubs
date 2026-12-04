@@ -10,7 +10,7 @@ location:
   lat: 51.1435075
   lng: 3.1386216
 cost: "Free"
-image: "https://nieuws.spelenopzolder.be/wp-content/uploads/2026/12/SpelenOpZolder_Option4.png"
+image: "spelen-op-zolder-zedelgem.png"
 instagram: "https://www.instagram.com/spelen_op_zolder/"
 website: "https://www.spelenopzolder.be/"
 facebook: "https://www.facebook.com/spelenopzolder"

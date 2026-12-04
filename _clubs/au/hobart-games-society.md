@@ -11,7 +11,7 @@ location:
   lat: -42.84816
   lng: 147.31524
 cost: "Free"
-image: "https://hogs.org.au/themes/hogs2020/media/img/HoGS-Logo.png"
+image: "hobart-games-society.png"
 website: "https://hogs.org.au/"
 meetup: "https://www.meetup.com/3e899bcb-1cb6-4057-b8a6-70deabadad84/"
 facebook: "https://www.facebook.com/groups/hobart.games.society"

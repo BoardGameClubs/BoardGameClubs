@@ -8,10 +8,10 @@ frequency: "Weekly"
 location:
   name: "Centre Socioculturel Belleville"
   address: "26 rue Rébeval, 75019 Paris"
-  lat: 48.8741551
-  lng: 2.3779049
+  lat: 48.8741297
+  lng: 2.3778096
 cost: "Free"
-image: "https://ludomonde.fr/wp-content/uploads/2012/11/logo_Asso_LudoMonde_vert.jpg"
+image: "ludomonde.jpg"
 website: "https://ludomonde.fr/"
 meetup: ""
 facebook: ""

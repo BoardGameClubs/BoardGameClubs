@@ -10,7 +10,7 @@ location:
   lat: 50.921137
   lng: 5.3819679
 cost: "Free"
-image: "https://boardgaminginc.be/wp-content/uploads/2014/08/BGI-e1407922813489.png"
+image: "boardgaming-inc-diepenbeek.png"
 website: "https://boardgaminginc.be/"
 facebook: ""
 discord: ""

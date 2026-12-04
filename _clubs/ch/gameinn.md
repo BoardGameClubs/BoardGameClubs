@@ -11,7 +11,7 @@ location:
   lat: 47.0888693
   lng: 7.5322871
 cost: "Free"
-image: "https://gameinn.ch/assets/logo.webp"
+image: "gameinn.png"
 website: "https://gameinn.ch/"
 meetup: ""
 facebook: ""

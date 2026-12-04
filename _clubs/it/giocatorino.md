@@ -11,7 +11,7 @@ location:
   lat: 45.0703155
   lng: 7.6868552
 cost: "Free"
-image: "https://www.giocatorino.it/blog/wp-content/uploads/2020/04/cropped-GiocaTorinoGruppo-270x270.png"
+image: "giocatorino.png"
 website: "https://www.giocatorino.it"
 meetup: ""
 facebook: "https://www.facebook.com/giocatorino.it/"

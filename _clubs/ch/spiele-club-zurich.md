@@ -11,7 +11,7 @@ location:
   lat: 47.3885872
   lng: 8.4725531
 cost: "Free"
-image: "https://spiele-club.ch/wp-content/uploads/2026/11/logo_v_dark_500.png"
+image: "spiele-club-zurich.png"
 website: "https://www.spiele-club.ch/"
 meetup: ""
 facebook: ""

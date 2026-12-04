@@ -10,7 +10,7 @@ location:
   lat: 51.2068518
   lng: 4.2546103
 cost: "€2 per evening (first visit free; €10 individual / €15 family yearly)"
-image: "https://www-static.bokkensprong.be/wp-content/uploads/2026/09/bokkensprong_logo-scaled.png"
+image: "bokkensprong-beveren.png"
 website: "https://bokkensprong.be/"
 facebook: ""
 discord: ""

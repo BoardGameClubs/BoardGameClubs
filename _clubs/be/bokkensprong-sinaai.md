@@ -7,10 +7,10 @@ frequency: "Monthly (2nd Friday of the month)"
 location:
   name: "St. Niklaas"
   address: "Dienstencentrum de Schutterij, Vleeshouwerstraat 8B, 9112 Sinaai"
-  lat: 51.156541
-  lng: 4.0400084
+  lat: 51.1578201
+  lng: 4.0468562
 cost: "€2 per evening (first visit free; €10 individual / €15 family yearly)"
-image: "https://www-static.bokkensprong.be/wp-content/uploads/2026/09/bokkensprong_logo-scaled.png"
+image: "bokkensprong-sinaai.png"
 website: "https://bokkensprong.be/"
 facebook: ""
 discord: ""

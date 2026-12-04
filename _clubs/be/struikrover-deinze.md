@@ -10,7 +10,7 @@ location:
   lat: 50.9645242
   lng: 3.4597538
 cost: "€2"
-image: "https://mcusercontent.com/b71e889852ed3646e6f47f088/images/b7add21a-5e12-b220-31df-b2fd650b085d.png"
+image: "struikrover-deinze.png"
 website: "https://www.destruikrover.be"
 facebook: ""
 discord: ""

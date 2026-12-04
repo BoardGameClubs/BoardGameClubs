@@ -7,10 +7,10 @@ frequency: "Weekly"
 location:
   name: "Leeuwarden"
   address: "Kurioskerk, Julianalaan 38, 8932 AA Leeuwarden"
-  lat: 53.2085206
-  lng: 5.79187
+  lat: 53.1890239
+  lng: 5.7881955
 cost: "First 3 evenings free, then €3.50 per visit or €40/year membership (€25 youth to 16)"
-image: "https://www.ucpleeuwarden.nl/wp-content/themes/ucp-leeuwarden/assets/img/UCP_logo%20zwart%20transparant.png"
+image: "spellenvereniging-ucp.png"
 website: "https://www.ucpleeuwarden.nl/"
 facebook: ""
 discord: ""

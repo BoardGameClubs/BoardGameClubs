@@ -10,7 +10,7 @@ location:
   lat: 51.0440864
   lng: 4.6721996
 cost: "€1.50 per evening (first visit free)"
-image: "https://impro.usercontent.one/appid/oneComWsb/domain/forumfederatie.be/media/forumfederatie.be/onewebmedia/heist.png"
+image: "forum-heist-op-den-berg.png"
 website: "https://www.forumheist.be/"
 facebook: "https://www.facebook.com/forumheist/"
 discord: ""

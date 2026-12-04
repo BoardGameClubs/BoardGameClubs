@@ -10,7 +10,7 @@ location:
   lat: 51.0804714
   lng: 2.6568099
 cost: "€1 per evening or €10 per year"
-image: "https://spellenclubveurne.wordpress.com/wp-content/uploads/2025/12/spelaanbod.png"
+image: "kolonisten-veurne.jpg"
 website: "https://spellenclubveurne.wordpress.com/"
 facebook: ""
 discord: ""
