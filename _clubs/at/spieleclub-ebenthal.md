@@ -5,16 +5,19 @@ days: ["Tuesday"]
 time: "6:00pm"
 frequency: "Weekly"
 location:
-  name: "Volksschule Ebenthal"
-  address: "Neuhausstraße 11, 9065 Ebenthal in Kärnten"
-  lat: 46.6073951
-  lng: 14.3577091
-cost: "Free"
+  name: "Gemeindesaal Ebenthal"
+  address: "Michael-Rebernig-Platz 1, 9065 Ebenthal in Kärnten"
+  lat: 46.6100251
+  lng: 14.3606059
+cost: "€40/year membership or €3 per evening (first trial evening free)"
 image: ""
-website: ""
+website: "https://spielkreis-ebenthal.jimdofree.com/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  The Spieleclub Ebenthal is a non-profit association in the municipality of Ebenthal in Carinthia, which aims to offer stimulating, challenging and meaningful leisure activities. Our repertoire includes over 500 games covering every skill level and taste. We meet every Tuesday at 6 pm.
+  Der Spielkreis Ebenthal ist ein gemeinnütziger Verein in der Gemeinde Ebenthal in Kärnten, der es
+  sich zum Ziel gesetzt hat, anregende, anspruchsvolle und sinnvolle Freizeitgestaltung anzubieten.
+  Circa 800 Spiele, die jede Schwierigkeitsstufe und jeden Geschmack abdecken, befinden sich in
+  unserem Repertoire.
 ---

@@ -3,18 +3,18 @@ country: "AU"
 name: "Coastal Board Gamers"
 type: ["Board Games"]
 days: ["Saturday"]
-time: "3:00pm"
-frequency: "Monthly"
+time: "2:00pm - 10:00pm"
+frequency: "Fortnightly"
 location:
   name: "Apex House"
   address: "3 Gollan St, Ulverstone TAS 7315"
   lat: -41.158474
   lng: 146.17058
 cost: "Free"
-image: ""
+image: "https://www.coastalboardgamers.org.au/wp-content/uploads/2022/07/Logo-1.png"
 website: "https://www.coastalboardgamers.org.au"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/CoastalBoardGamers"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3638"
 description: >-

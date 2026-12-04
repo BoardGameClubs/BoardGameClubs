@@ -11,7 +11,7 @@ location:
   lat: 50.2969853
   lng: 18.6735569
 cost: "Free"
-image: ""
+image: "http://3.bp.blogspot.com/_skqieShw8RM/R9eDCKl5RyI/AAAAAAAAAEk/Ak2RkUYjNW8/S760/kredens2+copy.jpg"
 website: "http://kredensmdk.blogspot.com"
 meetup: ""
 facebook: ""

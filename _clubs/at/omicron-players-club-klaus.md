@@ -6,7 +6,7 @@ time: ""
 frequency: "Weekly"
 location:
   name: "OMICRON"
-  address: "Oberried 1, 6835 Klaus, Vorarlberg"
+  address: "Oberes Ried 1, 6833 Klaus, Vorarlberg"
   lat: 47.28538469999999
   lng: 9.6812608
 cost: "Free"

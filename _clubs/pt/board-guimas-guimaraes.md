@@ -11,7 +11,7 @@ location:
   lat: 41.44253
   lng: -8.2917857
 cost: "Free"
-image: ""
+image: "https://linktr.ee/og/image/boardguimas.jpg"
 website: "https://linktr.ee/boardguimas"
 meetup: ""
 facebook: ""

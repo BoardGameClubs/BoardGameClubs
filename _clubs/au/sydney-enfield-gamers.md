@@ -2,9 +2,9 @@
 country: "AU"
 name: "Sydney Enfield Gamers Group"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Thursday"]
+time: "7:00pm"
+frequency: "Fortnightly"
 location:
   name: "St Thomas Church Hall"
   address: "Coronation Parade, Enfield NSW 2136"

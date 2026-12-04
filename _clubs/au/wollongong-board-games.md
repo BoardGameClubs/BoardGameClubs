@@ -2,7 +2,7 @@
 country: "AU"
 name: "Wollongong Board Games Meetup Group"
 type: ["Board Games"]
-days: ["Monday"]
+days: ["Monday", "Wednesday"]
 time: ""
 frequency: "Fortnightly"
 location:

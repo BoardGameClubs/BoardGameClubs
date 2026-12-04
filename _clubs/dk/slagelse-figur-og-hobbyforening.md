@@ -2,8 +2,8 @@
 country: "DK"
 name: "Slagelse Figur- & Hobbyforening"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Monday"]
+time: "17:00-22:00"
 frequency: "Weekly"
 location:
   name: "Herrestræde 11"
@@ -11,12 +11,13 @@ location:
   lat: 55.4035078
   lng: 11.3482029
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.sfoh.dk/assets/sfoh-logo.png"
+website: "https://www.sfoh.dk/"
 meetup: ""
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2400"
 description: >-
-  En forening i Slagelse, åben for alle. Der bliver spillet figurspil, kortspil, brætspil og hvad medlemmerne ellers finder på.
+  Slagelse Figur- og Hobbyforening er et fællesskab for alle, der holder af figurspil, rollespil, maling og gode
+  timer omkring et spillebord.
 ---

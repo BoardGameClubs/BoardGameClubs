@@ -3,7 +3,7 @@ country: "AU"
 name: "Every Gamers Guild"
 type: ["Board Games"]
 days: ["Saturday"]
-time: ""
+time: "10:00am - 7:00pm"
 frequency: "Monthly"
 location:
   name: "Charlestown Library Meeting Room"
@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: "http://www.everygamersguild.com.au/"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/everygamersguildau/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2488"
 description: >-

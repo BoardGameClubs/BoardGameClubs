@@ -6,8 +6,8 @@ days: ["Various"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Bar de Carlos"
-  address: "Torrelavega, 39300 Cantabria"
+  name: "Cafetería California (Bar de Carlos)"
+  address: "Calle Juan XXIII 9, Torrelavega"
   lat: 43.3488503
   lng: -4.050150500000001
 cost: "Free"

@@ -12,7 +12,7 @@ location:
 cost: "Free"
 image: ""
 website: "https://www.klubygierplanszowych.pl"
-facebook: "https://www.facebook.com/groups/klubygierplanszowych"
+facebook: "https://www.facebook.com/Graczyn/"
 discord: ""
 bgg: ""
 description: >-

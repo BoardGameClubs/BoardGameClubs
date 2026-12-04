@@ -2,18 +2,18 @@
 country: "CA"
 name: "Newmarket Board Gamers"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "6:00-10:00pm"
 frequency: "Weekly"
 location:
-  name: "Newmarket"
-  address: "Newmarket, Ontario"
-  lat: 44.05918700000001
-  lng: -79.46125599999999
+  name: "Beertown Public House Newmarket"
+  address: "18287 Yonge St #1, East Gwillimbury, ON"
+  lat: 44.0737554
+  lng: -79.4848403
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/6/1/e/4/600_507445060.jpeg"
 website: ""
-meetup: ""
+meetup: "https://www.meetup.com/newmarket-board-gamers/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3815"

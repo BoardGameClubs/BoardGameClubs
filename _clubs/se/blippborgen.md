@@ -7,9 +7,9 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Blippborgen"
-  address: "Göteborg"
-  lat: 57.70887
-  lng: 11.97456
+  address: "Övre Olskroksgatan 22, 416 67 Göteborg"
+  lat: 57.71968
+  lng: 12.00245
 cost: "Free"
 image: ""
 website: ""

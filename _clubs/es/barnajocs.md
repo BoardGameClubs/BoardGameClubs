@@ -2,8 +2,8 @@
 country: "ES"
 name: "Barnajocs"
 type: ["Board Games"]
-days: ["Friday"]
-time: "7:00pm - 2:00am"
+days: ["Friday", "Sunday"]
+time: "Friday 18:00-23:59, Sunday 16:00-20:00"
 frequency: "Weekly"
 location:
   name: "Casal La Teixonera"
@@ -12,8 +12,8 @@ location:
   lng: 2.1466995
 cost: "Free"
 image: ""
-website: ""
-meetup: ""
+website: "https://www.partidas.neurotic.es"
+meetup: "https://www.meetup.com/bcn-juegos-de-rol-y-mesa-fan-club-bcn-role-playing-games/"
 facebook: ""
 discord: ""
 bgg: ""

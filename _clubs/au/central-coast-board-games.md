@@ -3,18 +3,19 @@ country: "AU"
 name: "Central Coast Board Games"
 type: ["Board Games"]
 days: ["Wednesday"]
-time: "6:00pm"
+time: "6:00pm - late"
 frequency: "Weekly"
 location:
   name: "Central Coast Leagues Club"
-  address: "Gosford NSW 2250"
+  address: "1 Dane Dr, Gosford NSW 2250"
   lat: -33.4280162
   lng: 151.3399634
-cost: "Free"
+cost: "$10/year membership, first two sessions free"
 image: ""
-website: ""
-meetup: ""
+website: "https://www.centralcoastboardgames.club/"
+meetup: "https://www.meetup.com/central-coast-board-games-meetup/"
 facebook: "https://www.facebook.com/groups/146141612668310"
+instagram: "https://www.instagram.com/centralcoastboardgameclub/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3890"
 description: >-

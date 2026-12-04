@@ -3,7 +3,7 @@ country: "AU"
 name: "Northwest Board Gamers"
 type: ["Board Games"]
 days: ["Wednesday"]
-time: "6:00pm - 11:00pm"
+time: "7:00pm - 11:00pm"
 frequency: "Weekly"
 location:
   name: "Riverstone/Schofields Memorial Club"

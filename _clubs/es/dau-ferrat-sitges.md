@@ -6,8 +6,8 @@ days: ["Various"]
 time: ""
 frequency: "Weekly"
 location:
-  name: "Dau Ferrat"
-  address: "Sitges, 08870 Barcelona"
+  name: "Espai Jove"
+  address: "Carrer de Josep Soler Tasis 4, 08870 Sitges"
   lat: 41.2365928
   lng: 1.8058987
 cost: "Free"

@@ -11,10 +11,10 @@ location:
   lat: 43.2557206
   lng: -79.8711024
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.hammercon.ca/wp-content/uploads/2026/08/cropped-1111.png"
+website: "https://www.hammercon.ca"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/groups/hammergames/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1518"
 description: >-

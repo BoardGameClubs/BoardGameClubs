@@ -10,8 +10,8 @@ location:
   lat: 47.0740924
   lng: 15.4407052
 cost: "Free"
-image: ""
-website: ""
+image: "https://www.ludovico.at/wp-content/uploads/2023/01/Ludovico_Logo-Kontur_Web-768x364.png"
+website: "https://www.ludovico.at/"
 facebook: ""
 discord: ""
 bgg: ""

@@ -11,7 +11,7 @@ location:
   lat: 52.8270161
   lng: -6.9377035
 cost: "Free"
-image: ""
+image: "https://cf.geekdo-images.com/Qb3rsk3w3ok3vKem8YAQPQ__imagepage/img/i3sbrxlXNrXUYS9-askwrJAPy7g=/fit-in/900x600/filters:no_upscale():strip_icc()/pic2506338.jpg"
 website: ""
 meetup: ""
 facebook: ""

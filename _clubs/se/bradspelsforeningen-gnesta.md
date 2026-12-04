@@ -2,15 +2,15 @@
 country: "SE"
 name: "Brädspelsföreningen Gnesta"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Saturday"]
+time: "13:00-18:00"
+frequency: "Monthly"
 location:
-  name: "Gnesta"
-  address: "Gnesta"
-  lat: 59.0483483
-  lng: 17.3072276
-cost: "Free"
+  name: "Vår Lokal"
+  address: "Vår Lokal, Östra Storgatan 2, 646 31 Gnesta"
+  lat: 59.04782
+  lng: 17.31378
+cost: "Free to attend meetups; optional membership 100 kr/year via Sverok"
 image: ""
 website: "https://spelfestgnesta.wordpress.com/"
 meetup: ""

@@ -14,7 +14,7 @@ cost: "Free"
 image: ""
 website: ""
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/MonashBoardgames"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2486"
 description: >-

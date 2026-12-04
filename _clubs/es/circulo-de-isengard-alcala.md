@@ -11,8 +11,8 @@ location:
   lat: 40.4692577
   lng: -3.365082
 cost: "Free"
-image: ""
-website: "http://www.circulodeisengard.es"
+image: "https://circulodeisengard.es/wp-content/uploads/2026/09/Logo-Circulo-de-Isengard-Blanco-scaled.png"
+website: "https://circulodeisengard.es/"
 meetup: ""
 facebook: ""
 discord: ""

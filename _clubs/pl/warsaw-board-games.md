@@ -2,16 +2,16 @@
 country: "PL"
 name: "Warsaw Board Games"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Sunday"]
+time: "16:00"
 frequency: "Weekly"
 location:
-  name: "Various venues"
-  address: "Warsaw"
-  lat: 52.2296756
-  lng: 21.0122287
-cost: "Free"
-image: ""
+  name: "La Lucy"
+  address: "La Lucy, ul. Prosta 2, 00-849 Warszawa"
+  lat: 52.23285
+  lng: 20.99565
+cost: "20 PLN deposit"
+image: "https://www.wboard.games/icon512.png"
 website: "https://wboard.games/"
 meetup: ""
 facebook: ""

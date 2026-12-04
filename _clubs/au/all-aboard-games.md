@@ -16,6 +16,7 @@ website: ""
 meetup: ""
 facebook: ""
 discord: ""
+aftergame: "https://aftergame.app/groups/all-aboard-games-265"
 bgg: ""
 description: |
   Welcome to Thursday Game Night with All Aboard Games in Melbourne's western suburbs! Whether you're a total beginner, a casual player, or a seasoned board game tragic, this night is all about good games, good people, and a relaxed, welcoming vibe.

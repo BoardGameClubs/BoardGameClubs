@@ -7,14 +7,15 @@ time: ""
 frequency: "Weekly"
 location:
   name: "El Dragón de Madera"
-  address: "Granada"
-  lat: 37.1824607
-  lng: -3.601167599999999
+  address: "Calle Pepita Serrador 3, local 6, Granada"
+  lat: "37.1887735"
+  lng: "-3.6274555"
 cost: "Free"
 image: ""
 website: ""
 meetup: ""
 facebook: ""
+instagram: "https://instagram.com/dragondemaderaddm"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/2822"
 description: >-

@@ -2,16 +2,16 @@
 country: "AU"
 name: "Woonona Board Games Group"
 type: ["Board Games"]
-days: ["Various"]
-time: ""
+days: ["Wednesday"]
+time: "7:30pm - 10:30pm"
 frequency: "Fortnightly"
 location:
-  name: "Woonona venue"
+  name: "Woonona Baptist Church"
   address: "477 Princes Hwy, Woonona NSW 2517"
   lat: -34.3455474
   lng: 150.9045301
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/b/1/7/7/600_489705431.jpeg"
 website: ""
 meetup: "https://www.meetup.com/en-AU/Woonona-Board-and-Card-Games/"
 facebook: ""

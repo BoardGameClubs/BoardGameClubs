@@ -11,7 +11,7 @@ location:
   lng: 9.7351832
 cost: "Free"
 image: ""
-website: ""
+website: "https://brettspielclubvorarlberg.wordpress.com/"
 facebook: ""
 discord: ""
 bgg: ""

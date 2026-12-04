@@ -11,9 +11,9 @@ location:
   lat: 45.5018869
   lng: -73.56739189999999
 cost: "Free"
-image: ""
+image: "https://secure.meetupstatic.com/photos/event/a/6/3/f/600_469302559.jpeg"
 website: ""
-meetup: ""
+meetup: "https://www.meetup.com/lgbt-board-game-night/"
 facebook: ""
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3958"

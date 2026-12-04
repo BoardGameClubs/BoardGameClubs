@@ -7,14 +7,15 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Dando Juego Albacete"
-  address: "c/ Méjico 44, 02006 Albacete"
-  lat: 38.9849761
-  lng: -1.8695438
+  address: "C/ Agustina de Aragón 67 (esquina c/ Badajoz), 02006 Albacete"
+  lat: "38.993658"
+  lng: "-1.8747116"
 cost: "Free"
 image: ""
-website: ""
+website: "https://dandojuegoab.blogspot.com/"
 meetup: ""
 facebook: "https://www.facebook.com/DandojuegoAB"
+instagram: "https://www.instagram.com/dandojuegoab"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3699"
 description: >-

@@ -7,12 +7,12 @@ time: ""
 frequency: "Weekly"
 location:
   name: "Asociación 6d6"
-  address: "Rúa da Estrada 37, Santiago de Compostela"
-  lat: 42.8647155
-  lng: -8.5404345
+  address: "Rúa das Cancelas 78 (access from rear via Rúa de Vicente Risco), 15703 Santiago de Compostela"
+  lat: "42.8906376"
+  lng: "-8.5316646"
 cost: "Free"
 image: ""
-website: ""
+website: "http://asociacion6d6.com/"
 meetup: ""
 facebook: ""
 discord: ""

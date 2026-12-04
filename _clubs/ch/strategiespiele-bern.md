@@ -7,9 +7,9 @@ time: "19:00"
 frequency: "Weekly"
 location:
   name: "Villa Stucki"
-  address: "Villa Stucki, 3000 Bern"
-  lat: 46.9479739
-  lng: 7.4474468
+  address: "Villa Stucki, Seftigenstrasse 11, 3007 Bern"
+  lat: 46.93933
+  lng: 7.4328
 cost: "Free"
 image: ""
 website: "http://www.strategiespiele-bern.ch/"

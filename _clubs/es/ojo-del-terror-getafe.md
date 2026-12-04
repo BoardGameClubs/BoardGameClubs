@@ -10,11 +10,11 @@ location:
   address: "C/ Leoncio Rojas 18, Getafe"
   lat: 40.3019351
   lng: -3.7306848
-cost: "Free"
-image: ""
+cost: "25 €/year (first visit free)"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBc0mWCZMzadJIiPEGkHGi-bCd6zl9tdpGHxYXXsCsq7FW93Wmb6N6OFd-Sk3831veMquGjyYsd5mogsXHsr0lCjaMWhav-XISBuJpCNSVY8fAkQseXI5aFC2uK2aj_yvE4X2Ohir03Zcc/s1600/imagenes_img_cabecera5.png"
 website: "http://elojodelterror.mforos.com/"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/OjoDelTerror/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/1854"
 description: >-
