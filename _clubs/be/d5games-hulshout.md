@@ -11,8 +11,8 @@ location:
   lng: 4.8211322
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/groups/DePittigePion"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/groups/DePittigePion"
 discord: ""
 bgg: ""
 description: >-

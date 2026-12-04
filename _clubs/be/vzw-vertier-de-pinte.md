@@ -1,20 +1,21 @@
 ---
 country: "BE"
 name: "VZW Vertier De Pinte"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "20:00-23:59"
+frequency: "Monthly"
 location:
   name: "De Pinte"
   address: "Moerkensheide, 9840, De Pinte"
   lat: 50.9853698
   lng: 3.6432569
-cost: "Free"
+cost: "€2"
 image: ""
-website: "http://vzwvertier.be/"
+website: "https://www.vzwvertier.be/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  VZW Vertier De Pinte is a board game club in De Pinte, Belgium.
+  Elke laatste vrijdag van de maand organiseert VZW Vertier zijn vaste spellenavond. Iedereen is
+  welkom om aan te schuiven bij een van de vele bordspellen die speciaal voor jou klaarstaan!
 ---

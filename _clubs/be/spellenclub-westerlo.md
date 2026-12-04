@@ -11,7 +11,7 @@ location:
   lng: 4.9083803
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/SpellenclubWesterlo"
+website: ""
 facebook: ""
 discord: ""
 bgg: ""

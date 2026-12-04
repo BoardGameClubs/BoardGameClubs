@@ -1,12 +1,12 @@
 ---
 country: "BE"
 name: "Forum Buizegem"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:30-23:00"
+frequency: "Monthly"
 location:
   name: "Kontich"
-  address: "Vrijetijdscentrum De Nachtegaal Duffelstesteenweg 145, 2550, Kontich"
+  address: "Bibliotheek Kontich, Sint-Jansplein 8, 2550 Kontich"
   lat: 51.1296684
   lng: 4.4509705
 cost: "Free"
@@ -16,5 +16,6 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Forum Buizegem is a board game club in Kontich, Belgium.
+  FORUM-Buizegem zag het levenslicht in de zomer van 2007 toen enkele leden van het voormalige FORUM-
+  Kontich besloten om een doorstart te maken op een nieuwe locatie.
 ---

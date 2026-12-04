@@ -1,8 +1,8 @@
 ---
 country: "BE"
 name: "Nexus Antwerpen"
-days: ["Various"]
-time: ""
+days: ["Wednesday", "Sunday"]
+time: "Wednesday from 19:00, Sunday from 18:00 (last Sunday of the month from 14:00)"
 frequency: "Weekly"
 location:
   name: "Antwerpen"
@@ -11,10 +11,12 @@ location:
   lng: 4.3983237
 cost: "Free"
 image: ""
-website: "https://www.facebook.com/neXusboardgaming/"
-facebook: ""
+website: ""
+facebook: "https://www.facebook.com/neXusboardgaming/"
 discord: ""
 bgg: ""
 description: >-
-  Nexus Antwerpen is a board game club in Antwerpen, Belgium.
+  Boardgames spelen in hartje Antwerpen; dat doen we elke woensdag vanaf 19u, elke zondag vanaf 18u en
+  de laatste zondag van de maand zelfs al vanaf 14u! En dat in de mooiste jeugdherberg van de stad.
+  Iedereen is welkom! We vragen geen inkom of lidgeld.
 ---

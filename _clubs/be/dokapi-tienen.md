@@ -2,7 +2,7 @@
 country: "BE"
 name: "Dokapi Tienen"
 days: ["Various"]
-time: ""
+time: "19:30"
 frequency: "Weekly"
 location:
   name: "Tienen"
@@ -12,7 +12,7 @@ location:
 cost: "Free"
 image: ""
 website: "https://dokapi.wixsite.com/dokapitienen/informatie"
-facebook: ""
+facebook: "https://www.facebook.com/DoKaPiTienen"
 discord: ""
 bgg: ""
 description: >-

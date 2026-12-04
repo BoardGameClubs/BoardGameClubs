@@ -1,8 +1,8 @@
 ---
 country: "BE"
 name: "Bord en Spelen Schoten"
-days: ["Various"]
-time: ""
+days: ["Thursday"]
+time: "19:00"
 frequency: "Weekly"
 location:
   name: "Schoten"
@@ -10,11 +10,12 @@ location:
   lat: 51.2534115
   lng: 4.4905242
 cost: "Free"
-image: ""
-website: ""
+image: "https://impro.usercontent.one/appid/oneComWsb/domain/bordenspelen.be/media/bordenspelen.be/onewebmedia/LOGO.png"
+website: "https://bordenspelen.be/"
 facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Bord en Spelen Schoten is a board game club in Schoten, Belgium.
+  Spellenclub Bord & Spelen komt wekelijks op donderdagavond vanaf 19u samen om te spelen in Brasserie
+  Vordensteyn.
 ---

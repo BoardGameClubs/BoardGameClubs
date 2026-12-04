@@ -1,9 +1,9 @@
 ---
 country: "BE"
 name: "Spellenclub St. Truiden"
-days: ["Various"]
-time: ""
-frequency: "Weekly"
+days: ["Friday"]
+time: "19:30-23:30"
+frequency: "Twice a month"
 location:
   name: "Sint-Truiden"
   address: "Bevingen-Centrum 14 parochiezaal Kleuterschool, 3800, Sint-Truiden"
@@ -16,5 +16,6 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Spellenclub St. Truiden is a board game club in Sint-Truiden, Belgium.
+  Spellenclub Sint-Truiden wil iedereen (volwassenen, jeugd vanaf 16 jaar en gezinnen met kinderen
+  vanaf 14 jaar) die interesse heeft laten kennis maken met de nieuwe generatie bord- en kaartspellen.
 ---
