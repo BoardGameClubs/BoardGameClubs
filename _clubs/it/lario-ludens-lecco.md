@@ -3,20 +3,23 @@ country: "IT"
 name: "Lario Ludens"
 type: ["Board Games"]
 days: ["Wednesday"]
-time: "20:30"
+time: "21:00-24:00"
 frequency: "Weekly"
 location:
-  name: "Circolo Libero Pensiero"
-  address: "Via Isidoro Calloni 14, Lecco"
-  lat: 45.86796289999999
-  lng: 9.396675799999999
+  name: "Castle Rock Pub"
+  address: "Via S. Gerolamo 16, 23808 Vercurago (LC)"
+  lat: 45.80787
+  lng: 9.42452
 cost: "Free"
-image: ""
+image: "https://files.supersite.aruba.it/media/32916_bf0701b57c92f1d7764eb19609838a04aa9753fd.jpeg/v1/w_481,h_0/508666199_1141318864690432_161938402722303402_n-768x768.jpeg"
 website: "https://larioludens.it/"
+instagram: "https://www.instagram.com/larioludens/"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/larioludens/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3680"
 description: >-
-  Incontro settimanale di giochi da tavolo e di ruolo a Lecco. Ci trovate ogni mercoledì sera dalle 20:30 presso il Circolo Libero Pensiero in Via Isidoro Calloni 14. Potete provare i nostri giochi o portare i vostri — saremo lì a consigliarvi e a giocare con voi, magari davanti a una birra.
+  Lario Ludens nasce nell'aprile del 2014 dall'idea di un gruppo di amici con in comune la passione per il gioco
+  (da tavolo e di ruolo) e la volontà di promuovere la cultura ludica nel territorio lariano. Dal 2014 ci
+  troviamo tutti i mercoledì sera per giocare, con una ludoteca di oltre 180 giochi.
 ---

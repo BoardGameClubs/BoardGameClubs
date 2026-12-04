@@ -3,7 +3,7 @@ country: "IT"
 name: "La Gilda - Cassero Bologna"
 type: ["Board Games"]
 days: ["Sunday"]
-time: "Afternoon to evening, two Sundays per month"
+time: "16:00-22:00"
 frequency: "Fortnightly"
 location:
   name: "Cassero LGBT center"
@@ -11,12 +11,15 @@ location:
   lat: 44.5028502
   lng: 11.335177
 cost: "Free"
-image: ""
-website: ""
+image: "https://exhibitors.bolognafiere.it/media/logo/logo_67dc767abddf6.png"
+website: "https://linktr.ee/lagilda"
+instagram: "https://www.instagram.com/lagildadelcassero/"
 meetup: ""
-facebook: ""
+facebook: "https://www.facebook.com/LaGildaDelCassero/"
 discord: ""
 bgg: "https://boardgamegeek.com/guild/3378"
 description: >-
-  #LaGilda è un progetto di laboratorio ludico che riunisce giocatori e giocatrici di ruolo, da tavolo e di carte sotto la stessa bandiera, quella del Cassero LGBTI+ center di Bologna. Due domeniche al mese, da pomeriggio a sera, vengono messi a disposizione locali, giochi e narratori. Divertirsi è l'unica regola.
+  La Gilda è il gruppo ludico del Cassero LGBTQIA+ center di Bologna. Dal 2014, abbiamo scelto il gioco come
+  strumento di attivismo e diffondiamo la cultura del safer space nel contesto della comunità giocante italiana.
+  Organizziamo appuntamenti di gioco ogni due domeniche negli spazi del Cassero.
 ---
