@@ -298,6 +298,13 @@ country_tr:
   fr: "Turquie"
   es: "Turquía"
   pl: "Turcja"
+country_in:
+  en: "India"
+  de: "Indien"
+  it: "India"
+  fr: "Inde"
+  es: "India"
+  pl: "Indie"
 
 footer_other_countries:
   en: "Other countries:"

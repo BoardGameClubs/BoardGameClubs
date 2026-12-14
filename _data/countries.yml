@@ -786,3 +786,28 @@ nz:
   currency: "NZD"
   currency_symbol: "$"
   geocode_country_code: "NZ"
+
+in:
+  code: "IN"
+  name_en: "India"
+  name_de: "Indien"
+  name_it: "India"
+  name_fr: "Inde"
+  name_es: "India"
+  name_pl: "Indie"
+  url_prefix: "/in"
+  map_center: [22.5, 79.0]
+  map_zoom: 5
+  bounds:
+    lat: [6.5, 37.1]
+    lng: [68.0, 97.5]
+  units: "km"
+  unit_label: "km"
+  earth_radius: 6371
+  postcode:
+    service: "nominatim"
+    regex: "^\\d{6}$"
+  distance_options: [10, 25, 50, 100]
+  currency: "INR"
+  currency_symbol: "₹"
+  geocode_country_code: "IN"
