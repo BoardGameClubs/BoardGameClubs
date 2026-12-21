@@ -16,7 +16,7 @@
 }
 
 .events-country {
-  color: $color-accent;
+  color: $color-primary-light;
   white-space: nowrap;
 }
 
@@ -502,12 +502,12 @@ button.cal-day {
   align-items: center;
   justify-content: center;
   gap: 0.3rem;
-  min-width: 60px;
+  min-width: 64px;
   height: 60px;
   padding: 0 0.4rem;
   border-radius: $border-radius-sm;
-  background: rgba($color-accent, 0.1);
-  color: color.adjust($color-accent, $lightness: -10%);
+  background: $color-tag;
+  color: $color-text;
   line-height: 1;
   white-space: nowrap;
 }
@@ -525,6 +525,7 @@ button.cal-day {
 .event-card-month {
   font-size: 0.75rem;
   font-weight: 600;
+  color: $color-text-light;
 }
 
 .event-card-content {
@@ -545,8 +546,8 @@ button.cal-day {
   right: 0.75rem;
   top: 50%;
   transform: translateY(-50%);
-  width: 20px;
-  height: 20px;
+  width: 16px;
+  height: 16px;
   color: $color-text-light;
   opacity: 0.45;
   transition: color 0.15s $ease, opacity 0.15s $ease;
@@ -558,8 +559,8 @@ button.cal-day {
   gap: 0.25rem;
 
   svg {
-    width: 11px;
-    height: 11px;
+    width: 12px;
+    height: 12px;
   }
 }
 

@@ -57,7 +57,7 @@
   transform: translateY(-50%);
   width: 16px;
   height: 16px;
-  color: $color-accent;
+  color: $color-text-light;
   pointer-events: none;
   z-index: 1;
 }
@@ -303,7 +303,9 @@
   margin-left: auto;
 
   svg {
-    color: $color-accent;
+    width: 16px;
+    height: 16px;
+    color: $color-text-light;
     flex-shrink: 0;
   }
 
@@ -395,7 +397,7 @@
 
   svg {
     flex-shrink: 0;
-    color: $color-accent;
+    color: $color-text-light;
   }
 
   button {
@@ -435,9 +437,8 @@
     margin-bottom: 1rem;
 
     svg {
-      width: 26px;
-      height: 26px;
-      stroke-width: 1.75;
+      width: 24px;
+      height: 24px;
     }
   }
 
@@ -545,7 +546,6 @@
     svg {
       width: 20px;
       height: 20px;
-      stroke-width: 2.5;
     }
   }
 
@@ -608,8 +608,8 @@
     right: 0.9rem;
     top: 50%;
     transform: translateY(-50%);
-    width: 20px;
-    height: 20px;
+    width: 16px;
+    height: 16px;
     color: $color-text-light;
     opacity: 0.45;
     transition: color 0.15s $ease, opacity 0.15s $ease;
@@ -938,6 +938,32 @@
     }
   }
 
+  .club-when {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 0.75rem 0 0;
+    font-size: 0.95rem;
+    color: $color-text;
+
+    @media (max-width: $bp-md - 1) {
+      justify-content: center;
+    }
+
+    span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    svg {
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+      color: $color-accent;
+    }
+  }
+
   .club-address-link {
     color: $color-text;
     text-decoration: underline;
@@ -1134,11 +1160,68 @@
     }
   }
 
-  .club-links-heading {
-    margin: 2rem 0 0;
-    font-weight: 600;
-    font-size: 0.875rem;
-    color: $color-accent-text;
+  .detail-accordion {
+    margin-top: 2rem;
+    border: 1px solid $color-border;
+    border-radius: $border-radius;
+    background: $color-surface;
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.875rem 1rem;
+      cursor: pointer;
+      list-style: none;
+      border-radius: $border-radius;
+      transition: background 0.15s $ease;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $color-accent;
+        outline-offset: 2px;
+      }
+
+      @media (min-width: $bp-lg) {
+        &:hover {
+          background: $color-tag;
+        }
+      }
+    }
+
+    &[open] summary {
+      border-bottom: 1px solid $color-border;
+      border-radius: $border-radius $border-radius 0 0;
+    }
+
+    .detail-accordion-title {
+      margin: 0;
+      font-family: $font-body;
+      font-size: 1rem;
+      font-weight: 600;
+      color: $color-text;
+    }
+
+    .detail-accordion-chevron {
+      flex-shrink: 0;
+      width: 16px;
+      height: 16px;
+      color: $color-text-light;
+      transition: transform 0.15s $ease;
+    }
+
+    &[open] .detail-accordion-chevron {
+      transform: rotate(180deg);
+    }
+
+    .detail-info {
+      margin: 0;
+      padding: 0 1rem;
+    }
   }
 
   .club-links-box {
@@ -1160,10 +1243,11 @@
       font-size: 0.88rem;
       color: $color-text;
       background: $color-surface;
-      transition: color 0.15s $ease;
+      transition: border-color 0.15s $ease;
 
       svg:first-child {
-        color: $color-accent;
+        color: $color-text;
+        transition: color 0.15s $ease;
       }
 
       // Trim the label to cap height so flex centring lines the icon up with
@@ -1173,8 +1257,17 @@
       }
 
       &:hover {
-        color: $color-accent;
         text-decoration: none;
+      }
+
+      @media (min-width: $bp-lg) {
+        &:hover {
+          border-color: $color-accent;
+
+          svg:first-child {
+            color: $color-accent;
+          }
+        }
       }
     }
 
@@ -1204,7 +1297,7 @@
         }
 
         svg:first-child {
-          color: $color-accent;
+          color: $color-text;
         }
 
         &:active {
@@ -1272,6 +1365,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
   padding: 0.75rem 1.75rem;
   border-radius: $border-radius;
   font-size: 1rem;

@@ -120,7 +120,8 @@ names follow the page language; the Liquid text is the English fallback.{% endco
   </div>
   <p class="club-links-disclaimer">{{ i18n.external_disclaimer[lang] }}</p>
 
-  <h2 class="club-links-heading">{{ i18n.label_details[lang] }}</h2>
+  <details class="detail-accordion">
+    <summary><h2 class="detail-accordion-title">{{ i18n.label_details[lang] }}</h2><i data-lucide="chevron-down" class="detail-accordion-chevron"></i></summary>
   <dl class="detail-info">
     <div class="detail-item">
       <dt><span class="detail-icon"><i data-lucide="calendar"></i></span>{{ i18n.label_dates[lang] }}</dt>
@@ -150,6 +151,7 @@ names follow the page language; the Liquid text is the English fallback.{% endco
       <dd>{{ page.location.name }}</dd>
     </div>
   </dl>
+  </details>
 
   <div class="club-suggest-edit">
     <a href="https://github.com/BoardGameClubs/BoardGameClubs/issues/new?template=edit-event.yml&title=Edit+event:+{{ page.name | url_encode }}" target="_blank" rel="noopener"><i data-lucide="pencil" style="width:14px;height:14px;"></i><span>{{ i18n.suggest_edit[lang] }}</span></a>

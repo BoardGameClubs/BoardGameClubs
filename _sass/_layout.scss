@@ -297,12 +297,10 @@
       align-items: center;
       gap: 0.3rem;
       color: $color-accent-text;
-      font-weight: 600;
 
       svg {
         width: 16px;
         height: 16px;
-        stroke-width: 2.5;
       }
     }
 
@@ -397,7 +395,7 @@
       width: 14px;
       height: 14px;
       flex-shrink: 0;
-      color: $color-accent;
+      color: $color-text-light;
     }
 
     .nav-country-caret {
@@ -533,7 +531,7 @@
     .nav-country-code {
       font-weight: 600;
       letter-spacing: 0.05em;
-      color: $color-accent;
+      color: $color-text;
       min-width: 1.5rem;
       font-size: 0.82rem;
     }
@@ -791,7 +789,7 @@
     padding: 0;
     transform: translateY(-50%);
     background: $color-surface;
-    color: $color-accent;
+    color: $color-text-light;
     border: 1px solid $color-border;
     border-right: none;
     border-radius: 10px 0 0 10px;
@@ -839,7 +837,7 @@
     .drawer-chevron {
       width: 26px;
       height: 26px;
-      color: $color-accent;
+      color: $color-text-light;
       transition: transform 0.3s $ease;
     }
   }
@@ -982,7 +980,7 @@ body:has(.home-layout) {
         content: "▸";
         font-size: 1.1rem;
         line-height: 1;
-        color: $color-accent;
+        color: $color-text-light;
         transition: transform 0.2s $ease;
       }
 
