@@ -33,6 +33,6 @@ Znasz klub gier planszowych, którego jeszcze nie ma na liście? [Dodaj go do ka
 
 ## Wesprzyj projekt
 
-To darmowy projekt prowadzony przez społeczność. Jeśli jest dla ciebie przydatny, możesz [postawić mi kawę](https://www.buymeacoffee.com/kkjdaniel) ☕, aby pomóc w jego utrzymaniu.
+To darmowy projekt prowadzony przez społeczność. Jeśli jest dla ciebie przydatny, możesz [postawić mi kawę](https://www.buymeacoffee.com/kkjdaniel), aby pomóc w jego utrzymaniu.
 
 </div>

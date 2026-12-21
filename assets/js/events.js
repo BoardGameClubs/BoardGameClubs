@@ -60,6 +60,13 @@
     }
   }
 
+  // Labels are set in sentence case, but it/fr/es/pl month and weekday names
+  // come back lowercase from Intl.
+  function fmtCapitalised(date, opts) {
+    var s = fmt(date, opts);
+    return s.charAt(0).toLocaleUpperCase(locale) + s.slice(1);
+  }
+
   // "11-14 Mar 2027", "30 Dec 2026 - 2 Jan 2027", "4.-6. Juni 2027": Intl's
   // formatRange collapses shared parts per locale. Single-day events render
   // as one full date. Fallback (old browsers) is two full dates.
@@ -80,7 +87,7 @@
 
   function formatMonthHeading(yyyymm) {
     var p = yyyymm.split("-");
-    return fmt(new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, 1), { month: "long", year: "numeric" });
+    return fmtCapitalised(new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, 1), { month: "long", year: "numeric" });
   }
 
   function localiseDateSpans() {
@@ -119,11 +126,11 @@
     var end = parseIso(ev.end_date || ev.start_date);
     var multi = end.getTime() !== start.getTime();
     var day = fmt(start, { day: "numeric" });
-    var mon = fmt(start, { month: "short" });
+    var mon = fmtCapitalised(start, { month: "short" });
     if (multi) {
       day += "-" + fmt(end, { day: "numeric" });
       if (end.getMonth() !== start.getMonth() || end.getFullYear() !== start.getFullYear()) {
-        mon += "-" + fmt(end, { month: "short" });
+        mon += "-" + fmtCapitalised(end, { month: "short" });
       }
     }
 
@@ -271,7 +278,7 @@
     html += '<div class="cal-weekdays" aria-hidden="true">';
     for (var w = 0; w < 7; w++) {
       var wd = new Date(2024, 0, (sundayStart ? 7 : 1) + w);
-      html += '<span><span class="cal-wd-long">' + escapeHtml(fmt(wd, { weekday: "short" })) + '</span><span class="cal-wd-short">' + escapeHtml(fmt(wd, { weekday: "narrow" })) + "</span></span>";
+      html += '<span><span class="cal-wd-long">' + escapeHtml(fmtCapitalised(wd, { weekday: "short" })) + '</span><span class="cal-wd-short">' + escapeHtml(fmtCapitalised(wd, { weekday: "narrow" })) + "</span></span>";
     }
     html += "</div>";
 

@@ -86,7 +86,7 @@
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
-  transition: border-color 0.15s ease, color 0.15s ease;
+  transition: border-color 0.15s $ease, color 0.15s $ease;
 
   &:disabled {
     color: $color-text-light;
@@ -120,10 +120,8 @@
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
   padding-bottom: 0.35rem;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   color: $color-text-light;
   text-align: center;
 }
@@ -244,7 +242,7 @@ button.cal-day {
   overflow: hidden;
   text-overflow: ellipsis;
   text-decoration: none;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition: background 0.15s $ease, color 0.15s $ease;
 
   &.cal-bar-cont-l {
     margin-left: 0;
@@ -338,7 +336,7 @@ button.cal-day {
 
 .cal-panel {
   margin-top: 0.9rem;
-  animation: fadeSlideIn 0.25s ease both;
+  animation: fadeSlideIn 0.25s $ease both;
 }
 
 .cal-panel-head {
@@ -378,7 +376,7 @@ button.cal-day {
     font-size: 0.8rem;
     font-weight: 600;
     text-decoration: none;
-    transition: border-color 0.15s ease, color 0.15s ease;
+    transition: border-color 0.15s $ease, color 0.15s $ease;
 
     @media (min-width: $bp-lg) {
       &:hover {
@@ -401,14 +399,12 @@ button.cal-day {
 .events-month {
   margin-bottom: 1.75rem;
   scroll-margin-top: 1rem;
-  animation: fadeSlideIn 0.35s ease both;
+  animation: fadeSlideIn 0.35s $ease both;
 }
 
 .events-month-heading {
   font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
   color: $color-primary-light;
   margin: 0 0 0.6rem;
   padding-bottom: 0.4rem;
@@ -436,7 +432,7 @@ button.cal-day {
   border-radius: $border-radius;
   color: $color-text;
   text-decoration: none;
-  transition: background 0.2s ease, border-color 0.2s ease;
+  transition: background 0.15s $ease, border-color 0.15s $ease;
 
   @media (min-width: $bp-lg) {
     &:hover {
@@ -518,8 +514,7 @@ button.cal-day {
 
 .event-card-day {
   font-size: 1.3rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 
   .event-card-date-multi & {
@@ -528,10 +523,8 @@ button.cal-day {
 }
 
 .event-card-month {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
 }
 
 .event-card-content {
@@ -544,7 +537,7 @@ button.cal-day {
   font-size: 0.95rem;
   line-height: 1.35;
   color: $color-text;
-  transition: color 0.2s ease;
+  transition: color 0.15s $ease;
 }
 
 .event-card-chevron {
@@ -556,7 +549,7 @@ button.cal-day {
   height: 20px;
   color: $color-text-light;
   opacity: 0.45;
-  transition: color 0.2s ease, opacity 0.2s ease;
+  transition: color 0.15s $ease, opacity 0.15s $ease;
 }
 
 .tag-tickets {
@@ -575,10 +568,8 @@ button.cal-day {
 
   summary {
     cursor: pointer;
-    font-size: 0.8rem;
+    font-size: 0.875rem;
     font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: $color-text-light;
     padding-bottom: 0.4rem;
     border-bottom: 1px solid $color-border;
@@ -596,7 +587,7 @@ button.cal-day {
       line-height: 1;
       vertical-align: -0.1em;
       margin-right: 0.4rem;
-      transition: transform 0.2s ease;
+      transition: transform 0.2s $ease;
     }
   }
 

@@ -29,7 +29,7 @@ nav_about:
   pl: "O nas"
 
 nav_add_listing:
-  en: "Add Listing"
+  en: "Add listing"
   de: "Eintragen"
   it: "Aggiungi"
   fr: "Ajouter"
@@ -37,7 +37,7 @@ nav_add_listing:
   pl: "Dodaj"
 
 nav_contribute:
-  en: "Add Club"
+  en: "Add club"
   de: "Club hinzufügen"
   it: "Aggiungi un club"
   fr: "Ajouter un club"
@@ -916,12 +916,12 @@ events_title:
   pl: "Konwenty i wydarzenia"
 
 events_intro:
-  en: "Find board game conventions, game days, tournaments and one-off tabletop events near you!"
-  de: "Finde Brettspiel-Conventions, Spieletage, Turniere und einmalige Tabletop-Events in deiner Nähe!"
-  it: "Trova convention di giochi da tavolo, giornate di gioco, tornei ed eventi da tavolo una tantum vicino a te!"
-  fr: "Trouve des conventions de jeux de société, journées jeux, tournois et événements ponctuels près de chez toi !"
-  es: "Encuentra convenciones de juegos de mesa, jornadas de juego, torneos y eventos puntuales cerca de ti!"
-  pl: "Znajdź konwenty planszówkowe, dni gier, turnieje i jednorazowe wydarzenia w pobliżu!"
+  en: "Find board game conventions, game days, tournaments and one-off tabletop events near you"
+  de: "Finde Brettspiel-Conventions, Spieletage, Turniere und einmalige Tabletop-Events in deiner Nähe"
+  it: "Trova convention di giochi da tavolo, giornate di gioco, tornei ed eventi da tavolo una tantum vicino a te"
+  fr: "Trouve des conventions de jeux de société, journées jeux, tournois et événements ponctuels près de chez toi"
+  es: "Encuentra convenciones de juegos de mesa, jornadas de juego, torneos y eventos puntuales cerca de ti"
+  pl: "Znajdź konwenty planszówkowe, dni gier, turnieje i jednorazowe wydarzenia w pobliżu"
 
 events_add:
   en: "Add an event"

@@ -44,7 +44,7 @@ body {
 a {
   color: $color-accent-text;
   text-decoration: none;
-  transition: color 0.2s ease;
+  transition: color 0.15s $ease;
 
   &:hover {
     color: $color-accent-light;

@@ -11,7 +11,7 @@ permalink: /about/
 
 BoardGameClubs.org is a free, community-maintained directory of board game clubs and events around the world, showing you where and when people meet to play near you.
 
-## How It Works
+## How it works
 
 - Browse the [map]({{ "/" | relative_url }}) to find clubs near you
 - Filter by day of the week or search by name and location
@@ -19,20 +19,20 @@ BoardGameClubs.org is a free, community-maintained directory of board game clubs
 - Use "Find my location" to sort clubs by distance from you
 - Check the [events calendar]({{ "/events/" | relative_url }}) for upcoming conventions, game days and tournaments, with dates, venues and ticket links
 
-## Community Maintained
+## Community maintained
 
 All club data is stored as individual files in our [GitHub repository](https://github.com/BoardGameClubs/BoardGameClubs). Anyone can submit a pull request to add a new club or update existing information. See our [contribution guide]({{ "/contribute" | relative_url }}) for details.
 
-## No Accounts, Privacy Friendly
+## No accounts, privacy friendly
 
 There are no user accounts and no cookies. We use [GoatCounter](https://www.goatcounter.com/) for basic, privacy-friendly analytics. It collects no personal data, uses no cookies, and is fully open source. The interactive map uses OpenStreetMap, which is free and open source.
 
-## Get Involved
+## Get involved
 
 Know a board game club or event that's not listed? [Add it to the directory]({{ "/contribute" | relative_url }}) by submitting a pull request on GitHub. It only takes a few minutes.
 
-## Support the Project
+## Support the project
 
-This is a free, community-run project. If you find it useful, you can [buy me a coffee](https://www.buymeacoffee.com/kkjdaniel) ☕ to help keep it going.
+This is a free, community-run project. If you find it useful, you can [buy me a coffee](https://www.buymeacoffee.com/kkjdaniel) to help keep it going.
 
 </div>

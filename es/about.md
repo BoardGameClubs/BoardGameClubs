@@ -33,6 +33,6 @@ No hay cuentas de usuario ni cookies. Para estadísticas anónimas de visitas us
 
 ## Apoya el proyecto
 
-Este es un proyecto gratuito y mantenido por la comunidad. Si te resulta útil, puedes [invitarme a un café](https://www.buymeacoffee.com/kkjdaniel) ☕ para ayudar a mantenerlo en marcha.
+Este es un proyecto gratuito y mantenido por la comunidad. Si te resulta útil, puedes [invitarme a un café](https://www.buymeacoffee.com/kkjdaniel) para ayudar a mantenerlo en marcha.
 
 </div>

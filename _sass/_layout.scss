@@ -164,7 +164,7 @@
     border: 0;
     border-radius: $border-radius-sm;
     cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease;
+    transition: background 0.15s $ease, color 0.15s $ease;
 
     svg {
       width: 20px;
@@ -284,7 +284,7 @@
     background: transparent;
     border-radius: $border-radius-sm;
     letter-spacing: 0.02em;
-    transition: background 0.15s ease, color 0.15s ease;
+    transition: background 0.15s $ease, color 0.15s $ease;
 
     &:hover {
       color: $color-accent;
@@ -381,7 +381,7 @@
     border: 1px solid $color-border;
     border-radius: $border-radius-sm;
     cursor: pointer;
-    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    transition: background 0.15s $ease, border-color 0.15s $ease, color 0.15s $ease;
     line-height: 1.5;
     letter-spacing: 0.02em;
     box-sizing: border-box;
@@ -469,7 +469,7 @@
       color: $color-text;
       background: transparent;
       text-decoration: none;
-      transition: background 0.12s ease, color 0.12s ease;
+      transition: background 0.12s $ease, color 0.12s $ease;
 
       &:hover {
         background: rgba($color-accent, 0.12);
@@ -528,10 +528,10 @@
     font-size: 0.9rem;
     border: none;
     cursor: pointer;
-    transition: background 0.12s ease;
+    transition: background 0.12s $ease;
 
     .nav-country-code {
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.05em;
       color: $color-accent;
       min-width: 1.5rem;
@@ -741,7 +741,7 @@
     z-index: 1020;
     box-shadow: 0 -6px 32px rgba(0, 0, 0, 0.12);
     height: calc(100vh - 70px);
-    transition: transform 0.3s ease;
+    transition: transform 0.3s $ease;
     will-change: transform;
     padding-top: 0;
     overflow-y: auto;
@@ -840,7 +840,7 @@
       width: 26px;
       height: 26px;
       color: $color-accent;
-      transition: transform 0.3s ease;
+      transition: transform 0.3s $ease;
     }
   }
 }
@@ -983,7 +983,7 @@ body:has(.home-layout) {
         font-size: 1.1rem;
         line-height: 1;
         color: $color-accent;
-        transition: transform 0.2s ease;
+        transition: transform 0.2s $ease;
       }
 
       @media (min-width: $bp-lg) {

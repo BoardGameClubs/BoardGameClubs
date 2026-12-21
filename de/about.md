@@ -33,6 +33,6 @@ Kennst du einen Brettspielclub, der noch nicht gelistet ist? [Füge ihn dem Verz
 
 ## Projekt unterstützen
 
-Dies ist ein kostenloses, von der Community getragenes Projekt. Wenn es dir nützt, kannst du [mir einen Kaffee spendieren](https://www.buymeacoffee.com/kkjdaniel) ☕ und so helfen, es am Laufen zu halten.
+Dies ist ein kostenloses, von der Community getragenes Projekt. Wenn es dir nützt, kannst du [mir einen Kaffee spendieren](https://www.buymeacoffee.com/kkjdaniel) und so helfen, es am Laufen zu halten.
 
 </div>

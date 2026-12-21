@@ -35,6 +35,9 @@ $font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif
 $font-heading: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 $font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
 
+// Motion
+$ease: cubic-bezier(0.22, 1, 0.36, 1);
+
 // Layout
 $max-width: 1200px;
 $sidebar-width: 480px;

@@ -85,7 +85,7 @@
   outline: none;
   background: $color-surface;
   color: $color-text;
-  transition: border-color 0.25s, box-shadow 0.25s;
+  transition: border-color 0.15s $ease, box-shadow 0.15s $ease;
 
   &:hover {
     border-color: rgba($color-accent, 0.4);
@@ -153,7 +153,7 @@
   color: inherit;
   opacity: 0.7;
   cursor: pointer;
-  transition: opacity 0.15s;
+  transition: opacity 0.15s $ease;
 
   svg {
     width: 12px;
@@ -198,7 +198,7 @@
   font-weight: 500;
   color: $color-primary-light;
   cursor: pointer;
-  transition: background 0.15s, color 0.15s;
+  transition: background 0.15s $ease, color 0.15s $ease;
 
   &[aria-selected="true"] {
     background: $color-surface;
@@ -266,7 +266,7 @@
     border-radius: 999px;
     font-size: 0.82rem;
     color: $color-text;
-    transition: background 0.15s, border-color 0.15s, color 0.15s;
+    transition: background 0.15s $ease, border-color 0.15s $ease, color 0.15s $ease;
   }
 
   input:checked + span {
@@ -299,7 +299,7 @@
   font-size: 0.8rem;
   white-space: nowrap;
   cursor: pointer;
-  transition: background 0.2s, border-color 0.2s, box-shadow 0.2s, transform 0.15s;
+  transition: background 0.15s $ease, border-color 0.15s $ease, box-shadow 0.15s $ease, transform 0.15s $ease;
   margin-left: auto;
 
   svg {
@@ -369,7 +369,7 @@
   font-size: 0.9rem;
   cursor: pointer;
   color: $color-text;
-  transition: background 0.15s;
+  transition: background 0.15s $ease;
 
   svg {
     color: $color-text-light;
@@ -406,7 +406,7 @@
     line-height: 1;
     padding: 0 0.15rem;
     cursor: pointer;
-    transition: color 0.15s;
+    transition: color 0.15s $ease;
 
     &:hover {
       color: $color-text;
@@ -467,7 +467,7 @@
     font-size: 0.88rem;
     font-weight: 600;
     text-decoration: none;
-    transition: background 0.15s ease;
+    transition: background 0.15s $ease;
 
     svg {
       width: 16px;
@@ -523,7 +523,7 @@
   border-radius: $border-radius;
   text-decoration: none;
   color: $color-text;
-  transition: background 0.15s ease, border-color 0.15s ease;
+  transition: background 0.15s $ease, border-color 0.15s $ease;
 
   &:hover {
     background: rgba($color-accent, 0.08);
@@ -573,8 +573,8 @@
   background: $color-surface;
   padding: 0.9rem 2.4rem 0.9rem 1.25rem;
   cursor: pointer;
-  transition: background 0.2s ease;
-  animation: fadeSlideIn 0.35s ease both;
+  transition: background 0.15s $ease;
+  animation: fadeSlideIn 0.35s $ease both;
 
   & + &:not(.club-card-add) {
     border-top: 1px solid rgba($color-border, 0.7);
@@ -612,7 +612,7 @@
     height: 20px;
     color: $color-text-light;
     opacity: 0.45;
-    transition: color 0.2s ease, opacity 0.2s ease;
+    transition: color 0.15s $ease, opacity 0.15s $ease;
   }
 
   // The "Add a club" tail card has no chevron — keep its padding symmetric.
@@ -654,7 +654,7 @@
     height: 60px;
     border-radius: $border-radius-sm;
     font-size: 1.35rem;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: 0.02em;
     line-height: 1;
   }
@@ -819,19 +819,17 @@
     background: rgba($color-accent, 0.25);
     border-radius: 50%;
     z-index: 1;
-    animation: user-pulse 2s ease-out infinite;
+    animation: user-pulse 2s $ease infinite;
   }
 }
 
 @keyframes user-pulse {
   0% {
-    width: 22px;
-    height: 22px;
+    transform: translate(-50%, -50%) scale(1);
     opacity: 1;
   }
   100% {
-    width: 60px;
-    height: 60px;
+    transform: translate(-50%, -50%) scale(2.73);
     opacity: 0;
   }
 }
@@ -945,7 +943,7 @@
     text-decoration: underline;
     text-decoration-color: rgba($color-text-light, 0.6);
     text-underline-offset: 0.15em;
-    transition: color 0.15s, text-decoration-color 0.15s;
+    transition: color 0.15s $ease, text-decoration-color 0.15s $ease;
 
     &:hover {
       color: $color-accent;
@@ -1074,7 +1072,7 @@
     .detail-icon {
       display: inline-block;
       margin-right: 0.5rem;
-      color: $color-accent;
+      color: $color-text-light;
       vertical-align: -0.2em;
 
       svg {
@@ -1139,10 +1137,8 @@
   .club-links-heading {
     margin: 2rem 0 0;
     font-weight: 600;
-    font-size: 0.75rem;
-    color: $color-accent;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
+    font-size: 0.875rem;
+    color: $color-accent-text;
   }
 
   .club-links-box {
@@ -1164,7 +1160,7 @@
       font-size: 0.88rem;
       color: $color-text;
       background: $color-surface;
-      transition: color 0.2s;
+      transition: color 0.15s $ease;
 
       svg:first-child {
         color: $color-accent;
@@ -1248,7 +1244,7 @@
       border: 1px solid $color-border;
       border-radius: 6px;
       background: transparent;
-      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+      transition: border-color 0.15s $ease, color 0.15s $ease, background 0.15s $ease;
 
       span {
         text-box: trim-both cap alphabetic;
@@ -1281,7 +1277,7 @@
   font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
-  transition: background 0.2s;
+  transition: background 0.15s $ease;
 
   &:hover {
     text-decoration: none;
@@ -1314,7 +1310,6 @@
   font-size: 0.82rem;
   color: $color-text-light;
   margin-bottom: 0.4rem;
-  font-style: italic;
 }
 
 // ─── Noscript fallback ───
@@ -1404,7 +1399,7 @@ noscript .club-list {
     height: 48px;
     border-radius: $border-radius-sm;
     font-size: 1.1rem;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: 0.02em;
     line-height: 1;
   }
@@ -1419,7 +1414,7 @@ noscript .club-list {
     font-size: 0.92rem;
     color: $color-text;
     margin-bottom: 0.1rem;
-    transition: color 0.15s;
+    transition: color 0.15s $ease;
   }
 
   .popup-days {
@@ -1447,9 +1442,11 @@ noscript .club-list {
 }
 
 // ─── Marker cluster overrides ───
-.marker-cluster-small,
-.marker-cluster-medium,
-.marker-cluster-large {
+// Scoped to the marker pane so they outrank markercluster-default, which
+// main.scss imports after this file.
+.leaflet-marker-pane .marker-cluster-small,
+.leaflet-marker-pane .marker-cluster-medium,
+.leaflet-marker-pane .marker-cluster-large {
   background-color: rgba($color-accent, 0.2);
 
   div {
@@ -1460,14 +1457,14 @@ noscript .club-list {
   }
 }
 
-.marker-cluster-small div {
+.leaflet-marker-pane .marker-cluster-small div {
   background-color: $color-accent;
 }
 
-.marker-cluster-medium div {
+.leaflet-marker-pane .marker-cluster-medium div {
   background-color: color.adjust($color-accent, $lightness: -5%);
 }
 
-.marker-cluster-large div {
+.leaflet-marker-pane .marker-cluster-large div {
   background-color: color.adjust($color-accent, $lightness: -10%);
 }

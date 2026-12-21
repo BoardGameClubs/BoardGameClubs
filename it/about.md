@@ -33,6 +33,6 @@ Conosci un club di giochi da tavolo che non è ancora elencato? [Aggiungilo alla
 
 ## Sostieni il progetto
 
-Questo è un progetto gratuito, gestito dalla comunità. Se ti è utile, puoi [offrirmi un caffè](https://www.buymeacoffee.com/kkjdaniel) ☕ per aiutare a mandarlo avanti.
+Questo è un progetto gratuito, gestito dalla comunità. Se ti è utile, puoi [offrirmi un caffè](https://www.buymeacoffee.com/kkjdaniel) per aiutare a mandarlo avanti.
 
 </div>
