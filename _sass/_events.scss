@@ -16,7 +16,7 @@
 }
 
 .events-country {
-  color: $color-primary-light;
+  color: $color-accent;
   white-space: nowrap;
 }
 
@@ -506,8 +506,8 @@ button.cal-day {
   height: 60px;
   padding: 0 0.4rem;
   border-radius: $border-radius-sm;
-  background: $color-tag;
-  color: $color-text;
+  background: rgba($color-accent, 0.1);
+  color: color.adjust($color-accent, $lightness: -10%);
   line-height: 1;
   white-space: nowrap;
 }
@@ -525,7 +525,6 @@ button.cal-day {
 .event-card-month {
   font-size: 0.75rem;
   font-weight: 600;
-  color: $color-text-light;
 }
 
 .event-card-content {
