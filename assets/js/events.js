@@ -20,9 +20,8 @@
 
   function escapeHtml(text) {
     if (!text) return "";
-    var div = document.createElement("div");
-    div.appendChild(document.createTextNode(text));
-    return div.innerHTML;
+    return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
   function langPrefix() {
@@ -380,6 +379,11 @@
     var onBreakpoint = function () { if (cal.events.length) renderCalendar(); };
     if (phoneQuery.addEventListener) phoneQuery.addEventListener("change", onBreakpoint);
     else if (phoneQuery.addListener) phoneQuery.addListener(onBreakpoint);
+    // Rendering replaces the button that had focus.
+    var focusDay = function (iso) {
+      var btn = el.querySelector('[data-day="' + iso + '"]');
+      if (btn) btn.focus({ preventScroll: true });
+    };
     el.addEventListener("click", function (e) {
       var t = e.target.closest ? e.target : null;
       if (!t) return;
@@ -394,8 +398,10 @@
         return;
       }
       if (t.closest("[data-cal-close]")) {
+        var closed = cal.selected;
         cal.selected = null;
         renderCalendar();
+        focusDay(closed);
         return;
       }
       var day = t.closest("[data-day]");
@@ -404,6 +410,7 @@
         cal.selected = cal.selected === iso ? null : iso;
         if (cal.selected && iso.slice(0, 7) !== cal.month) cal.month = iso.slice(0, 7);
         renderCalendar();
+        focusDay(iso);
         var panel = el.querySelector(".cal-panel");
         if (panel && panel.scrollIntoView) panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }

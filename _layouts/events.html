@@ -49,4 +49,5 @@ prepositions vary per country and language ("the United States").{% endcomment %
     event_format_tournament: {{ i18n.event_format_tournament[lang] | jsonify }}
   };
 </script>
-<script src="{{ '/assets/js/events.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+{% comment %}Deferred: it reads window.GameClub, which default.html sets further down.{% endcomment %}
+<script defer src="{{ '/assets/js/events.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

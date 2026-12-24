@@ -53,7 +53,9 @@
     try { localStorage.setItem(STORAGE_KEY, code); } catch (e) {}
   }
 
-  function writeUrlCode(code, replace) {
+  // Always replaces the history entry: nothing restores a page to an earlier
+  // country, so a pushed entry would only make Back look broken.
+  function writeUrlCode(code) {
     var params = new URLSearchParams(window.location.search);
     var defaultCode = canonicalise((window.GameClub && window.GameClub.defaultCountryCode) || "GB");
     // Only drop the param when a param-less URL would resolve to the same
@@ -73,11 +75,8 @@
     }
     var qs = params.toString();
     var newUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
-    if (replace) {
-      history.replaceState(null, "", newUrl);
-    } else {
-      history.pushState(null, "", newUrl);
-    }
+    // app.js keeps the location pin in history.state.
+    history.replaceState(history.state, "", newUrl);
   }
 
   var resolvedFromExplicitSignal = false;
@@ -144,7 +143,7 @@
         // No usable country, or one we don't cover: show the whole globe.
         if (!code || !getProfile(code)) { requestWorldView(); return; }
         if (code === activeCode) return;
-        setActive(code, { persist: false, updateUrl: true, replaceUrl: true });
+        setActive(code, { persist: false, detected: true });
       })
       .catch(function () { requestWorldView(); });
   }
@@ -158,18 +157,20 @@
     }
   }
 
+  // options.persist: false keeps the visitor's saved choice as it is.
+  // options.detected: true marks an IP guess; anything else is the visitor's
+  // own choice, even of the country already active, and outranks the guess.
   function setActive(code, options) {
     options = options || {};
     var profile = getProfile(code);
     if (!profile) return;
-    if (profile.code === activeCode && !options.force) return;
-    activeCode = profile.code;
+    if (!options.detected) resolvedFromExplicitSignal = true;
     if (options.persist !== false) {
       writeStoredCode(profile.code);
     }
-    if (options.updateUrl !== false) {
-      writeUrlCode(profile.code, options.replaceUrl !== false);
-    }
+    if (profile.code === activeCode) return;
+    activeCode = profile.code;
+    writeUrlCode(profile.code);
     updateNavLabel(profile);
     notify(profile, options);
   }
@@ -225,6 +226,23 @@
       var isActive = opt.getAttribute("data-country") === profile.code;
       opt.classList.toggle("is-active", isActive);
     }
+    updateNavLinks(profile);
+  }
+
+  // Localised pages ignore the saved country (see resolveInitial), so their
+  // site links have to carry one that differs from the language's default.
+  function updateNavLinks(profile) {
+    var config = window.GameClub || {};
+    if ((config.language || "en") === "en") return;
+    // On a club or event page the default is the listing's country, not the
+    // language's.
+    var isDefault = !config.countryImplied && profile.code === config.defaultCountryCode;
+    var links = document.querySelectorAll(".nav-menu a, .site-brand-wrap a, .footer-links a");
+    for (var i = 0; i < links.length; i++) {
+      var path = links[i].getAttribute("href").split("?")[0];
+      if (path.charAt(0) !== "/") continue;
+      links[i].setAttribute("href", isDefault ? path : path + "?" + URL_PARAM + "=" + profile.code);
+    }
   }
 
   // Close any other open nav menu/dropdown before opening this one, so only
@@ -264,7 +282,7 @@
         var code = this.getAttribute("data-country");
         container.classList.remove("is-open");
         if (toggle) toggle.setAttribute("aria-expanded", "false");
-        setActive(code, { persist: true, updateUrl: true, replaceUrl: false });
+        setActive(code);
       });
     }
 
@@ -383,8 +401,19 @@
     bar.querySelector(".lang-banner-dismiss").addEventListener("click", function () {
       try { localStorage.setItem(BANNER_DISMISS_KEY, "1"); } catch (e) {}
       bar.remove();
+      window.removeEventListener("resize", syncHeight);
+      syncHeight();
     });
     document.body.insertBefore(bar, document.body.firstChild);
+
+    // The home page is sized to the viewport, so its layout needs to know how
+    // much of it the banner takes (see .home-layout in _layout.scss).
+    function syncHeight() {
+      document.documentElement.style.setProperty("--lang-banner-height", bar.offsetHeight + "px");
+      if (window.GameClubMap) window.GameClubMap.invalidateSize();
+    }
+    window.addEventListener("resize", syncHeight);
+    syncHeight();
   }
 
   // ── Public API ───────────────────────────────────────────────────────
@@ -403,7 +432,7 @@
     activeCode = resolveInitial();
     // Ensure URL reflects the resolved code (so a localStorage-resolved
     // choice gets a ?country= param for bookmarking).
-    writeUrlCode(activeCode, true);
+    writeUrlCode(activeCode);
     wireNav();
     wireBurger();
     maybeShowLangBanner();

@@ -13,6 +13,17 @@
   font-size: 0.85rem;
   border-bottom: 1px solid rgba(#000, 0.1);
 
+  // Stacks above the fixed mobile header (see .site-header).
+  body:has(.home-layout) & {
+    @media (max-width: $bp-lg - 1) {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1030;
+    }
+  }
+
   .lang-banner-link {
     color: #fff;
     text-decoration: underline;
@@ -59,7 +70,7 @@
   body:has(.home-layout) & {
     @media (max-width: $bp-lg - 1) {
       position: fixed;
-      top: 0;
+      top: var(--lang-banner-height, 0px);
       left: 0;
       right: 0;
     }
@@ -685,21 +696,22 @@
 }
 
 // ─── Home Layout: map + sidebar ───
+// --lang-banner-height is set by country-selector.js while the banner shows.
 .home-layout {
   display: flex;
   flex-direction: column;
 
   @media (max-width: $bp-lg - 1) {
-    height: calc(100vh - 64px);
+    height: calc(100vh - 64px - var(--lang-banner-height, 0px));
     overflow: hidden;
     position: relative;
-    margin-top: 64px; // offset for fixed header
+    margin-top: calc(64px + var(--lang-banner-height, 0px)); // offset for fixed header
   }
 
   @media (min-width: $bp-lg) {
     flex-direction: row;
     // Reserve room for the compact desktop footer below the map+sidebar
-    height: calc(100vh - 55px - 52px);
+    height: calc(100vh - 55px - 52px - var(--lang-banner-height, 0px));
   }
 }
 

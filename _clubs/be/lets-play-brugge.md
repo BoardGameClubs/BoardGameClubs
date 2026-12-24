@@ -1,6 +1,6 @@
 ---
 country: "BE"
-name: "Let&apos;s Play Brugge"
+name: "Let's Play Brugge"
 days: ["Saturday"]
 time: "from 19:00"
 frequency: "3rd and 5th Saturday of the month"

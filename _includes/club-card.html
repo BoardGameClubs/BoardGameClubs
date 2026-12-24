@@ -1,9 +1,10 @@
+{% include schedule-labels.html days=club.days frequency=club.frequency %}
 <a class="club-card" href="{{ club.url | relative_url }}">
   <div class="club-card-header">
-    <div class="club-name">{{ club.name }}</div>
+    <div class="club-name">{{ club.name | escape_once }}</div>
   </div>
   <div class="club-card-meta">
-    <div class="club-days"><i data-lucide="calendar"></i><span>{{ club.days | join: ", " }}{% if club.frequency and club.frequency != "Weekly" %} · {{ club.frequency }}{% endif %}</span></div>
+    <div class="club-days"><i data-lucide="calendar"></i><span>{{ translated_days }}{% if club.frequency and club.frequency != "Weekly" %} · {{ frequency_label | escape_once }}{% endif %}</span></div>
   </div>
   <i data-lucide="chevron-right" class="club-card-chevron"></i>
 </a>

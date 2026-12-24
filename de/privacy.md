@@ -20,6 +20,7 @@ Board Game Clubs ist ein kostenloses, von der Community gepflegtes Verzeichnis. 
 - Wir verkaufen, teilen oder vermieten keine Daten.
 - Wir nutzen ein datenschutzfreundliches Analyse-Tool, das einzelne Besucher:innen nicht identifiziert.
 - Einige Funktionen (Postleitzahlsuche, „Meinen Standort verwenden") senden Daten an Drittanbieter, aber nur, wenn du sie aktiv nutzt.
+- Auf den englischen Seiten schätzt ein Drittanbieter dein Land anhand deiner IP-Adresse, solange du keines ausgewählt hast.
 
 ## Was wir sammeln
 
@@ -39,6 +40,10 @@ Alle Details findest du in der [Datenschutzerklärung von GoatCounter](https://w
 ### Server-Logs
 
 Die Website wird auf [GitHub Pages](https://docs.github.com/en/pages) gehostet. GitHub erfasst möglicherweise grundlegende Webserver-Logs (z. B. IP-Adressen und Anfrage-Zeitstempel) zur Missbrauchsprävention und Sicherheit. Siehe [GitHubs Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) für Details.
+
+### Ländererkennung
+
+Wenn du eine englische Seite öffnest und noch kein Land ausgewählt hast, fragt dein Browser bei [ipapi.co](https://ipapi.co/) ab, in welchem Land du dich befindest, damit wir dir Clubs in deiner Nähe zeigen können. ipapi.co erhält dafür deine IP-Adresse. Wir verwenden nur das Land und speichern es nicht. Sobald du im Menü ein Land auswählst, entfällt diese Anfrage. Auf den deutschen Seiten findet sie nicht statt. Details findest du in der [Datenschutzerklärung von ipapi.co](https://ipapi.co/privacy/).
 
 ## Optionale Funktionen mit Drittanbietern
 

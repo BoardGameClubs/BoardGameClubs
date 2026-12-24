@@ -88,6 +88,19 @@
       clubInitials(name) + "</div>";
   }
 
+  // "Tuesday, Sunday · Monthly" in the page language. Free-form frequencies
+  // ("Monthly (first Saturday)") have no translation and show as written.
+  function scheduleText(club) {
+    var i18n = window.GameClubI18n || {};
+    var dayNames = i18n.days || {};
+    var frequencies = i18n.frequencies || {};
+    var text = club.days.map(function (d) { return dayNames[d] || d; }).join(", ");
+    if (club.frequency && club.frequency !== "Weekly") {
+      text += " · " + (frequencies[club.frequency] || club.frequency);
+    }
+    return text;
+  }
+
   function createPinIcon(color, iconSvg) {
     var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="31" height="46" viewBox="0 0 31 46">' +
       '<path d="M15.5 0C6.9 0 0 6.9 0 15.5C0 27.1 15.5 46 15.5 46S31 27.1 31 15.5C31 6.9 24.1 0 15.5 0z" fill="' + color + '"/>' +
@@ -180,7 +193,8 @@
         maxClusterRadius: 40,
         spiderfyOnMaxZoom: true,
         showCoverageOnHover: false,
-        chunkedLoading: true,
+        // No chunkedLoading: clearLayers() doesn't cancel the chunks still to
+        // come, so a redraw during loading would add those pins twice.
       });
 
       this.map.addLayer(this.markers);
@@ -257,10 +271,7 @@
               ? club.start_date + " - " + club.end_date
               : club.start_date);
       } else {
-        daysText = club.days.join(", ");
-        if (club.frequency && club.frequency !== "Weekly") {
-          daysText += " · " + club.frequency;
-        }
+        daysText = scheduleText(club);
       }
       var daysLine = '<div class="popup-days">' + window.GameClubIcons.svg("calendar") + '<span>' + self.escapeHtml(daysText) + '</span></div>';
 
@@ -324,7 +335,9 @@
       }
     },
 
-    showUserLocation: function (lat, lng) {
+    // Drops the location pin and frames it with `nearby` (the closest clubs).
+    // Never fit to the marker layer here: it holds every country's pins.
+    showUserLocation: function (lat, lng, nearby) {
       if (this.userMarker) {
         this.map.removeLayer(this.userMarker);
       }
@@ -340,13 +353,11 @@
       this.userMarker = L.marker([lat, lng], { icon: icon, zIndexOffset: 1000 })
         .addTo(this.map);
 
-      var bounds = this.markers.getBounds();
-      if (bounds.isValid()) {
-        bounds.extend([lat, lng]);
-        this.map.fitBounds(bounds, { padding: [30, 30] });
-      } else {
-        this.map.setView([lat, lng], 12);
-      }
+      var bounds = L.latLngBounds([[lat, lng]]);
+      nearby.forEach(function (club) {
+        bounds.extend([club.location.lat, club.location.lng]);
+      });
+      this.map.fitBounds(bounds, { padding: [30, 30], maxZoom: 12 });
     },
 
     escapeHtml: function (text) {
@@ -373,4 +384,5 @@
   window.GameClubMap.typeColors = typeColors;
   window.GameClubMap.typeIcons = typeIcons;
   window.GameClubMap.initialsTile = initialsTile;
+  window.GameClubMap.scheduleText = scheduleText;
 })();

@@ -15,15 +15,12 @@ _layouts/club.html.{% endcomment %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if page.layout == "club" %}
   {% assign club_type_label = i18n.club_type_board_games[lang] %}{% if page.type %}{% assign first_type = page.type | first %}{% if first_type == "RPG" %}{% assign club_type_label = i18n.club_type_rpg[lang] %}{% elsif first_type == "Wargames" %}{% assign club_type_label = i18n.club_type_wargames[lang] %}{% elsif first_type == "BOTC" %}{% assign club_type_label = i18n.club_type_botc[lang] %}{% elsif first_type == "TCG" %}{% assign club_type_label = i18n.club_type_tcg[lang] %}{% endif %}{% endif %}
-  <title>{{ page.name }} | {{ club_type_label }} Club | {{ site.title }}</title>
-  <meta name="description" content="{{ page.description | strip_html | truncate: 160 }}">
+  <title>{{ page.name | escape_once }} | {{ club_type_label }} Club | {{ site.title }}</title>
 {% elsif page.layout == "event" %}
-  <title>{{ page.name }} | {{ i18n.event_title_suffix[lang] }} | {{ site.title }}</title>
-  {% if page.description and page.description != "" %}
-  <meta name="description" content="{{ page.description | strip_html | truncate: 160 }}">
-  {% else %}
-  <meta name="description" content="{{ page.name }}, {{ page.start_date | date: '%-d %b %Y' }}{% if page.end_date and page.end_date != page.start_date %} - {{ page.end_date | date: '%-d %b %Y' }}{% endif %}, {{ page.location.name }}. {{ i18n.event_title_suffix[lang] }} | {{ site.title }}">
-  {% endif %}
+  <title>{{ page.name | escape_once }} | {{ i18n.event_title_suffix[lang] }} | {{ site.title }}</title>
+  {% unless page.description and page.description != "" %}
+  <meta name="description" content="{{ page.name | escape_once }}, {{ page.start_date | date: '%-d %b %Y' }}{% if page.end_date and page.end_date != page.start_date %} - {{ page.end_date | date: '%-d %b %Y' }}{% endif %}, {{ page.location.name | escape_once }}. {{ i18n.event_title_suffix[lang] }} | {{ site.title }}">
+  {% endunless %}
 {% elsif page.title %}
   <title>{{ page.title }} | {{ site.title }}</title>
 {% else %}
@@ -48,7 +45,7 @@ en_US default; Facebook/Twitter parsers use the last og:locale tag).{% endcommen
 {% endif %}{% endfor %}
 {% if page.collection == "clubs" or page.collection == "events" %}{% if page.location.lat and page.location.lng %}
 <meta name="geo.position" content="{{ page.location.lat }};{{ page.location.lng }}">
-<meta name="geo.placename" content="{{ page.location.address }}">
+<meta name="geo.placename" content="{{ page.location.address | escape_once }}">
 <meta name="ICBM" content="{{ page.location.lat }}, {{ page.location.lng }}">
 {% endif %}{% endif %}
 {% comment %}hreflang pairs for translatable static pages. Each block lists

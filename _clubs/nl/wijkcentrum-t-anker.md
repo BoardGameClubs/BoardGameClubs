@@ -1,6 +1,6 @@
 ---
 country: "NL"
-name: "Wijkcentrum &apos;t Anker"
+name: "Wijkcentrum 't Anker"
 days: ["Sunday"]
 time: "12:00 - 18:00"
 frequency: "Monthly"
@@ -16,5 +16,5 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  Wijkcentrum &apos;t Anker is a board game club in De Lier, the Netherlands.
+  Wijkcentrum 't Anker is a board game club in De Lier, the Netherlands.
 ---

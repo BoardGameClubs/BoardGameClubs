@@ -31,7 +31,8 @@ gb:
   earth_radius: 3959
   postcode:
     service: "postcodes_io"
-    regex: "^[A-Z]{1,2}\\d"
+    regex: "^[A-Z]{1,2}\\d" # partial codes too: postcodes.io autocompletes them
+    full_regex: "^[A-Z]{1,2}\\d[A-Z\\d]? ?\\d[A-Z]{2}$"
   distance_options: [5, 10, 25, 50]
   currency: "GBP"
   currency_symbol: "£"

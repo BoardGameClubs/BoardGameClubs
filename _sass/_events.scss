@@ -398,7 +398,7 @@ button.cal-day {
 
 .events-month {
   margin-bottom: 1.75rem;
-  scroll-margin-top: 1rem;
+  scroll-margin-top: 5rem; // clears the sticky header (~67px)
   animation: fadeSlideIn 0.35s $ease both;
 }
 

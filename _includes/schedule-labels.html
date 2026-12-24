@@ -1,0 +1,6 @@
+{% comment %}Sets translated_days and frequency_label for the caller, in the page
+language (lang). Free-form frequencies ("Monthly (first Saturday)") have no
+translation and stay as written.{% endcomment %}
+{% assign translated_days = "" %}{% for d in include.days %}{% assign day_key = "day_" | append: d | downcase %}{% capture translated_day %}{{ site.data.i18n[day_key][lang] | default: d }}{% endcapture %}{% if forloop.first %}{% assign translated_days = translated_day %}{% else %}{% assign translated_days = translated_days | append: ", " | append: translated_day %}{% endif %}{% endfor %}
+{% assign frequency_key = include.frequency | downcase | remove: "-" | replace: " ", "_" | prepend: "frequency_" %}
+{% assign frequency_label = site.data.i18n[frequency_key][lang] | default: include.frequency %}

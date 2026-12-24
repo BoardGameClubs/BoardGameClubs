@@ -1,0 +1,21 @@
+<script>
+  (function () {
+    var back = document.getElementById("club-back-link");
+    if (!back) return;
+    back.addEventListener("click", function (e) {
+      // Prefer real history when the visitor came straight from the map or the
+      // events calendar, so their search, filters and map position are exactly
+      // as they left them. Otherwise (direct visits, or a language switch on
+      // this page) the href leads there.
+      try {
+        var from = new URL(document.referrer);
+        if (from.origin === window.location.origin &&
+            /^(\/(de|it|fr|es|pl))?\/(events\/)?$/.test(from.pathname) &&
+            window.history.length > 1) {
+          e.preventDefault();
+          history.back();
+        }
+      } catch (err) {}
+    });
+  })();
+</script>

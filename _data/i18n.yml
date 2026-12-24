@@ -421,6 +421,15 @@ searching:
   es: "Buscando…"
   pl: "Wyszukiwanie…"
 
+# Option in the search dropdown that looks the typed text up as a place name.
+search_places:
+  en: "Find places matching “%QUERY%”"
+  de: "Orte zu „%QUERY%“ suchen"
+  it: "Cerca luoghi per “%QUERY%”"
+  fr: "Chercher des lieux pour « %QUERY% »"
+  es: "Buscar lugares para «%QUERY%»"
+  pl: "Szukaj miejsc dla „%QUERY%”"
+
 filter_clubs:
   en: "Filter clubs"
   de: "Clubs filtern"

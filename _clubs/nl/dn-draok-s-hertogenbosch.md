@@ -1,6 +1,6 @@
 ---
 country: "NL"
-name: "d&apos;n Draok &apos;s-Hertogenbosch"
+name: "d'n Draok 's-Hertogenbosch"
 days: ["Various"]
 time: ""
 frequency: "Weekly"
@@ -16,5 +16,5 @@ facebook: ""
 discord: ""
 bgg: ""
 description: >-
-  d&apos;n Draok &apos;s-Hertogenbosch is a board game club in 's-Hertogenbosch, the Netherlands.
+  d'n Draok 's-Hertogenbosch is a board game club in 's-Hertogenbosch, the Netherlands.
 ---

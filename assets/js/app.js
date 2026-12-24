@@ -15,9 +15,14 @@
   var search;
   var debounceTimer;
   var initialised = false;
-  // The picked location pin ({lat, lng, label}), mirrored into the URL so
-  // navigating to a club page and back restores it.
+  // The picked location pin ({lat, lng, label, device}), kept in history.state
+  // so navigating to a club page and back restores it. It stays out of the URL
+  // because analytics, referrers and server logs all see that.
   var userLocation = null;
+  // Whether the map has been over the active country since the pin was set.
+  var pinCountrySeen = false;
+  // The filters the current pins were drawn for (see drawPins).
+  var drawnPins = null;
   // Set when a map viewport was restored from the URL: the next fit-to-country
   // in update() must not stomp the restored view.
   var suppressNextFit = false;
@@ -82,7 +87,7 @@
         updateSearchPlaceholder(activeCountry);
         restoreFromUrl();
         bindEvents();
-        restoreLocationFromUrl();
+        restoreLocation();
         restoreMapViewFromUrl();
         update(true);
         initialised = true;
@@ -93,6 +98,8 @@
           dismissLocationIfPannedAway();
           writeUrlParams();
         });
+        // A restored pin was framed before that listener existed.
+        dismissLocationIfPannedAway();
         // Clicking through to a club in another country is a statement of
         // intent: the visitor is browsing THAT country now. Rewrite this
         // page's history entry to the club's country just before leaving,
@@ -112,7 +119,7 @@
           if (!code || code === active) return;
           var params = new URLSearchParams(window.location.search);
           params.set("country", code);
-          history.replaceState(null, "", window.location.pathname + "?" + params.toString());
+          history.replaceState(history.state, "", window.location.pathname + "?" + params.toString());
         });
         if (window.GameClubCountry) {
           window.GameClubCountry.onChange(handleCountryChange);
@@ -141,6 +148,10 @@
     activeCountry = profile;
     var scoped = clubsForCountry(profile.code);
 
+    if (userLocation && !inBounds(profile, userLocation.lat, userLocation.lng)) {
+      window.GameClubLocation.clearLocation({ skipUpdate: true });
+    }
+
     search.allClubs = scoped;
     search.setCountry(profile);
 
@@ -151,7 +162,7 @@
 
     populateDistanceOptions(profile);
 
-    // update() calls map.fitToMarkers() to frame the new country's clubs,
+    // update() calls map.fitToBounds() to frame the new country's clubs,
     // which gives a tighter view than the static map_center + map_zoom
     // defaults. Those defaults only kick in when no clubs are visible
     // (e.g. an empty result set).
@@ -204,45 +215,80 @@
     syncFilterUi();
   }
 
-  // Restore a location pin (postcode/place/geolocate pick) from the URL.
-  // Runs after bindEvents so GameClubLocation is initialised (the pill
-  // element only exists to setActive on after init).
-  function restoreLocationFromUrl() {
+  function inBounds(profile, lat, lng) {
+    var b = profile.bounds;
+    return lat >= b.lat[0] && lat <= b.lat[1] && lng >= b.lng[0] && lng <= b.lng[1];
+  }
+
+  // The country to browse for a device position: the active one if it covers
+  // the position, else the nearest club's. If that doesn't cover it either,
+  // stay put (US bounds leave out Alaska and Hawaii, for instance).
+  function countryAt(lat, lng) {
+    var active = getActiveCountry();
+    if (inBounds(active, lat, lng)) return active.code;
+    var nearest = null;
+    var best = Infinity;
+    ALL_CLUBS.forEach(function (club) {
+      var d = search.haversine(lat, lng, club.location.lat, club.location.lng);
+      if (d < best) {
+        best = d;
+        nearest = club.country;
+      }
+    });
+    var profile = window.GameClubCountry.getProfile(nearest);
+    return profile && inBounds(profile, lat, lng) ? profile.code : active.code;
+  }
+
+  function placeLocation(location) {
+    userLocation = location;
+    pinCountrySeen = false;
+    search.setUserLocation(location.lat, location.lng);
+    map.showUserLocation(location.lat, location.lng, search.getFiltered().slice(0, 5));
+    setDistanceEnabled(true);
+  }
+
+  function savedLocation() {
+    var saved = history.state && history.state.userLocation;
+    if (saved) {
+      // The privacy policy promises that a reload forgets the device position.
+      var nav = performance.getEntriesByType("navigation")[0];
+      return saved.device && nav && nav.type === "reload" ? null : saved;
+    }
+    // Links from when the pin was part of the URL.
     var params = new URLSearchParams(window.location.search);
     var lat = parseFloat(params.get("lat"));
     var lng = parseFloat(params.get("lng"));
-    if (isNaN(lat) || isNaN(lng)) return;
-    var label = params.get("loc") || i18n.my_location || "My location";
+    if (isNaN(lat) || isNaN(lng)) return null;
+    return { lat: lat, lng: lng, label: params.get("loc") || i18n.my_location || "My location" };
+  }
 
-    userLocation = { lat: lat, lng: lng, label: label };
-    search.setUserLocation(lat, lng);
-    map.showUserLocation(lat, lng);
-    setDistanceEnabled(true);
-    if (window.GameClubLocation && window.GameClubLocation.setActive) {
-      window.GameClubLocation.setActive(label);
-    }
+  // Runs after bindEvents so GameClubLocation is initialised (the pill
+  // element only exists to setActive on after init).
+  function restoreLocation() {
+    var location = savedLocation();
+    if (!location) return;
+    placeLocation(location);
+    window.GameClubLocation.setActive(location.label);
   }
 
   // A location pin only means something near where it was set. When the map
   // centre leaves the active country's bounds entirely (panned off to browse
   // another country), the pin and its distance filter are stale context;
-  // dismiss them rather than sorting a faraway list against them.
+  // dismiss them rather than sorting a faraway list against them. Only once
+  // the map has been over the country, though: a pin can lie outside the
+  // bounds, and an interrupted animation reports a view from before the pin.
   function dismissLocationIfPannedAway() {
-    if (!userLocation) return;
-    var profile = getActiveCountry();
-    var b = profile && profile.bounds;
     var view = map.getView();
-    if (!b || !b.lat || !b.lng || !view) return;
-    if (view.lat < b.lat[0] || view.lat > b.lat[1] ||
-        view.lng < b.lng[0] || view.lng > b.lng[1]) {
-      if (window.GameClubLocation && window.GameClubLocation.clearLocation) {
-        window.GameClubLocation.clearLocation({ keepView: true });
-      }
+    if (!userLocation || !view) return;
+    if (inBounds(getActiveCountry(), view.lat, view.lng)) {
+      pinCountrySeen = true;
+    } else if (pinCountrySeen) {
+      window.GameClubLocation.clearLocation({ keepView: true });
     }
   }
 
   // Restore the map viewport ("map=lat,lng,zoom") from the URL. Runs after
-  // restoreLocationFromUrl on purpose: the saved viewport is where the user
+  // restoreLocation on purpose: the saved viewport is where the user
   // actually left the map, which may be nowhere near their location pin
   // (e.g. browsing DE clubs, then panning to the US).
   function restoreMapViewFromUrl() {
@@ -281,9 +327,8 @@
     var params = new URLSearchParams();
     // Always stamp the ACTIVE country, never merely preserve an existing
     // param: the active country can come from sources that never wrote the
-    // URL (postcode/place auto-switch, geo-detect), and a home URL carrying
-    // a location pin but no country resolves to the wrong dataset on
-    // back/reload/share.
+    // URL (postcode/place auto-switch, geo-detect), and a home URL without
+    // it resolves to the wrong dataset on back/reload/share.
     var activeProfile = getActiveCountry();
     if (activeProfile && activeProfile.code) {
       params.set("country", activeProfile.code);
@@ -298,29 +343,31 @@
     if (types) params.set("type", types);
     if (days) params.set("days", days);
     if (distance) params.set("distance", distance);
-    if (userLocation) {
-      params.set("lat", userLocation.lat.toFixed(5));
-      params.set("lng", userLocation.lng.toFixed(5));
-      params.set("loc", userLocation.label);
-    }
     var view = map && map.getView ? map.getView() : null;
     if (view) {
       params.set("map", view.lat.toFixed(5) + "," + view.lng.toFixed(5) + "," + view.zoom);
     }
 
     var newUrl = window.location.pathname + (params.toString() ? "?" + params.toString() : "");
-    history.replaceState(null, "", newUrl);
+    history.replaceState(userLocation ? { userLocation: userLocation } : null, "", newUrl);
+  }
+
+  // The map shows pins from every country (same text/type/day filters, but
+  // no distance filter) so users browsing one country still see clubs in
+  // others, plus upcoming events as their own pin type. The sidebar list
+  // stays scoped to the active country's clubs to keep units, sort and
+  // postcode search behaving consistently. So a country or location change
+  // leaves the pins alone, and redrawing ~2,000 of them is slow on phones.
+  function drawPins() {
+    var filters = JSON.stringify([search.searchQuery, search.typeFilters, search.dayFilters]);
+    if (filters === drawnPins) return;
+    drawnPins = filters;
+    map.addClubs(search.getMapPins(ALL_CLUBS.concat(ALL_EVENTS)));
   }
 
   function update(fitMap) {
     var filteredForList = search.getFiltered();
-    // The map shows pins from every country (same text/type/day filters, but
-    // no distance filter) so users browsing one country still see clubs in
-    // others, plus upcoming events as their own pin type. The sidebar list
-    // stays scoped to the active country's clubs to keep units, sort and
-    // postcode search behaving consistently.
-    var pinsForMap = search.getMapPins(ALL_CLUBS.concat(ALL_EVENTS));
-    map.addClubs(pinsForMap);
+    drawPins();
     if (fitMap) {
       if (!map.userMarker && !suppressNextFit) {
         // Fit to the active country's clubs, not the global pins, or the map
@@ -427,7 +474,7 @@
   function cardHtml(club, unitLabel) {
     var icons = window.GameClubIcons;
     var distanceBadge = "";
-    if (club._distance !== undefined) {
+    if (userLocation && club._distance !== undefined) {
       distanceBadge =
         '<span class="club-distance">' +
         club._distance.toFixed(1) + " " + escapeHtml(unitLabel) +
@@ -448,11 +495,8 @@
       ? '<div class="club-venue">' + icons.svg("map-pin") + "<span>" + escapeHtml(club.location.name) + "</span></div>"
       : "";
 
-    var daysText = club.days.join(", ");
-    if (club.frequency && club.frequency !== "Weekly") {
-      daysText += " · " + club.frequency;
-    }
-    var daysLine = '<div class="club-days">' + icons.svg("calendar") + "<span>" + escapeHtml(daysText) + "</span></div>";
+    var daysLine = '<div class="club-days">' + icons.svg("calendar") + "<span>" +
+      escapeHtml(window.GameClubMap.scheduleText(club)) + "</span></div>";
 
     var meta = '<div class="club-card-meta">' + venue + daysLine + "</div>";
 
@@ -653,26 +697,25 @@
     }
 
     window.GameClubLocation.init(
-      function (lat, lng, label) {
-        userLocation = { lat: lat, lng: lng, label: label };
+      function (lat, lng, label, isDevice) {
         search.setQuery("");
         if (searchInput) searchInput.value = "";
-        search.setUserLocation(lat, lng);
-        map.showUserLocation(lat, lng);
-        setDistanceEnabled(true);
+        placeLocation({ lat: lat, lng: lng, label: label, device: isDevice });
         update(true);
       },
       function (opts) {
         userLocation = null;
-        search.clearUserLocation();
+        search.clearUserLocation(ALL_CLUBS);
         search.setMaxDistance(0);
         map.removeUserLocation();
         setDistanceEnabled(false);
         syncFilterUi();
-        // keepView: the user is mid-pan somewhere else, so don't re-fit the
-        // map back to the active country's clubs under them.
-        update(!(opts && opts.keepView));
-      }
+        // skipUpdate: the caller is about to update() anyway. keepView: the
+        // user is mid-pan somewhere else, so don't re-fit the map back to the
+        // active country's clubs under them.
+        if (!opts.skipUpdate) update(!opts.keepView);
+      },
+      countryAt
     );
   }
 

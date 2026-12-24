@@ -71,10 +71,12 @@
       this.userLng = lng;
     },
 
-    clearUserLocation: function () {
+    // Takes every club, not just the active country's: clubs measured before a
+    // country change still carry their old distance.
+    clearUserLocation: function (clubs) {
       this.userLat = null;
       this.userLng = null;
-      this.allClubs.forEach(function (club) {
+      clubs.forEach(function (club) {
         delete club._distance;
       });
     },
@@ -132,6 +134,7 @@
         });
       }
 
+      var dayNames = (window.GameClubI18n && window.GameClubI18n.days) || {};
       var results = clubs.filter(function (club) {
         if (self.searchQuery) {
           var haystack = [
@@ -139,6 +142,7 @@
             club.location.name,
             club.location.address,
             (club.days || []).join(" "),
+            (club.days || []).map(function (d) { return dayNames[d] || ""; }).join(" "),
             (club.type || []).join(" "),
             club.start_date,
             club.end_date,

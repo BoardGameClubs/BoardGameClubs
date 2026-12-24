@@ -20,6 +20,7 @@ Board Game Clubs is a free, community-maintained directory. We've designed the s
 - We don't sell, share, or rent any data.
 - We use a privacy-friendly analytics tool that doesn't identify individual visitors.
 - Some features (postcode search, "use my location") send data to third-party services only when you choose to use them.
+- Until you pick a country, a third-party service guesses it from your IP address.
 
 ## What we collect
 
@@ -39,6 +40,10 @@ You can read [GoatCounter's privacy policy](https://www.goatcounter.com/help/pri
 ### Server logs
 
 The site is hosted on [GitHub Pages](https://docs.github.com/en/pages). GitHub may collect basic web server logs (such as IP addresses and request timestamps) for abuse prevention and security. See [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details.
+
+### Country detection
+
+If you open an English page and haven't chosen a country yet, your browser asks [ipapi.co](https://ipapi.co/) which country you are in, so we can show clubs near you. ipapi.co receives your IP address to answer this. We only use the country, and we don't store it. Once you pick a country from the menu, the request is no longer made. See the [ipapi.co privacy policy](https://ipapi.co/privacy/) for details.
 
 ## Optional features that involve third parties
 

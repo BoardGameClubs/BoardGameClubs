@@ -88,7 +88,11 @@
     }
   }
 
-  window.GameClubIcons = { svg: svg };
+  // names() lets the local /styleguide/ page list every icon in ICONS.
+  window.GameClubIcons = {
+    svg: svg,
+    names: function () { return Object.keys(ICONS); }
+  };
   window.lucide = { createIcons: createIcons };
 
   if (document.readyState === "loading") {
