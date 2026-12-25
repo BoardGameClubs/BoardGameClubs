@@ -1,6 +1,6 @@
 ---
 country: "ES"
-name: "Ludo VyP"
+name: "LudoVyP"
 start_date: 2027-04-15
 end_date: 2027-04-18
 type: ["Board Games"]
@@ -17,7 +17,7 @@ facebook: ""
 instagram: "https://www.instagram.com/ludovyp/"
 discord: ""
 bgg: ""
-image: "ludo-vyp.png"
+image: "ludovyp.png"
 description: >-
   A four-day board game retreat at a hotel near Madrid. Dozens of players get
   together to play with no fixed schedule or compulsory activities: you choose
