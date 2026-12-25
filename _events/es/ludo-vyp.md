@@ -17,7 +17,7 @@ facebook: ""
 instagram: "https://www.instagram.com/ludovyp/"
 discord: ""
 bgg: ""
-image: "ludo-vyp.jpg"
+image: "ludo-vyp.png"
 description: >-
   A four-day board game retreat at a hotel near Madrid. Dozens of players get
   together to play with no fixed schedule or compulsory activities: you choose
