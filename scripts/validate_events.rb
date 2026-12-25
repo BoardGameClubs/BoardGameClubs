@@ -134,7 +134,7 @@ files.each do |file|
     file_errors << "format: must be one of #{VALID_FORMATS.join(', ')} (got #{data['format'].inspect})"
   end
 
-  %w[price tickets website facebook discord bgg image].each do |key|
+  %w[price tickets website facebook instagram discord bgg image].each do |key|
     if data.key?(key) && !data[key].nil? && !data[key].is_a?(String)
       file_errors << "#{key}: must be a string (got #{data[key].inspect})"
     end

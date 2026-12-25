@@ -112,6 +112,9 @@ names follow the page language; the Liquid text is the English fallback.{% endco
       {% if page.facebook and page.facebook != "" %}
         <a href="{{ page.facebook | escape_once }}" target="_blank" rel="noopener"><i data-lucide="facebook" style="width:16px;height:16px;"></i><span>Facebook</span><i data-lucide="arrow-up-right" class="club-link-ext"></i></a>
       {% endif %}
+      {% if page.instagram and page.instagram != "" %}
+        <a href="{{ page.instagram | escape_once }}" target="_blank" rel="noopener"><i data-lucide="instagram" style="width:16px;height:16px;"></i><span>Instagram</span><i data-lucide="arrow-up-right" class="club-link-ext"></i></a>
+      {% endif %}
       {% if page.discord and page.discord != "" %}
         <a href="{{ page.discord | escape_once }}" target="_blank" rel="noopener"><i data-lucide="message-circle" style="width:16px;height:16px;"></i><span>Discord</span><i data-lucide="arrow-up-right" class="club-link-ext"></i></a>
       {% endif %}

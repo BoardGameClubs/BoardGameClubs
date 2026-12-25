@@ -154,6 +154,7 @@ price: "Ticketed"          # or "Free", "£15/day", "€20"
 tickets: ""                # link to buy tickets
 website: ""
 facebook: ""
+instagram: ""
 discord: ""
 bgg: ""
 image: ""                  # URL or filename in assets/images/events/
